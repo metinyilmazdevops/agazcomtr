@@ -127,6 +127,8 @@
                 <li><a href="{{ route('brands') }}">Markalar</a></li>
                 <li><a href="{{ route('about') }}">Hakkımızda</a></li>
                 <li><a href="{{ route('contact') }}">İletişim</a></li>
+                <li class="m-only"><a href="{{ $co['market'] }}" rel="noopener" target="_blank">Online Mağaza ↗</a></li>
+                <li class="m-only"><a href="tel:+902122223810">0212 222 38 10</a></li>
                 <li><a class="btn btn-sm btn-accent" href="{{ route('quote') }}" data-open-quote>Teklif Al</a></li>
             </ul>
         </nav>
