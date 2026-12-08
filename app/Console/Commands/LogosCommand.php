@@ -14,7 +14,7 @@ use Illuminate\Support\Str;
  */
 class LogosCommand extends Command
 {
-    protected $signature = 'agaz:logos {--only= : Yalnızca bu marka} {--force}';
+    protected $signature = 'agaz:logos {--only= : Yalnızca bu marka} {--force} {--list : Aday logoları yalnızca listele}';
 
     protected $description = 'Marka logolarını resmî sitelerden indirir ve aynı ölçüye getirir';
 
@@ -52,6 +52,12 @@ class LogosCommand extends Command
                     break;
                 }
                 $cands = is_string($fix) && str_starts_with($fix, 'http') ? [['url', $fix]] : $this->rank($this->logoCandidates($html, $final), $brand);
+                if ($this->option('list')) {
+                    foreach ($cands as [ $k, $v]) {
+                        $this->line('    '.$k.' '.($k === 'svg' ? strlen($v).' bayt' : $v));
+                    }
+                    break;
+                }
                 foreach ($cands as [$kind, $val]) {
                     $saved = $kind === 'svg' ? $this->saveSvg($val, $dir, $brand) : $this->saveUrl($val, $dir, $brand);
                     if ($saved) {
