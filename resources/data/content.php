@@ -251,6 +251,12 @@ return [
     // Logo düzeltmeleri: 'wordmark' = yazı logosu, 'light' = koyu zemin, ya da resmî sitedeki logo dosyasının tam adresi
     'brand_logo_fix' => [
         'Link-Seal' => 'wordmark',
+        'Elgas' => 'wordmark',
+        'Dungs' => 'dark',
+        'Gazkon' => 'light',
+        'GECA' => 'light',
+        'İtek' => 'light',
+        'Pietro Fiorentini' => 'https://www.fiorentini.com/wp-content/uploads/2020/11/logo.svg',
     ],
 
     'slides' => [

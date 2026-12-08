@@ -62,6 +62,9 @@ class LogosCommand extends Command
                     $saved = $kind === 'svg' ? $this->saveSvg($val, $dir, $brand) : $this->saveUrl($val, $dir, $brand);
                     if ($saved) {
                         $light = ($saved['light'] ?? false) || ($kind === 'url' && preg_match('~(white|beyaz|negative|neg[-_]|inverse|light)~i', $val)) || $fix === 'light';
+                        if ($fix === 'dark') {
+                            $light = false;
+                        }
                         $map[$brand] = ['src' => '/img/brands/'.$saved['file'], 'site' => $final, 'title' => $title, 'from' => $kind === 'svg' ? 'inline-svg' : $val, 'light' => $light];
                         break;
                     }
@@ -160,21 +163,21 @@ class LogosCommand extends Command
     public function rank(array $c, string $brand): array
     {
         $b = $this->norm(preg_replace('/\s*\(.*\)/', '', $brand));
-        $bad = '~(ecovadis|iso[-_ ]?\d|tse|cert|sertifika|award|odul|ödül|mastercard|visa|troy|iyzico|paypal|payment|odeme|banka|bank|google|apple|facebook|instagram|linkedin|youtube|twitter|whatsapp|flag|bayrak|kvkk|etbis|partner|member|uye|sponsor|30[-_]?let|years|yil|anniversary)~i';
+        $bad = '~(ecovadis|iso[-_ ]?\d{4}|certifik|sertifika|cert[-_]|award|mastercard|visa[-_.]|troy[-_.]|iyzico|paypal|payment|odeme|google[-_]?play|app[-_]?store|facebook|instagram|linkedin|youtube|twitter|whatsapp|flag|bayrak|kvkk|etbis|30[-_]?let|anniversary|/certifikaty/)~i';
         $out = [];
         foreach ($c as $i => $cand) {
             [$kind, $val] = $cand;
             $score = 100 - $i;
             if ($kind === 'url') {
                 $file = strtolower(basename(parse_url($val, PHP_URL_PATH) ?? '').' '.urldecode(parse_url($val, PHP_URL_QUERY) ?? ''));
-                if (preg_match($bad, $file)) {
+                if (preg_match($bad, $file) || preg_match($bad, $val)) {
                     continue;
                 }
                 if ($b && str_contains($this->norm($file), $b)) {
-                    $score += 60;
+                    $score += 20;
                 }
                 if (str_contains($file, 'logo')) {
-                    $score += 30;
+                    $score += 60;
                 }
                 if (preg_match('~(white|beyaz|negative|inverse|footer)~i', $file)) {
                     $score -= 40;
