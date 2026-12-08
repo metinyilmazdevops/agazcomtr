@@ -1,29 +1,34 @@
 @extends('layouts.app')
 @section('body_class', 'home')
 @push('head')
-@if (! empty($slides[0]['p']['image']))<link rel="preload" as="image" href="{{ $slides[0]['p']['image'] }}" fetchpriority="high">@endif
+@if (! empty($slides[0]['ps'][0]['image']))<link rel="preload" as="image" href="{{ $slides[0]['ps'][0]['image'] }}" fetchpriority="high">@endif
 @endpush
 @section('content')
 <section class="hero" aria-roledescription="carousel" aria-label="Öne çıkan ürünler">
     <div class="slides" id="slides">
         @foreach ($slides as $i => $s)
         <article class="slide tone-{{ $s['tone'] }} @if ($i === 0) is-active @endif" aria-roledescription="slide" aria-label="{{ $i + 1 }} / {{ count($slides) }}" @if ($i !== 0) aria-hidden="true" @endif>
+            @php $href = ! empty($s['market']) ? (\App\Support\Catalog::content('company')['market'] ?? 'https://www.agazmarket.com/') : url($s['cat']); @endphp
             <div class="wrap slide-grid">
                 <div class="slide-copy">
                     <p class="eyebrow">{{ $s['kicker'] }}</p>
                     @if ($i === 0)<h1>{{ $s['title'] }}</h1>@else<h2>{{ $s['title'] }}</h2>@endif
                     <p class="lead">{{ $s['text'] }}</p>
                     <div class="slide-cta">
-                        <a class="btn btn-accent" href="{{ url($s['p']['slug']) }}">Ürünü incele</a>
-                        <button class="btn btn-ghost-light" type="button" data-add-quote="{{ $s['p']['slug'] }}">Teklif listesine ekle</button>
+                        <a class="btn btn-accent" href="{{ $href }}" @if (! empty($s['market'])) target="_blank" rel="noopener" @endif>{{ ! empty($s['market']) ? 'Mağazaya git' : 'Ürünleri gör' }}</a>
+                        <button class="btn btn-ghost-light" type="button" data-open-quote>Teklif al</button>
                     </div>
                 </div>
-                <div class="slide-visual">
-                    <div class="slide-plate">
-                        <img src="{{ $s['p']['image'] }}" alt="{{ $s['p']['name'] }}" width="520" height="520" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async">
-                    </div>
-                    <span class="slide-tag">{{ $s['p']['brand'] }}</span>
-                </div>
+                <ul class="slide-tiles" role="list">
+                    @foreach ($s['ps'] as $p)
+                    <li>
+                        <a href="{{ url($p['slug']) }}" tabindex="{{ $i === 0 ? 0 : -1 }}">
+                            <span class="tile-img"><img src="{{ $p['image'] }}" alt="{{ $p['name'] }}" width="220" height="220" @if ($i === 0 && $loop->first) fetchpriority="high" @elseif ($i > 1) loading="lazy" @endif decoding="async"></span>
+                            <span class="tile-name">{{ $p['name'] }}</span>
+                        </a>
+                    </li>
+                    @endforeach
+                </ul>
             </div>
         </article>
         @endforeach

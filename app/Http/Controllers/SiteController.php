@@ -11,9 +11,9 @@ class SiteController extends Controller
     {
         $slides = [];
         foreach (Catalog::content('slides') as $s) {
-            $p = Catalog::product($s['product']);
-            if ($p) {
-                $slides[] = $s + ['p' => $p];
+            $ps = array_values(array_filter(array_map(fn ($slug) => Catalog::product($slug), $s['products'])));
+            if ($ps) {
+                $slides[] = $s + ['ps' => $ps];
             }
         }
 

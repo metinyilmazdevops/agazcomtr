@@ -35,9 +35,11 @@
       i = (n + slides.length) % slides.length;
       slides[i].classList.add('is-active'); slides[i].removeAttribute('aria-hidden');
       dots[i]?.setAttribute('aria-selected', 'true');
+      slides.forEach((s, n) => $$('a,button', s).forEach(el => el.tabIndex = n === i ? 0 : -1));
     };
+    slides.forEach((s, n) => $$('a,button', s).forEach(el => el.tabIndex = n === 0 ? 0 : -1));
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const play = () => { if (!reduce) { clearInterval(timer); timer = setInterval(() => go(i + 1), 6000); } };
+    const play = () => { if (!reduce) { clearInterval(timer); timer = setInterval(() => go(i + 1), 2000); } };
     $('.sl-next')?.addEventListener('click', () => { go(i + 1); play(); });
     $('.sl-prev')?.addEventListener('click', () => { go(i - 1); play(); });
     dots.forEach((d, n) => d.addEventListener('click', () => { go(n); play(); }));
