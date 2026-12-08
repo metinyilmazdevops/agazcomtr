@@ -48,7 +48,7 @@ class ImagesCommand extends Command
                 $this->warn('indirilemedi: '.$url);
                 continue;
             }
-            [$out, $parts] = $this->process($im, $size);
+            [$out, $parts] = $this->process($im, $size, substr($bin, 8, 4) === 'WEBP');
             $webp ? imagewebp($out, public_path(ltrim($rel, '/')), 82) : imagejpeg($out, public_path(ltrim($rel, '/')), 85);
             $map[$url] = ['src' => $rel, 'parts' => $parts, 'w' => imagesx($im), 'h' => imagesy($im)];
             imagedestroy($im);
@@ -95,9 +95,16 @@ class ImagesCommand extends Command
     }
 
     /** @return array{0:\GdImage,1:int} */
-    public function process(\GdImage $src, int $size): array
+    public function process(\GdImage $src, int $size, bool $webp = false): array
     {
         $im = $this->flatten($src);
+        $wb = $webp ? $this->whitenBlackBackdrop($im) : null;
+        if ($wb) {
+            $out = $this->compose($im, [$wb], $size);
+            imagedestroy($im);
+
+            return [$out, 1];
+        }
         $box = $this->bbox($im, 0, 0, imagesx($im), imagesy($im));
         $pieces = [];
         if ($box) {
@@ -118,6 +125,60 @@ class ImagesCommand extends Command
         imagedestroy($im);
 
         return [$out, count($pieces)];
+    }
+
+    /**
+     * Sunucudaki GD, saydam webp dosyalarında saydam alanı siyah okuyor.
+     * Köşeler tam siyahsa kenardan başlayıp siyaha yakın bitişik pikselleri beyaza çevirir.
+     */
+    private function whitenBlackBackdrop(\GdImage $im): ?array
+    {
+        $w = imagesx($im);
+        $h = imagesy($im);
+        foreach ([[0, 0], [$w - 1, 0], [0, $h - 1], [$w - 1, $h - 1]] as [$x, $y]) {
+            if ((imagecolorat($im, $x, $y) & 0xFFFFFF) !== 0) {
+                return null;
+            }
+        }
+        $white = imagecolorallocate($im, 255, 255, 255);
+        $seen = [];
+        $stack = [];
+        for ($x = 0; $x < $w; $x++) {
+            $stack[] = [$x, 0];
+            $stack[] = [$x, $h - 1];
+        }
+        for ($y = 0; $y < $h; $y++) {
+            $stack[] = [0, $y];
+            $stack[] = [$w - 1, $y];
+        }
+        while ($stack) {
+            [$x, $y] = array_pop($stack);
+            $k = $y * $w + $x;
+            if (isset($seen[$k])) {
+                continue;
+            }
+            $seen[$k] = true;
+            $c = imagecolorat($im, $x, $y);
+            if ((($c >> 16) & 255) > 28 || (($c >> 8) & 255) > 28 || ($c & 255) > 28) {
+                continue;
+            }
+            imagesetpixel($im, $x, $y, $white);
+            if ($x > 0) { $stack[] = [$x - 1, $y]; }
+            if ($x < $w - 1) { $stack[] = [$x + 1, $y]; }
+            if ($y > 0) { $stack[] = [$x, $y - 1]; }
+            if ($y < $h - 1) { $stack[] = [$x, $y + 1]; }
+        }
+        // ürünün kutusu: arka plan olmayan pikseller
+        $x0 = $w; $y0 = $h; $x1 = $y1 = 0;
+        for ($y = 0; $y < $h; $y++) {
+            for ($x = 0; $x < $w; $x++) {
+                if (! isset($seen[$y * $w + $x]) || (imagecolorat($im, $x, $y) & 0xFFFFFF) !== 0xFFFFFF) {
+                    $x0 = min($x0, $x); $y0 = min($y0, $y); $x1 = max($x1, $x + 1); $y1 = max($y1, $y + 1);
+                }
+            }
+        }
+
+        return $x1 > $x0 && $y1 > $y0 ? [$x0, $y0, $x1, $y1] : null;
     }
 
     private function flatten(\GdImage $src): \GdImage
