@@ -32,7 +32,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1f3a">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" href="{{ asset('img/favicon.svg') }}" type="image/svg+xml">
+<link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+<link rel="icon" href="{{ asset('img/favicon-32.png') }}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ asset('img/favicon-180.png') }}">
 <link rel="preconnect" href="https://www.agaz.com.tr" crossorigin>
 <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ filemtime(public_path('css/app.css')) }}">
 @stack('head')
@@ -44,7 +46,7 @@
             '@id' => config('agaz.canonical_host').'/#org',
             'name' => $co['name'],
             'url' => config('agaz.canonical_host').'/',
-            'logo' => asset('img/logo-agaz.svg'),
+            'logo' => asset('img/logo-agaz.png'),
             'image' => $ogImage,
             'email' => $co['email'],
             'telephone' => '+90 212 222 38 10',
@@ -105,7 +107,7 @@
     </div>
     <div class="wrap header-main">
         <a class="logo" href="{{ url('/') }}" aria-label="Agaz Mühendislik ana sayfa">
-            <img src="{{ asset('img/logo-agaz.svg') }}" alt="Agaz Mühendislik" width="150" height="40">
+            <img src="{{ asset('img/logo-agaz.png') }}" alt="Agaz Mühendislik" width="195" height="42">
         </a>
         <form class="search" action="{{ route('search') }}" method="get" role="search">
             <label class="sr" for="q">Ürün ara</label>
@@ -138,7 +140,7 @@
 <footer class="site-footer">
     <div class="wrap footer-grid">
         <div>
-            <img src="{{ asset('img/logo-agaz-white.svg') }}" alt="Agaz Mühendislik" width="140" height="37" loading="lazy">
+            <img src="{{ asset('img/logo-agaz-white.png') }}" alt="Agaz Mühendislik" width="195" height="42" loading="lazy">
             <p>{{ $co['tagline'] }}.</p>
             <p class="muted">Ürün bilgileri üreticilerin resmî dokümanlarından derlenir. Fiyat ve stok için teklif isteyin.</p>
         </div>

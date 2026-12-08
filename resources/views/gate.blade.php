@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="{{ asset('css/app.css') }}"></head>
 <body class="gate-body">
 <main class="gate">
-    <img src="{{ asset('img/logo-agaz.svg') }}" alt="Agaz Mühendislik" width="160" height="42">
+    <img src="{{ asset('img/logo-agaz.png') }}" alt="Agaz Mühendislik" width="195" height="42">
     <h1>Önizleme girişi</h1>
     <p>Bu site yayına hazırlık aşamasındadır.</p>
     <form method="post" action="{{ route('gate.login') }}">
