@@ -21,10 +21,45 @@ class Catalog
             uasort($cats, fn ($a, $b) => $a['order'] <=> $b['order']);
             $products = $raw['products'];
             uasort($products, fn ($a, $b) => $a['order'] <=> $b['order']);
+            $map = self::imageMap();
+            if ($map) {
+                $m = fn ($u) => (is_string($u) && isset($map[$u])) ? $map[$u] : $u;
+                foreach ($cats as &$c) {
+                    $c['image'] = $m($c['image'] ?? null);
+                }
+                unset($c);
+                foreach ($products as &$p) {
+                    $p['image'] = $m($p['image'] ?? null);
+                    foreach ($p['variants'] ?? [] as $i => $v) {
+                        if (is_array($v) && ! empty($v['image'])) {
+                            $p['variants'][$i]['image'] = $m($v['image']);
+                        }
+                    }
+                    if (! empty($p['market_images'])) {
+                        $p['market_images'] = array_map($m, $p['market_images']);
+                    }
+                }
+                unset($p);
+            }
             self::$data = ['categories' => $cats, 'products' => $products];
         }
 
         return self::$data;
+    }
+
+    /** php artisan agaz:images ile üretilen yerel, kırpılmış kare görseller */
+    private static function imageMap(): array
+    {
+        $f = public_path('img/p/map.json');
+        if (! is_file($f)) {
+            return [];
+        }
+        $out = [];
+        foreach (json_decode(file_get_contents($f), true) ?: [] as $url => $row) {
+            $out[$url] = asset(ltrim($row['src'], '/')).'?v='.substr((string) filemtime($f), -6);
+        }
+
+        return $out;
     }
 
     public static function content(?string $key = null)

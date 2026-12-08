@@ -111,7 +111,7 @@
         </a>
         <form class="search" action="{{ route('search') }}" method="get" role="search">
             <label class="sr" for="q">Ürün ara</label>
-            <input id="q" name="q" type="search" placeholder="Ürün, marka veya ölçü ara (ör. deprem vanası 1&quot;)" value="{{ request('q') }}" autocomplete="off" maxlength="80">
+            <input id="q" name="q" type="search" placeholder="Ürün, marka veya ölçü ara (ör. deprem vanası 1&quot;)" data-ph-short="Ürün ara" value="{{ request('q') }}" autocomplete="off" maxlength="80">
             <button type="submit" aria-label="Ara"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></button>
         </form>
         <nav class="nav" aria-label="Ana menü">

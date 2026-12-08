@@ -320,3 +320,12 @@
   renderCount();
   if ($('[data-autoopen]')) openSheet();
 })();
+
+// Mobilde arama kutusu logo ile menü arasında: kısa yer tutucu
+(() => {
+    const q = document.getElementById('q');
+    if (!q || !q.dataset.phShort) return;
+    const long = q.placeholder, mq = matchMedia('(max-width:820px)');
+    const set = () => { q.placeholder = mq.matches ? q.dataset.phShort : long; };
+    set(); mq.addEventListener('change', set);
+})();
