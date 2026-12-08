@@ -120,7 +120,7 @@
                 <li class="has-mega"><a href="{{ route('products') }}">Ürünler</a>
                     <div class="mega">
                         @foreach (Catalog::topCategories() as $t)
-                            <a href="{{ url($t['slug']) }}">{{ $t['name'] }}</a>
+                            <a href="{{ url($t['slug']) }}">@include('partials.cat-icon', ['slug' => $t['slug']])<span>{{ $t['name'] }}</span></a>
                         @endforeach
                     </div>
                 </li>
@@ -148,7 +148,7 @@
             <h2>Ürün Grupları</h2>
             <ul class="cols2">
                 @foreach (Catalog::topCategories() as $t)
-                    <li><a href="{{ url($t['slug']) }}">{{ $t['name'] }}</a></li>
+                    <li><a href="{{ url($t['slug']) }}">@include('partials.cat-icon', ['slug' => $t['slug']])<span>{{ $t['name'] }}</span></a></li>
                 @endforeach
             </ul>
         </div>
