@@ -1,0 +1,1698 @@
+{
+ "_not": "Kaynak: yalnızca markaların resmî siteleri (2026-12-08). build_catalog.py bu dosyayı katalogla birleştirir.",
+ "categories": [
+  {
+   "slug": "oda-termostatlari",
+   "name": "Oda Termostatları",
+   "parent": "isitma-sistemleri"
+  }
+ ],
+ "remove": {
+  "vaillant-ecofit-start-yogusmali-kombi": "vaillant-kombiler",
+  "vaillant-turbotec-pro-hermetik-kombi": "vaillant-kombiler",
+  "vaillant-turbotec-plus-hermetik-kombi": "vaillant-kombiler",
+  "demirdokum-nitron-condense-yogusmali-kombi": "demirdokum-kombiler",
+  "demirdokum-nitron-plus-hermetik-kombi": "demirdokum-kombiler",
+  "demirdokum-atron-hermetik-kombi": "demirdokum-kombiler",
+  "demirdokum-nepto-hermetik-kombi": "demirdokum-kombiler",
+  "e-c-a-proteus-plus-blue-hermetik-kombi": "e-c-a-kombiler",
+  "e-c-a-confeo-plus-hermetik-kombi": "e-c-a-kombiler",
+  "e-c-a-scot-hermetik-kombi": "e-c-a-kombiler"
+ },
+ "products": [
+  {
+   "slug": "vaillant-ecotec-pure-yogusmali-kombi",
+   "name": "Vaillant ecoTEC pure Yoğuşmalı Kombi",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "source_url": "https://www.vaillant.com.tr/urunler/ecotec-pure-vuw-7/",
+   "summary": "Vaillant ecoTEC pure VUW /7, ısıtma ve anlık sıcak suyu tek cihazda veren kompakt, tam yoğuşmalı duvar tipi kombidir. Eski kombilerin değişimi için uygundur.",
+   "features": [
+    "Anlık sıcak su, boyler gerektirmez",
+    "Dijital sıcaklık ve sembol göstergesi",
+    "Kompakt yapı, yaklaşık 0,32 m² alan"
+   ],
+   "specs": {
+    "cols": [
+     "VUW 236/7-2 (24 kW)",
+     "VUW 286/7-2 (28 kW)"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "6,5–18,5 kW",
+      "7,5–24 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "7,2–20,2 kW",
+      "8,3–26,1 kW"
+     ],
+     [
+      "Sıcak su gücü (maks.)",
+      "24 kW",
+      "28 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "11,5 l/dk",
+      "13,5 l/dk"
+     ],
+     [
+      "Verim (EN 15502, %30 yük)",
+      "%107,8",
+      "%107,8"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%92",
+      "%92"
+     ],
+     [
+      "Gaz tüketimi (G20)",
+      "2,6 m³/h",
+      "3 m³/h"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "720×440×338 mm",
+      "720×440×338 mm"
+     ],
+     [
+      "Ağırlık (boş)",
+      "30,8 kg",
+      "30,8 kg"
+     ],
+     [
+      "Baca bağlantısı",
+      "Ø 60/100 mm",
+      "Ø 60/100 mm"
+     ],
+     [
+      "Elektrik",
+      "230 V, 50 Hz",
+      "230 V, 50 Hz"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "VUW 236/7-2 (24 kW)",
+    "VUW 286/7-2 (28 kW)"
+   ]
+  },
+  {
+   "slug": "vaillant-ecotec-pro-yogusmali-kombi",
+   "name": "Vaillant ecoTEC pro Yoğuşmalı Kombi",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "source_url": "https://www.vaillant.com.tr/urunler/ecotec-pro-vuw-tr-5/",
+   "summary": "Vaillant ecoTEC pro VUW TR /5, küçük ve orta büyüklükteki konutlar için sessiz, tam yoğuşmalı kombidir. %20 hidrojen karışımına hazırdır.",
+   "features": [
+    "%94’e kadar mevsimsel ısıtma verimi",
+    "Ön ısıtma fonksiyonu ile düşük debide stabil sıcak su",
+    "myVAILLANT uygulaması ile uzaktan kontrol (uyumlu termostatla)",
+    "Mevcut Vaillant montaj noktalarına uyumlu",
+    "%20 hidrojen karışımına hazır"
+   ],
+   "specs": {
+    "cols": [
+     "VUW TR 236/5-3 (23 kW)",
+     "VUW TR 286/5-3 (28 kW)"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "5,2–18,5 kW",
+      "6,2–24 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "5,7–20,0 kW",
+      "7,0–25,9 kW"
+     ],
+     [
+      "Sıcak su gücü (maks.)",
+      "23 kW",
+      "28 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "11,0 l/dk",
+      "13,4 l/dk"
+     ],
+     [
+      "Verim (EN 15502, %30 yük)",
+      "%106",
+      "%109,4"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%93",
+      "%94"
+     ],
+     [
+      "Genleşme tankı",
+      "10 l",
+      "10 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "720×440×338 mm",
+      "720×440×338 mm"
+     ],
+     [
+      "Ağırlık",
+      "35 kg",
+      "34,7 kg"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "VUW TR 236/5-3 (23 kW)",
+    "VUW TR 286/5-3 (28 kW)"
+   ]
+  },
+  {
+   "slug": "vaillant-ecotec-plus-yogusmali-kombi",
+   "name": "Vaillant ecoTEC plus Yoğuşmalı Kombi",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "source_url": "https://www.vaillant.com.tr/urunler/ecotec-plus-vuw-1/",
+   "summary": "Vaillant ecoTEC plus VUW CS/1-5, 1:10 modülasyonlu ve IoniDetect yanma kontrollü, geniş kapasite aralığına sahip tam yoğuşmalı kombidir.",
+   "features": [
+    "IoniDetect yanma kontrolü: gaz türü ve basıncına otomatik uyum",
+    "1:10 modülasyon",
+    "myVAILLANT uygulaması ile uzaktan kontrol (connect modülü ile)",
+    "Yarı dokunmatik kontrol paneli"
+   ],
+   "specs": {
+    "cols": [
+     "VUW 26CS/1-5",
+     "VUW 32CS/1-5",
+     "VUW 36CS/1-5",
+     "VUW 40CS/1-5"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "2,4–19,7 kW",
+      "3,5–25,0 kW",
+      "3,5–29,9 kW",
+      "4,0–34,8 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "2,7–21,0 kW",
+      "3,9–27,0 kW",
+      "3,9–33,3 kW",
+      "4,3–37,7 kW"
+     ],
+     [
+      "Sıcak su gücü (maks.)",
+      "26 kW",
+      "31,8 kW",
+      "35,6 kW",
+      "39,7 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "12,4 l/dk",
+      "15,1 l/dk",
+      "17,0 l/dk",
+      "18,9 l/dk"
+     ],
+     [
+      "Verim (EN 15502, %30 yük)",
+      "%110",
+      "%110",
+      "%110",
+      "%110"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%94",
+      "%94",
+      "%94",
+      "%94"
+     ],
+     [
+      "Gaz tüketimi (G20)",
+      "2,8 m³/h",
+      "3,4 m³/h",
+      "3,9 m³/h",
+      "4,3 m³/h"
+     ],
+     [
+      "Genleşme tankı",
+      "10 l",
+      "10 l",
+      "10 l",
+      "10 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "720×440×348 mm",
+      "720×440×348 mm",
+      "720×440×348 mm",
+      "720×440×382 mm"
+     ],
+     [
+      "Ağırlık",
+      "32 kg",
+      "36 kg",
+      "37 kg",
+      "40 kg"
+     ],
+     [
+      "Baca bağlantısı",
+      "Ø 60/100 mm",
+      "Ø 60/100 mm",
+      "Ø 80/125 mm",
+      "Ø 80/125 mm"
+     ],
+     [
+      "Modülasyon",
+      "1:10",
+      "1:10",
+      "1:10",
+      "1:10"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "VUW 26CS/1-5",
+    "VUW 32CS/1-5",
+    "VUW 36CS/1-5",
+    "VUW 40CS/1-5"
+   ]
+  },
+  {
+   "slug": "vaillant-ecotec-exclusive-yogusmali-kombi",
+   "name": "Vaillant ecoTEC exclusive Yoğuşmalı Kombi",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "source_url": "https://www.vaillant.com.tr/urunler/ecotec-exclusive-vuw-1/",
+   "summary": "Vaillant ecoTEC exclusive VUW 36CF/1-7, sıcak su üretiminde de yoğuşma yapan (ExtraCondens) üst seviye tam yoğuşmalı kombidir.",
+   "features": [
+    "Multi-yoğuşma teknolojisi, sıcak suda ExtraCondens",
+    "IoniDetect yanma kontrolü",
+    "1:10 modülasyon",
+    "myVAILLANT uygulaması ile uzaktan kontrol",
+    "Yarı dokunmatik ekran"
+   ],
+   "specs": {
+    "cols": [
+     "VUW 36CF/1-7 (36 kW)"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "3,0–25,0 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "3,4–27,1 kW"
+     ],
+     [
+      "Sıcak su gücü (maks.)",
+      "36,4 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "17,6 l/dk"
+     ],
+     [
+      "Verim (EN 15502, %30 yük)",
+      "%110"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%94"
+     ],
+     [
+      "Sıcak su verimi",
+      "%91"
+     ],
+     [
+      "Genleşme tankı",
+      "10 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "720×440×382 mm"
+     ],
+     [
+      "Ağırlık",
+      "41 kg"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "VUW 36CF/1-7 (36 kW)"
+   ]
+  },
+  {
+   "slug": "vaillant-ecotec-intro-yogusmali-kombi",
+   "name": "Vaillant ecoTEC intro Yoğuşmalı Kombi",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "source_url": "https://www.vaillant.com.tr/urunler/ecotec-intro-2/",
+   "summary": "Vaillant ecoTEC intro VUW AS/2-1, piyasanın en küçük ve hafif kombilerinden biri olan, daire ve müstakil evler için kompakt yoğuşmalı kombidir.",
+   "features": [
+    "Yaklaşık 25 kg ağırlık, kolay değişim montajı",
+    "1:7 modülasyon",
+    "LED ekran ve dokunmatik tuşlar"
+   ],
+   "specs": {
+    "cols": [
+     "VUW 24/24 AS/2-1 (24 kW)",
+     "VUW 28/28 AS/2-1 (28 kW)"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 75/55 °C",
+      "3,5–23,4 kW",
+      "4–27,3 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "3,8–25,5 kW",
+      "4,5–29,6 kW"
+     ],
+     [
+      "Sıcak su gücü (maks.)",
+      "24 kW",
+      "28 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "11,5 l/dk",
+      "13,4 l/dk"
+     ],
+     [
+      "Verim (EN 15502, %30 yük)",
+      "%107,4",
+      "%108,2"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%92",
+      "%93"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "626×400×270 mm",
+      "626×400×270 mm"
+     ],
+     [
+      "Ağırlık",
+      "25,2 kg",
+      "27,4 kg"
+     ],
+     [
+      "Baca bağlantısı",
+      "Ø 80/80 mm",
+      "Ø 80/80 mm"
+     ],
+     [
+      "Modülasyon",
+      "1:7",
+      "1:7"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX5D",
+      "IPX5D"
+     ]
+    ]
+   },
+   "variants": [
+    "VUW 24/24 AS/2-1 (24 kW)",
+    "VUW 28/28 AS/2-1 (28 kW)"
+   ]
+  },
+  {
+   "slug": "demirdokum-nitromix-yogusmali-kombi",
+   "name": "DemirDöküm nitromiX Hermetik Yoğuşmalı Kombi",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "source_url": "https://www.demirdokum.com.tr/urunler/demirdokum-nitromix-duvar-tipi-hermetik-yogusmal-kombi-13952.html",
+   "summary": "DemirDöküm nitromiX, paslanmaz çelik premix eşanjörlü, ErP A sınıfı duvar tipi hermetik yoğuşmalı kombidir.",
+   "features": [
+    "Paslanmaz çelik premix eşanjör",
+    "Gidiş-dönüş sensörleriyle alev modülasyonu",
+    "Frekans kontrollü pompa",
+    "LCD ekran ve döner düğmeler"
+   ],
+   "specs": {
+    "cols": [
+     "24 kW",
+     "28 kW",
+     "35 kW"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "5,8–22,4 kW",
+      "6,3–26,3 kW",
+      "6,5–34,1 kW"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%92",
+      "%93",
+      "%93"
+     ],
+     [
+      "ErP sınıfı (ısıtma / sıcak su XL)",
+      "A / A",
+      "A / A",
+      "A / A"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 °C)",
+      "11 l/dk",
+      "12,5 l/dk",
+      "15 l/dk"
+     ],
+     [
+      "NOx sınıfı",
+      "5",
+      "5",
+      "5"
+     ],
+     [
+      "Genleşme tankı",
+      "7 l",
+      "7 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "740×420×310 mm",
+      "740×420×340 mm",
+      "740×420×340 mm"
+     ],
+     [
+      "Net ağırlık",
+      "32,3 kg",
+      "34 kg",
+      "35,5 kg"
+     ],
+     [
+      "Ses gücü",
+      "51 dB(A)",
+      "52 dB(A)",
+      "56 dB(A)"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "24 kW",
+    "28 kW",
+    "35 kW"
+   ]
+  },
+  {
+   "slug": "demirdokum-nitromix-ioni-yogusmali-kombi",
+   "name": "DemirDöküm nitromiX ioni Yoğuşmalı Kombi",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "source_url": "https://www.demirdokum.com.tr/urunler/demirdokum-nitromix-ioni-duvar-tipi-yogusmal-kombi-46533.html",
+   "summary": "DemirDöküm nitromiX ioni, iyonizasyon elektroduyla yanmayı izleyen, 1:10 modülasyonlu duvar tipi yoğuşmalı kombidir.",
+   "features": [
+    "İyonizasyon elektrodu ile yanma kontrolü",
+    "1:10 modülasyonlu brülör ve pompa",
+    "17 l/dk’ya kadar sıcak su",
+    "MiGo Connect akıllı termostat uyumu"
+   ],
+   "specs": {
+    "cols": [
+     "P24/26-CS/1 (24 kW)",
+     "P28/36-CS/1 (28 kW)",
+     "P34/36-CS/1 (34 kW)"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "2,5–23,8 kW",
+      "3,5–28,0 kW",
+      "3,5–34,0 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "2,7–25,9 kW",
+      "3,6–30,5 kW",
+      "3,8–36,0 kW"
+     ],
+     [
+      "Sıcak su ısıl yükü",
+      "26,6 kW",
+      "36,6 kW",
+      "36,6 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 K)",
+      "12,3 l/dk",
+      "17 l/dk",
+      "17 l/dk"
+     ],
+     [
+      "Verim (%30 yük)",
+      "%98,8",
+      "%98,5",
+      "%98,6"
+     ],
+     [
+      "Isıtma verim sınıfı",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "740×345×418 mm",
+      "740×345×418 mm",
+      "740×345×418 mm"
+     ],
+     [
+      "Ağırlık",
+      "30,5 kg",
+      "33,5 kg",
+      "34 kg"
+     ]
+    ]
+   },
+   "variants": [
+    "P24/26-CS/1 (24 kW)",
+    "P28/36-CS/1 (28 kW)",
+    "P34/36-CS/1 (34 kW)"
+   ]
+  },
+  {
+   "slug": "demirdokum-isomix-yogusmali-kombi",
+   "name": "DemirDöküm isomiX Boylerli Yoğuşmalı Kombi",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "source_url": "https://www.demirdokum.com.tr/urunler/demirdokum-isomix-duvar-tipi-yogusmal-kombi-34880.html",
+   "summary": "DemirDöküm isomiX, 2×21 litre dahili boyleriyle yüksek sıcak su konforu sunan duvar tipi yoğuşmalı kombidir.",
+   "features": [
+    "Dahili 42 l boyler (2×21 l)",
+    "1:10 modülasyon",
+    "Paslanmaz çelik premix eşanjör",
+    "Haftalık ısıtma programı",
+    "Sadece ön panelden servis"
+   ],
+   "specs": {
+    "cols": [
+     "30 kW ısıtma / 35 kW sıcak su"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "3,5–29,9 kW"
+     ],
+     [
+      "Sıcak su gücü",
+      "34,8 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 °C)",
+      "23 l/dk"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%94"
+     ],
+     [
+      "ErP sınıfı (ısıtma / sıcak su XL)",
+      "A / A"
+     ],
+     [
+      "NOx sınıfı",
+      "6"
+     ],
+     [
+      "Genleşme tankı",
+      "12 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "893×470×582 mm"
+     ],
+     [
+      "Ağırlık (boş / dolu)",
+      "65 kg / 114 kg"
+     ],
+     [
+      "Ses gücü",
+      "47 dB(A)"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "30 kW ısıtma / 35 kW sıcak su"
+   ]
+  },
+  {
+   "slug": "demirdokum-vintomix-yogusmali-kombi",
+   "name": "DemirDöküm vintomiX Yoğuşmalı Kombi",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "source_url": "https://www.demirdokum.com.tr/urunler/yeni-vintomix-yogusmal-kombi-35456.html",
+   "summary": "Yeni DemirDöküm vintomiX, dokunmatik kontrol paneli ve LCD ekranlı, kompakt ve sessiz yoğuşmalı kombidir. Good Design ödüllüdür.",
+   "features": [
+    "Dokunmatik kontrol paneli ve LCD ekran",
+    "Paslanmaz çelik premix eşanjör",
+    "Frekans kontrollü pompa",
+    "1:7 modülasyon"
+   ],
+   "specs": {
+    "cols": [
+     "P 24 kW",
+     "P 28 kW"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 75/55 °C",
+      "3,5–23,4 kW",
+      "4–27,3 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "3,8–25,5 kW",
+      "4,5–29,6 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 °C)",
+      "11,5 l/dk",
+      "13,4 l/dk"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%92",
+      "%93"
+     ],
+     [
+      "ErP sınıfı (ısıtma / sıcak su XL)",
+      "A / A",
+      "A / A"
+     ],
+     [
+      "NOx sınıfı",
+      "6",
+      "6"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "626×400×270 mm",
+      "626×400×270 mm"
+     ],
+     [
+      "Net ağırlık",
+      "25,2 kg",
+      "27,4 kg"
+     ],
+     [
+      "Ses gücü",
+      "53 dB(A)",
+      "54 dB(A)"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX5",
+      "IPX5"
+     ]
+    ]
+   },
+   "variants": [
+    "P 24 kW",
+    "P 28 kW"
+   ]
+  },
+  {
+   "slug": "demirdokum-ademix-yogusmali-kombi",
+   "name": "DemirDöküm ademiX Yoğuşmalı Kombi",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "source_url": "https://www.demirdokum.com.tr/urunler/yeni-ademix-yogusmal-kombi-35520.html",
+   "summary": "Yeni DemirDöküm ademiX, LCD ekran ve döner düğmeli, yerli tasarım ve üretim kompakt yoğuşmalı kombidir.",
+   "features": [
+    "LCD ekran ve döner düğmeler",
+    "Paslanmaz çelik premix eşanjör",
+    "Frekans kontrollü pompa",
+    "1:7 modülasyon",
+    "%100 Türk tasarımı ve üretimi"
+   ],
+   "specs": {
+    "cols": [
+     "P 24 kW",
+     "P 28 kW"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 75/55 °C",
+      "3,5–23,4 kW",
+      "4–27,3 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "3,8–25,5 kW",
+      "4,5–29,6 kW"
+     ],
+     [
+      "Sıcak su debisi (ΔT 30 °C)",
+      "11,5 l/dk",
+      "13,4 l/dk"
+     ],
+     [
+      "Mevsimsel ısıtma verimi",
+      "%92",
+      "%93"
+     ],
+     [
+      "ErP sınıfı (ısıtma / sıcak su XL)",
+      "A / A",
+      "A / A"
+     ],
+     [
+      "NOx sınıfı",
+      "6",
+      "6"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "626×400×270 mm",
+      "626×400×270 mm"
+     ],
+     [
+      "Net ağırlık",
+      "25,2 kg",
+      "27,4 kg"
+     ],
+     [
+      "Ses gücü",
+      "53 dB(A)",
+      "54 dB(A)"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX5",
+      "IPX5"
+     ]
+    ]
+   },
+   "variants": [
+    "P 24 kW",
+    "P 28 kW"
+   ]
+  },
+  {
+   "slug": "e-c-a-proteus-premix-yogusmali-kombi",
+   "name": "E.C.A Proteus Premix Yoğuşmalı Kombi",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "source_url": "https://eca.com.tr/urun/proteus-premix",
+   "summary": "E.C.A Proteus Premix, 24 kW’tan 45 kW’a kadar altı kapasite seçeneği olan, ErP A sınıfı premix yoğuşmalı kombidir.",
+   "features": [
+    "ECO-COMFORT modu",
+    "Oda termostatı ve akıllı termostat (iOS/Android) ile kontrol",
+    "Doğalgaz veya LPG",
+    "NOx sınıfı 6"
+   ],
+   "specs": {
+    "cols": [
+     "24 HM",
+     "28 HM",
+     "30 HM",
+     "35 HM",
+     "42 HM",
+     "45 HM"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C (maks.)",
+      "24,5 kW",
+      "28 kW",
+      "30 kW",
+      "35 kW",
+      "39 kW",
+      "42,8 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C (maks.)",
+      "26 kW",
+      "29,6 kW",
+      "31,7 kW",
+      "37,0 kW",
+      "42,0 kW",
+      "47 kW"
+     ],
+     [
+      "Sıcak su debisi (maks.)",
+      "10 l/dk",
+      "12 l/dk",
+      "12 l/dk",
+      "14 l/dk",
+      "17,2 l/dk",
+      "18,6 l/dk"
+     ],
+     [
+      "Verim 80/60 °C",
+      "%97,5",
+      "%97,5",
+      "%97,5",
+      "%97,5",
+      "%97,5",
+      "%97,5"
+     ],
+     [
+      "Verim (30 °C dönüş)",
+      "%107,5",
+      "%107,5",
+      "%107,5",
+      "%107,5",
+      "%107,5",
+      "%107,5"
+     ],
+     [
+      "NOx sınıfı",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "24 HM",
+    "28 HM",
+    "30 HM",
+    "35 HM",
+    "42 HM",
+    "45 HM"
+   ]
+  },
+  {
+   "slug": "e-c-a-confeo-premix-yogusmali-kombi",
+   "name": "E.C.A Confeo Premix Yoğuşmalı Kombi",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "source_url": "https://eca.com.tr/urun/confeo-premix",
+   "summary": "E.C.A Confeo Premix, dokunmatik LCD ekranlı, çocuk kilitli, ErP A sınıfı premix yoğuşmalı kombidir.",
+   "features": [
+    "Dokunmatik LCD ekran",
+    "Çocuk kilidi",
+    "ECO-COMFORT modu",
+    "Akıllı termostat ile uygulamadan kontrol",
+    "Doğalgaz veya LPG"
+   ],
+   "specs": {
+    "cols": [
+     "P 24",
+     "P 30",
+     "P 35"
+    ],
+    "rows": [
+     [
+      "Isıtma gücü 80/60 °C",
+      "5,6–24,5 kW",
+      "6,9–30 kW",
+      "8–35 kW"
+     ],
+     [
+      "Isıtma gücü 50/30 °C",
+      "6,7–26 kW",
+      "8,3–31,7 kW",
+      "9,6–37 kW"
+     ],
+     [
+      "Sıcak su ısıl yükü (maks.)",
+      "27,2 kW",
+      "33,5 kW",
+      "35,9 kW"
+     ],
+     [
+      "Sıcak su debisi (maks.)",
+      "12 l/dk",
+      "12 l/dk",
+      "14 l/dk"
+     ],
+     [
+      "Verim 80/60 °C",
+      "%97,5",
+      "%97,5",
+      "%97,5"
+     ],
+     [
+      "Verim (30 °C dönüş)",
+      "%107,5",
+      "%107,5",
+      "%107,5"
+     ],
+     [
+      "NOx sınıfı",
+      "6",
+      "6",
+      "6"
+     ],
+     [
+      "Genleşme tankı",
+      "8 l",
+      "8 l",
+      "8 l"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "678×410×288 mm",
+      "678×410×288 mm",
+      "678×410×288 mm"
+     ],
+     [
+      "Net ağırlık",
+      "31 kg",
+      "32 kg",
+      "34 kg"
+     ],
+     [
+      "Koruma sınıfı",
+      "IPX4D",
+      "IPX4D",
+      "IPX4D"
+     ]
+    ]
+   },
+   "variants": [
+    "P 24",
+    "P 30",
+    "P 35"
+   ]
+  },
+  {
+   "slug": "e-c-a-citius-premix-yogusmali-kombi",
+   "name": "E.C.A Citius Premix Yoğuşmalı Kombi",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "source_url": "https://eca.com.tr/urun/citius-premix",
+   "summary": "E.C.A Citius Premix, 20, 24 ve 28 kW seçenekli, ErP A sınıfı, hermetik premix yoğuşmalı kombidir.",
+   "features": [
+    "ErP A sınıfı, %93 mevsimsel verim",
+    "ECO-COMFORT modu",
+    "Akıllı termostat ile uygulamadan kontrol",
+    "LCD ekran",
+    "Çift eşanjör"
+   ],
+   "specs": null,
+   "variants": [
+    "20 kW",
+    "24 kW",
+    "28 kW"
+   ]
+  },
+  {
+   "slug": "e-c-a-arceus-elektrikli-kombi",
+   "name": "E.C.A Arceus Elektrikli Kombi",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "source_url": "https://eca.com.tr/urun/arceus",
+   "summary": "E.C.A Arceus, doğalgaz olmayan yerler için 6–27 kW arası, tek veya üç fazlı elektrikli kombidir.",
+   "features": [
+    "Inconel 800 alaşımlı rezistans",
+    "Kontaktör sistemi ve dahili sigorta",
+    "Çift NTC sensör, otomatik by-pass",
+    "Donma koruması",
+    "38 dB sessiz çalışma",
+    "Uygulama ile kontrol (opsiyonel)"
+   ],
+   "specs": null,
+   "variants": [
+    "6 kW",
+    "9 kW",
+    "12 kW",
+    "15 kW",
+    "18 kW",
+    "24 kW",
+    "27 kW"
+   ]
+  },
+  {
+   "slug": "vaillant-sensocomfort-kablolu-oda-kumandasi",
+   "name": "Vaillant sensoCOMFORT Kablolu Oda Kumandası (VRC 720/2)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/sensocomfort-3/",
+   "summary": "Vaillant sensoCOMFORT, dış hava kompanzasyonlu, dokunmatik ekranlı kablolu üst seviye kontrol ünitesidir.",
+   "features": [
+    "Dış hava sensörüyle hava kompanzasyonlu kontrol",
+    "9 ısıtma devresine kadar",
+    "myVAILLANT connect ile uygulamadan kontrol",
+    "Adım adım kurulum asistanı"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRC 720/2"
+     ],
+     [
+      "Bağlantı",
+      "Kablolu"
+     ],
+     [
+      "Besleme",
+      "9–24 V"
+     ],
+     [
+      "Ekran",
+      "TFT dokunmatik"
+     ],
+     [
+      "Isıtma devresi",
+      "9’a kadar"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "109×175×26 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP20"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-sensocomfort-f-kablosuz-oda-kumandasi",
+   "name": "Vaillant sensoCOMFORT f Kablosuz Oda Kumandası (VRC 720f/2)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/sensocomfort-f-3/",
+   "summary": "Vaillant sensoCOMFORT f, dış hava kompanzasyonlu kablosuz kontrol ünitesidir.",
+   "features": [
+    "Kablosuz, 868 MHz",
+    "9 ısıtma devresine kadar",
+    "myVAILLANT connect ile uygulamadan kontrol",
+    "eBUS uyumlu"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRC 720f/2"
+     ],
+     [
+      "Bağlantı",
+      "Kablosuz, 868,0–868,6 MHz"
+     ],
+     [
+      "Besleme",
+      "4 × 1,5 V AA pil"
+     ],
+     [
+      "Menzil",
+      "25 m iç mekân, 100 m açık alan"
+     ],
+     [
+      "Isıtma devresi",
+      "9’a kadar"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "109×175×27 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP20"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-sensohome-f-kablosuz-oda-termostati",
+   "name": "Vaillant sensoHOME f Kablosuz Oda Termostatı (VRT 380f)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/sensohome-f-2/",
+   "summary": "Vaillant sensoHOME f, günlük ve haftalık program yapılabilen dokunmatik ekranlı kablosuz oda termostatıdır.",
+   "features": [
+    "Günlük ve haftalık program",
+    "myVAILLANT uygulaması ile kontrol (connect modülü ile)",
+    "Tüm ecoTEC serileriyle uyumlu",
+    "Dış hava sensörü desteği"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRT 380f"
+     ],
+     [
+      "Bağlantı",
+      "Kablosuz, 868,0–868,6 MHz"
+     ],
+     [
+      "Besleme",
+      "4 × 1,5 V AA pil"
+     ],
+     [
+      "Menzil",
+      "25 m iç mekân, 100 m açık alan"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "109×175×27 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP20"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-sensoroom-f-kablosuz-oda-termostati",
+   "name": "Vaillant sensoROOM f Kablosuz Oda Termostatı",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/sensoroom-f-1/",
+   "summary": "Vaillant sensoROOM f, tek ısıtma bölgeli evler için kablosuz oda termostatıdır.",
+   "features": [
+    "Tek bölgeli evler için",
+    "Wi-Fi ve 868 MHz kablosuz bağlantı",
+    "myVAILLANT connect ile uygulamadan program"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Bağlantı",
+      "Wi-Fi 2,4 GHz ve 868,0–869,65 MHz"
+     ],
+     [
+      "Besleme",
+      "5–24 V"
+     ],
+     [
+      "Ekran",
+      "LCD"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "96×122×36 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP21"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-sensoroom-pure-oda-termostati",
+   "name": "Vaillant sensoROOM pure Kablolu Oda Termostatı (VRT 50/2)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/sensoroom-pure-2/",
+   "summary": "Vaillant sensoROOM pure, döner-bas düğmeli, kolay kullanımlı kablolu oda termostatıdır.",
+   "features": [
+    "Döner-bas kontrol düğmesi",
+    "Oda ve boyler sıcaklığı ayarı",
+    "myVAILLANT uygulaması ile kontrol (connect modülü ile)"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRT 50/2"
+     ],
+     [
+      "Bağlantı",
+      "Kablolu"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "97×97×31 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP20"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-analog-oda-termostati",
+   "name": "Vaillant Analog Oda Termostatı (VRT 15)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/analog-oda-termostati-1/",
+   "summary": "Vaillant VRT 15, açık-kapalı çalışan basit ve pratik analog kablolu oda termostatıdır.",
+   "features": [
+    "Açık-kapalı (On-Off) kontrol",
+    "Güncel tüm Vaillant cihazlarıyla uyumlu"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRT 15"
+     ],
+     [
+      "Bağlantı",
+      "Kablolu, On-Off"
+     ],
+     [
+      "Besleme",
+      "24–230 V, 50 Hz"
+     ],
+     [
+      "Boyutlar (Y×G×D)",
+      "74×74×24 mm"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP30"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "vaillant-dijital-oda-termostati",
+   "name": "Vaillant Dijital Kablosuz Oda Termostatı (VRT 36F)",
+   "brand": "Vaillant",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.vaillant.com.tr/urunler/dijital-oda-termostati-1/",
+   "summary": "Vaillant VRT 36F, LCD ekranlı, açık-kapalı çalışan kablosuz dijital oda termostatıdır.",
+   "features": [
+    "Kablosuz",
+    "Açık-kapalı (On-Off) kontrol",
+    "LCD ekran",
+    "Tüm kombi modelleriyle uyumlu"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Model",
+      "VRT 36F"
+     ],
+     [
+      "Bağlantı",
+      "Kablosuz, On-Off"
+     ],
+     [
+      "Ekran",
+      "LCD"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "demirdokum-exacontrol-select-oda-termostati",
+   "name": "DemirDöküm ExaControl Select Modülasyonlu Oda Termostatı",
+   "brand": "DemirDöküm",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.demirdokum.com.tr/urunler/demirdokum-exacontrol-select-36864.html",
+   "summary": "DemirDöküm ExaControl Select, kombinin gücünü ihtiyaca göre ayarlayan modülasyonlu kablolu oda termostatıdır.",
+   "features": [
+    "Modülasyonlu kontrol, ErP Sınıf V",
+    "Donma koruması ve su sıcaklığı ayarı",
+    "nitromiX, atromiX, vintomiX, ademiX, isomiX uyumlu"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Bağlantı",
+      "Kablolu"
+     ],
+     [
+      "Besleme",
+      "24 V DC"
+     ],
+     [
+      "Kontrol tipi",
+      "Modülasyon"
+     ],
+     [
+      "Ekran",
+      "LCD (arka aydınlatmasız)"
+     ],
+     [
+      "Ayar aralığı",
+      "5–30 °C (0,5 °C hassasiyet)"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "demirdokum-migo-connect-akilli-oda-termostati",
+   "name": "DemirDöküm MiGo Connect Akıllı Oda Termostatı",
+   "brand": "DemirDöküm",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.demirdokum.com.tr/urunler/demirdokum-migo-connect-ak-ll-oda-termostat-24834.html",
+   "summary": "DemirDöküm MiGo Connect, kombiyi ve sıcak suyu telefondan yönetmeyi sağlayan, kullanım alışkanlıklarını öğrenen akıllı oda termostatıdır.",
+   "features": [
+    "Akıllı telefondan uzaktan kontrol",
+    "Kullanım alışkanlıklarını öğrenir",
+    "Çoklu kullanıcı"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Termostat bağlantısı",
+      "Kablosuz 868 MHz (25 m iç mekân)"
+     ],
+     [
+      "Ağ geçidi",
+      "Wi-Fi 802.11 b/g/n 2,4 GHz, Bluetooth"
+     ],
+     [
+      "Termostat beslemesi",
+      "3 × 1,5 V AAA pil (yaklaşık 2 yıl)"
+     ],
+     [
+      "Ağ geçidi beslemesi",
+      "230 V, 2 W altı"
+     ],
+     [
+      "Ayar aralığı",
+      "7–30 °C"
+     ],
+     [
+      "Koruma sınıfı",
+      "IP20"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "demirdokum-exabasic-oda-termostati",
+   "name": "DemirDöküm Exabasic Oda Termostatı",
+   "brand": "DemirDöküm",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.demirdokum.com.tr/urunler/exabasic-oda-termostat-22272.html",
+   "summary": "DemirDöküm Exabasic, tüm DemirDöküm kombilerle uyumlu, kolay kullanımlı ekonomik kablolu oda termostatıdır.",
+   "features": [
+    "Tüm DemirDöküm kombi modelleriyle uyumlu",
+    "Kolay kullanım"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Bağlantı",
+      "Kablolu"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "demirdokum-rf-6001-kablosuz-oda-termostati",
+   "name": "DemirDöküm RF 6001 Kablosuz Oda Termostatı",
+   "brand": "DemirDöküm",
+   "category": "oda-termostatlari",
+   "source_url": "https://www.demirdokum.com.tr/urunler/rf-6001-oda-termostat-18112.html",
+   "summary": "DemirDöküm RF 6001, oda sıcaklığını LCD ekranda gösteren kablosuz oda termostatıdır.",
+   "features": [
+    "Kablosuz",
+    "LCD ekranda oda sıcaklığı",
+    "Tüm DemirDöküm kombi modelleriyle uyumlu"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Bağlantı",
+      "Kablosuz"
+     ],
+     [
+      "Ekran",
+      "LCD"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "e-c-a-poly-smart-akilli-oda-termostati",
+   "name": "E.C.A Poly Smart Akıllı Oda Termostatı",
+   "brand": "E.C.A",
+   "category": "oda-termostatlari",
+   "source_url": "https://eca.com.tr/urun/eca-poly-smart",
+   "summary": "E.C.A Poly Smart, iOS ve Android uygulamasıyla uzaktan yönetilen, günlük ve haftalık programlı kablosuz akıllı oda termostatıdır.",
+   "features": [
+    "E.C.A Poly Smart uygulaması (iOS / Android)",
+    "Günlük ve haftalık program, 3 çalışma modu",
+    "Açık pencere algılama",
+    "Histerezis ayarı, pil göstergesi"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Ürün kodu",
+      "ECA-7006903011"
+     ],
+     [
+      "Bağlantı",
+      "Kablosuz"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "e-c-a-poly-touch-400-oda-termostati",
+   "name": "E.C.A Poly Touch 400 Dokunmatik Programlanabilir Oda Termostatı",
+   "brand": "E.C.A",
+   "category": "oda-termostatlari",
+   "source_url": "https://eca.com.tr/urun/eca-poly-touch-400-w",
+   "summary": "E.C.A Poly Touch 400, 7×24 haftalık programlanabilen dokunmatik ekranlı oda termostatıdır. Kablolu (B) ve kablosuz (W) seçeneği vardır.",
+   "features": [
+    "Günlük ve haftalık (7×24) program",
+    "Dokunmatik ekran",
+    "Sıcaklık kalibrasyonu",
+    "On-Off kontrol"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Ürün kodu",
+      "400 B: ECA-7006903006 · 400 W: ECA-7006903005"
+     ],
+     [
+      "Bağlantı",
+      "B: kablolu · W: kablosuz"
+     ]
+    ]
+   },
+   "variants": [
+    "400 B (kablolu)",
+    "400 W (kablosuz)"
+   ]
+  },
+  {
+   "slug": "e-c-a-poly-comfort-200-oda-termostati",
+   "name": "E.C.A Poly Comfort 200 Programlanabilir Oda Termostatı",
+   "brand": "E.C.A",
+   "category": "oda-termostatlari",
+   "source_url": "https://eca.com.tr/urun/eca-poly-comfort-200-w",
+   "summary": "E.C.A Poly Comfort 200, tuşlu, programlanabilir oda termostatıdır. Kablolu (B) ve kablosuz (W) seçeneği vardır.",
+   "features": [
+    "Programlanabilir",
+    "Çoklu mod seçeneği",
+    "Sıcaklık kalibrasyonu ve histerezis ayarı",
+    "On-Off kontrol"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Ürün kodu",
+      "200 B: ECA-7006903007 · 200 W: ECA-7006903004"
+     ],
+     [
+      "Bağlantı",
+      "B: kablolu · W: kablosuz"
+     ]
+    ]
+   },
+   "variants": [
+    "200 B (kablolu)",
+    "200 W (kablosuz)"
+   ]
+  },
+  {
+   "slug": "e-c-a-poly-pure-100-oda-termostati",
+   "name": "E.C.A Poly Pure 100 W Oda Termostatı",
+   "brand": "E.C.A",
+   "category": "oda-termostatlari",
+   "source_url": "https://eca.com.tr/urun/eca-poly-pure-100-w",
+   "summary": "E.C.A Poly Pure 100 W, temel sıcaklık kontrolü sunan ekonomik oda termostatıdır.",
+   "features": [
+    "Hassas sıcaklık ölçümü ve kalibrasyon",
+    "On-Off kontrol",
+    "Histerezis ayarı"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Ürün kodu",
+      "ECA-7006903003"
+     ],
+     [
+      "Bağlantı",
+      "Kablolu / kablosuz"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  },
+  {
+   "slug": "e-c-a-on-off-kablosuz-oda-termostati",
+   "name": "E.C.A On/Off Kablosuz Oda Termostatı",
+   "brand": "E.C.A",
+   "category": "oda-termostatlari",
+   "source_url": "https://eca.com.tr/urun/eca-onoff-kablosuz-oda-termostati",
+   "summary": "E.C.A On/Off kablosuz oda termostatı, kablo çekmeden tüm kombilerle kullanılabilen dijital termostattır.",
+   "features": [
+    "Kablo gerektirmez",
+    "Tüm kombilerle uyumlu",
+    "Dijital gösterge"
+   ],
+   "specs": {
+    "cols": [],
+    "rows": [
+     [
+      "Ürün kodu",
+      "ECA-7006907522"
+     ],
+     [
+      "Bağlantı",
+      "Kablosuz"
+     ],
+     [
+      "Ayar aralığı",
+      "5–35 °C (0,2 °C hassasiyet)"
+     ]
+    ]
+   },
+   "variants": [
+    "Değer"
+   ]
+  }
+ ]
+}

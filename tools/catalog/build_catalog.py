@@ -138,6 +138,22 @@ for p in products.values():
     p['variants'].sort(key=lambda v: skey(v['label']))
     p['buy'] = p['variants'][0]['buy'] if p['variants'] else None
 
+# Resmî marka sitelerinden derlenen ürünler (resmi_urunler.json): ekle / güncelle / kaldır
+resmi = json.load(open(os.path.join(HERE, 'resmi_urunler.json'), encoding='utf-8'))
+for c in resmi.get('categories', []):
+    add_cat(c['slug'], c['name'], c['parent'], c.get('image'))
+redirects = {}
+for slug, target in resmi.get('remove', {}).items():
+    if products.pop(slug, None) is not None:
+        redirects[slug] = target
+for r in resmi['products']:
+    p = products.get(r['slug']) or new_prod(r['slug'], r['name'], r['category'], r['brand'])
+    p.update(name=r['name'], brand=r['brand'], category=r['category'], top=cats[r['category']]['parent'] or r['category'],
+             summary=r['summary'], features=r['features'], specs=r['specs'], source_url=r['source_url'])
+    if r['variants'] and not p['variants']:
+        p['variants'] = [dict(label=v, title=r['name']+' '+v, buy=None, image=None) for v in r['variants']]
+    p['buy'] = p['variants'][0]['buy'] if p['variants'] else None
+
 import unicodedata as _u
 sys.path.insert(0, HERE)
 from imgcheck import BAD, LOW
@@ -153,6 +169,6 @@ for p in products.values():
 for c in cats.values():
     if c['image'] and _n(c['image']) in BADS: c['image']=None
 print('still low-res', lowcount)
-json.dump(dict(categories=cats, products=products), open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(dict(categories=cats, products=products, redirects=redirects), open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('cats', len(cats), 'products', len(products), 'with buy', sum(1 for p in products.values() if p['buy']), 'unmatched', unmatched)
 print('no image', [p['slug'] for p in products.values() if not p['image']])

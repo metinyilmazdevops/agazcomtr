@@ -52,6 +52,10 @@ class SiteController extends Controller
             ]);
         }
 
+        if ($to = Catalog::redirectFor($slug)) {
+            return redirect(url($to), 301);
+        }
+
         abort(404);
     }
 
