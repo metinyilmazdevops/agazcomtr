@@ -16,7 +16,7 @@
         <div>
             <h1>{{ $cat['name'] }}</h1>
             @if (! $cat['parent'] && $content['intro'])<p class="lead dark">{{ $content['intro'] }}</p>@endif
-            @if ($cat['parent'])<p class="lead dark">{{ $cat['name'] }} grubunda {{ count($all) }} ürün. Ölçü ve adet seçerek teklif isteyebilirsiniz.</p>@endif
+            @if ($cat['parent'])<p class="lead dark">{{ $cat['name'] }} grubundaki ürünlerden ölçü ve adet seçerek teklif isteyebilirsiniz.</p>@endif
         </div>
         <button class="btn btn-accent" type="button" data-open-quote data-quote-group="{{ Catalog::topOf($cat['slug'])['slug'] }}">Bu gruptan teklif al</button>
     </header>
@@ -24,7 +24,7 @@
     @if ($children)
         <nav class="chips" aria-label="Alt gruplar">
             @foreach ($children as $c)
-                <a class="chip" href="#{{ $c['slug'] }}">{{ $c['name'] }} <small>{{ count(Catalog::productsIn($c['slug'])) }}</small></a>
+                <a class="chip" href="#{{ $c['slug'] }}">{{ $c['name'] }}</a>
             @endforeach
         </nav>
     @endif

@@ -209,6 +209,24 @@ class Catalog
         return $out;
     }
 
+    /** php artisan agaz:logos ile resmî sitelerden alınan marka logoları */
+    public static function brandLogos(): array
+    {
+        $f = public_path('img/brands/map.json');
+        if (! is_file($f)) {
+            return [];
+        }
+        $v = substr((string) filemtime($f), -6);
+        $out = [];
+        foreach (json_decode(file_get_contents($f), true) ?: [] as $b => $r) {
+            if (! empty($r['src']) && empty($r['hidden'])) {
+                $out[$b] = ['src' => asset(ltrim($r['src'], '/')).'?v='.$v, 'light' => ! empty($r['light'])];
+            }
+        }
+
+        return $out;
+    }
+
     /** Ürün açıklaması: kategori bağlamından tutarlı, kısa özet */
     public static function summary(array $p): string
     {

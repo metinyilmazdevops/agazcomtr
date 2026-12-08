@@ -8,7 +8,7 @@
     <p class="lead dark">1000+ ürün ve modeli, 100+ markayı {{ count($tops) }} ana grupta topladık. Grup seçin ya da üstteki arama kutusunu kullanın.</p>
     @foreach ($tops as $t)
         <section class="group-block">
-            <h2><a href="{{ url($t['slug']) }}">{{ $t['name'] }}</a> <small>{{ \App\Support\Catalog::countUnder($t['slug']) }} ürün</small></h2>
+            <h2><a href="{{ url($t['slug']) }}">{{ $t['name'] }}</a></h2>
             <div class="chips">
                 @forelse (\App\Support\Catalog::children($t['slug']) as $c)
                     <a class="chip" href="{{ url($c['slug']) }}">{{ $c['name'] }}</a>
