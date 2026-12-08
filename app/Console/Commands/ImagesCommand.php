@@ -301,7 +301,7 @@ class ImagesCommand extends Command
                 $H += $rh;
             }
             $H += $gap * (count($rows) - 1);
-            $score = abs(log($W / max(1, $H)));
+            $score = max($W, $H); // kareye sığınca en büyük görünen düzen
             if (! $best || $score < $best[0]) {
                 $best = [$score, $rows, $W, $H];
             }
