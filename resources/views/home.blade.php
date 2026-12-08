@@ -33,14 +33,14 @@
         </article>
         @endforeach
     </div>
+    <button class="sl-arrow sl-prev" type="button" aria-label="Önceki slayt"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="sl-arrow sl-next" type="button" aria-label="Sonraki slayt"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     <div class="wrap slider-ui">
-        <button class="sl-prev" type="button" aria-label="Önceki">‹</button>
         <div class="sl-dots" role="tablist">
             @foreach ($slides as $i => $s)
                 <button type="button" role="tab" aria-label="{{ $s['title'] }}" @if ($i === 0) aria-selected="true" @endif data-go="{{ $i }}"></button>
             @endforeach
         </div>
-        <button class="sl-next" type="button" aria-label="Sonraki">›</button>
     </div>
 </section>
 

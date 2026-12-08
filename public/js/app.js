@@ -38,22 +38,42 @@
       slides.forEach((s, n) => $$('a,button', s).forEach(el => el.tabIndex = n === i ? 0 : -1));
     };
     slides.forEach((s, n) => $$('a,button', s).forEach(el => el.tabIndex = n === 0 ? 0 : -1));
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const play = () => { if (!reduce) { clearInterval(timer); timer = setInterval(() => go(i + 1), 2000); } };
-    $('.sl-next')?.addEventListener('click', () => { go(i + 1); play(); });
-    $('.sl-prev')?.addEventListener('click', () => { go(i - 1); play(); });
+    /* Otomatik geçiş her zaman açık (2 sn); kullanıcı etkileşiminden sonra sayaç baştan başlar */
+    const play = () => { clearInterval(timer); timer = setInterval(() => go(i + 1), 2000); };
+    const step = (d) => { go(i + d); play(); };
+    $('.sl-next')?.addEventListener('click', () => step(1));
+    $('.sl-prev')?.addEventListener('click', () => step(-1));
     dots.forEach((d, n) => d.addEventListener('click', () => { go(n); play(); }));
     const hero = $('.hero');
-    hero.addEventListener('mouseenter', () => clearInterval(timer));
-    hero.addEventListener('mouseleave', play);
-    let x0 = null;
-    hero.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-    hero.addEventListener('touchend', e => {
+    /* Dokunma / fare ile sürükleme (mobil + PC) */
+    let x0 = null, y0 = null, dragged = false;
+    hero.addEventListener('pointerdown', e => {
+      if (e.target.closest('.sl-arrow,.sl-dots')) return;
+      x0 = e.clientX; y0 = e.clientY; dragged = false;
+    });
+    hero.addEventListener('pointermove', e => {
+      if (x0 !== null && Math.abs(e.clientX - x0) > 10) { dragged = true; hero.classList.add('is-drag'); }
+    });
+    const end = e => {
       if (x0 === null) return;
-      const dx = e.changedTouches[0].clientX - x0;
-      if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); play(); }
-      x0 = null;
+      const dx = e.clientX - x0, dy = e.clientY - y0;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+      x0 = null; hero.classList.remove('is-drag');
+    };
+    hero.addEventListener('pointerup', end);
+    hero.addEventListener('pointercancel', () => { x0 = null; hero.classList.remove('is-drag'); });
+    hero.addEventListener('click', e => { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+    hero.addEventListener('dragstart', e => e.preventDefault());
+    /* Touchpad yatay kaydırma */
+    let wheelLock = 0;
+    hero.addEventListener('wheel', e => {
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaX) > 25 && Date.now() > wheelLock) {
+        wheelLock = Date.now() + 600; step(e.deltaX > 0 ? 1 : -1);
+      }
     }, { passive: true });
+    /* Klavye */
+    hero.tabIndex = -1;
+    hero.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
     document.addEventListener('visibilitychange', () => document.hidden ? clearInterval(timer) : play());
     play();
   }
