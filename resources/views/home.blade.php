@@ -46,8 +46,8 @@
 
 <section class="trust">
     <div class="wrap trust-grid">
-        <div><b>{{ count(\App\Support\Catalog::products()) }}+</b><span>ürün ve model</span></div>
-        <div><b>{{ count(\App\Support\Catalog::brands()) }}</b><span>marka</span></div>
+        <div><b>1000+</b><span>ürün ve model</span></div>
+        <div><b>100+</b><span>marka</span></div>
         <div><b>Aynı gün</b><span>teklif dönüşü</span></div>
         <div><b>Türkiye</b><span>geneline gönderim</span></div>
     </div>

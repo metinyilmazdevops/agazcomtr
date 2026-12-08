@@ -5,7 +5,7 @@
 <div class="wrap page">
     @include('partials.crumbs', ['crumbs' => [['name' => 'Ana Sayfa', 'url' => url('/')], ['name' => 'Ürünler', 'url' => route('products')]]])
     <h1>Ürünler</h1>
-    <p class="lead dark">{{ count(\App\Support\Catalog::products()) }} ürün ve modeli {{ count($tops) }} ana grupta topladık. Grup seçin ya da üstteki arama kutusunu kullanın.</p>
+    <p class="lead dark">1000+ ürün ve modeli, 100+ markayı {{ count($tops) }} ana grupta topladık. Grup seçin ya da üstteki arama kutusunu kullanın.</p>
     @foreach ($tops as $t)
         <section class="group-block">
             <h2><a href="{{ url($t['slug']) }}">{{ $t['name'] }}</a> <small>{{ \App\Support\Catalog::countUnder($t['slug']) }} ürün</small></h2>
