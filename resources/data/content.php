@@ -252,10 +252,10 @@ return [
     'brand_logo_fix' => [
         'Link-Seal' => 'wordmark',
         'Elgas' => 'wordmark',
-        'Dungs' => 'dark',
+        'Dungs' => 'wordmark',
         'Gazkon' => 'light',
         'GECA' => 'light',
-        'İtek' => 'light',
+        'İtek' => 'wordmark',
         'Pietro Fiorentini' => 'https://www.fiorentini.com/wp-content/uploads/2020/11/logo.svg',
     ],
 
