@@ -41,7 +41,7 @@ class Catalog
                 }
                 unset($p);
             }
-            self::$data = ['categories' => $cats, 'products' => $products];
+            self::$data = ['categories' => $cats, 'products' => $products, 'redirects' => $raw['redirects'] ?? []];
         }
 
         return self::$data;
@@ -87,6 +87,12 @@ class Catalog
     public static function product(string $slug): ?array
     {
         return self::products()[$slug] ?? null;
+    }
+
+    /** Kaldırılan ürünlerin 301 ile yönlendirileceği adres (genelde marka kategorisi) */
+    public static function redirectFor(string $slug): ?string
+    {
+        return self::data()['redirects'][$slug] ?? null;
     }
 
     public static function topCategories(): array
@@ -230,6 +236,9 @@ class Catalog
     /** Ürün açıklaması: kategori bağlamından tutarlı, kısa özet */
     public static function summary(array $p): string
     {
+        if (! empty($p['summary'])) {
+            return $p['summary'];
+        }
         $cat = self::category($p['category']);
         $brand = in_array($p['brand'], ['Çeşitli', 'Agaz'], true) ? '' : $p['brand'].' markalı ';
         $vars = count($p['variants']) > 1 ? ' '.count($p['variants']).' farklı ölçü seçeneğiyle' : '';

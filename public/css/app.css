@@ -396,3 +396,18 @@ select.need,.variants.need{outline:2px solid #e74c3c;outline-offset:2px;border-r
 .slide-tiles img{max-width:100%;height:auto}
 
 @media (min-width:821px){.slide-grid{padding-left:64px;padding-right:64px}}
+
+/* Teknik özellik tablosu (resmî marka verisi): mobilde yatay kaydırma, ilk sütun sabit */
+.spec-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 8px;border:1px solid var(--line);border-radius:var(--r)}
+.spec-scroll:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.spec-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
+.spec-table.is-wide{min-width:560px}
+.spec-table th,.spec-table td{padding:10px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.spec-table thead th{border-top:0;font-size:13px;font-weight:700;white-space:nowrap}
+.spec-table tbody tr:first-child th,.spec-table tbody tr:first-child td{border-top:0}
+.spec-table thead + tbody tr:first-child th,.spec-table thead + tbody tr:first-child td{border-top:1px solid var(--line)}
+.spec-table th[scope=row]{font-weight:600;min-width:150px}
+.spec-table.is-wide th[scope=row]{position:sticky;left:0;background:var(--white);box-shadow:1px 0 0 var(--line)}
+.spec-table td{white-space:nowrap}
+.spec-note{font-size:13px;opacity:.75;margin:0 0 24px}
+@media (max-width:640px){.spec-table{font-size:14px}.spec-table th,.spec-table td{padding:9px 10px}.spec-table th[scope=row]{min-width:130px}}

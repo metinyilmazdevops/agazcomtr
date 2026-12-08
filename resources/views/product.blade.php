@@ -80,8 +80,28 @@
                 <div><dt>Ürün grubu</dt><dd><a href="{{ url($cat['slug']) }}">{{ $cat['name'] }}</a></dd></div>
                 @if ($top && $top['slug'] !== $cat['slug'])<div><dt>Ana grup</dt><dd><a href="{{ url($top['slug']) }}">{{ $top['name'] }}</a></dd></div>@endif
                 @if (count($p['variants']) > 0)<div><dt>Ölçü / model</dt><dd>{{ implode(' · ', array_column($p['variants'], 'label')) }}</dd></div>@endif
-                <div><dt>Teknik föy</dt><dd>@if ($brandUrl)<a href="{{ $brandUrl }}" target="_blank" rel="noopener nofollow">Üreticinin resmî sitesi ↗</a> · @endif Teklifle birlikte gönderilir</dd></div>
+                <div><dt>Teknik föy</dt><dd>@if (! empty($p['source_url']))<a href="{{ $p['source_url'] }}" target="_blank" rel="noopener nofollow">Üreticinin resmî ürün sayfası ↗</a> · @elseif ($brandUrl)<a href="{{ $brandUrl }}" target="_blank" rel="noopener nofollow">Üreticinin resmî sitesi ↗</a> · @endif Teklifle birlikte gönderilir</dd></div>
             </dl>
+            @if (! empty($p['features']))
+                <h3>Öne çıkan özellikler</h3>
+                <ul class="ticks">@foreach ($p['features'] as $f)<li>{{ $f }}</li>@endforeach</ul>
+            @endif
+            @if (! empty($p['specs']['rows']))
+                <h3>Teknik özellikler</h3>
+                <div class="spec-scroll" role="region" aria-label="Teknik özellikler tablosu" tabindex="0">
+                    <table class="spec-table @if (count($p['specs']['cols']) > 2) is-wide @endif">
+                        @if (! empty($p['specs']['cols']))
+                            <thead><tr><th scope="col">Özellik</th>@foreach ($p['specs']['cols'] as $c)<th scope="col">{{ $c }}</th>@endforeach</tr></thead>
+                        @endif
+                        <tbody>
+                            @foreach ($p['specs']['rows'] as $r)
+                                <tr><th scope="row">{{ $r[0] }}</th>@foreach (array_slice($r, 1) as $v)<td>{{ $v }}</td>@endforeach</tr>
+                            @endforeach
+                        </tbody>
+                    </table>
+                </div>
+                <p class="spec-note">Değerler üreticinin resmî sitesinden alınmıştır. Kesin bilgi için teknik föyü isteyin.</p>
+            @endif
             @if ($content['intro'])
                 <h3>Bu ürün grubu hakkında</h3>
                 <p>{{ $content['intro'] }}</p>
