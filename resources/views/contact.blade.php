@@ -16,9 +16,7 @@
             <div class="ccard"><h2>Hızlı teklif</h2><p>Ürün, ölçü ve adet seçip WhatsApp ya da e-postayla gönderin.</p><button class="btn btn-accent btn-sm" type="button" data-open-quote>Teklif Al</button></div>
         </div>
         <div class="map">
-            <button class="map-load" type="button" data-map="https://www.google.com/maps?q={{ $q }}&output=embed">
-                <span>Haritayı göster</span><small>Google Haritalar yüklenir</small>
-            </button>
+            <iframe src="https://www.google.com/maps?q={{ $q }}&output=embed" title="Agaz Mühendislik konum haritası" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
     </div>
 </div>

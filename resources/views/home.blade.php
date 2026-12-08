@@ -65,7 +65,6 @@
                 <a class="cat" href="{{ url($t['slug']) }}">
                     <span class="cat-img">@if ($img)<img src="{{ $img }}" alt="{{ $t['name'] }}" loading="lazy" decoding="async" width="160" height="160">@endif</span>
                     <span class="cat-name">{{ $t['name'] }}</span>
-                    <span class="cat-count">{{ \App\Support\Catalog::countUnder($t['slug']) }} ürün</span>
                 </a>
             @endforeach
         </div>

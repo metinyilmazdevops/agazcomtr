@@ -6,8 +6,15 @@
     @include('partials.crumbs', ['crumbs' => [['name' => 'Ana Sayfa', 'url' => url('/')], ['name' => 'Markalar', 'url' => route('brands')]]])
     <h1>Markalar</h1>
     <div class="brand-grid">
+        @php $logos = \App\Support\Catalog::brandLogos(); @endphp
         @foreach ($brands as $b => $n)
-            <a class="brand" href="{{ route('search', ['q' => $b]) }}"><b>{{ $b }}</b><small>{{ $n }} ürün</small></a>
+            @php $lg = $logos[$b] ?? null; @endphp
+            <a class="brand @if ($lg && $lg['light']) is-light @endif" href="{{ route('search', ['q' => $b]) }}">
+                <span class="brand-logo">
+                    @if ($lg)<img src="{{ $lg['src'] }}" alt="{{ $b }} logosu" loading="lazy" decoding="async">@else<span class="brand-word">{{ $b }}</span>@endif
+                </span>
+                <span class="brand-name">{{ $b }}</span>
+            </a>
         @endforeach
     </div>
 </div>
