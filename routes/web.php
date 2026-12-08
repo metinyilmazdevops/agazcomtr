@@ -7,7 +7,7 @@ use App\Http\Controllers\SiteController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('giris', [GateController::class, 'form'])->name('gate.form');
-Route::post('giris', [GateController::class, 'login'])->middleware('throttle:10,1')->name('gate.login');
+Route::post('giris', [GateController::class, 'login'])->middleware('throttle:20,1')->name('gate.login');
 Route::post('cikis', [GateController::class, 'logout'])->name('gate.logout');
 
 Route::get('robots.txt', [SeoController::class, 'robots']);

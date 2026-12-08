@@ -15,7 +15,7 @@ class GateController extends Controller
     public function login(Request $request)
     {
         $key = 'gate:'.$request->ip();
-        if (RateLimiter::tooManyAttempts($key, 5)) {
+        if (RateLimiter::tooManyAttempts($key, 10)) {
             $wait = RateLimiter::availableIn($key);
 
             return back()->withErrors(['user' => "Çok fazla deneme. {$wait} saniye sonra tekrar deneyin."]);
