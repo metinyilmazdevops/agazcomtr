@@ -131,7 +131,10 @@
     vs.forEach(v => vSel.append(opt(v, v)));
     vSel.disabled = !vs.length;
     if (vs.length === 1) vSel.value = vs[0];
+    $('#q-unit').value = $('#q-unit').textContent = f?.p.u || 'adet';
+    $('#q-variant-hint').hidden = true; vSel.classList.remove('need');
   };
+  vSel?.addEventListener('change', () => { $('#q-variant-hint').hidden = true; vSel.classList.remove('need'); });
   gSel?.addEventListener('change', fillProducts);
   pSel?.addEventListener('change', fillVariants);
 
@@ -158,15 +161,15 @@
   $('#q-add')?.addEventListener('click', () => {
     const f = findProduct(pSel.value);
     if (!f) { setMsg('Lütfen bir ürün seçin.', 'err'); pSel.focus(); return; }
-    if (f.p.v.length && !vSel.value) { setMsg('Lütfen ölçü / model seçin.', 'err'); vSel.focus(); return; }
-    addItem({ product: f.p.s, name: f.p.n, variant: vSel.value || '', qty: Math.max(1, parseInt($('#q-qty').value, 10) || 1), unit: $('#q-unit').value });
+    if (f.p.v.length && !vSel.value) { $('#q-variant-hint').hidden = false; vSel.classList.add('need'); vSel.focus(); return; }
+    addItem({ product: f.p.s, name: f.p.n, variant: vSel.value || '', qty: Math.max(1, parseInt($('#q-qty').value, 10) || 1), unit: f.p.u || 'adet' });
     renderList(); setMsg('', '');
     toast("✓ Listeye eklendi");
     const last = list.lastElementChild;
     if (last) { last.classList.add('is-new'); setTimeout(() => last.classList.remove('is-new'), 1600); }
     /* Formun üst kısmını yeni ürün seçimi için boşalt */
     gSel.value = ''; fillProducts();
-    $('#q-qty').value = 1; $('#q-unit').value = 'adet';
+    $('#q-qty').value = 1;
     gSel.focus({ preventScroll: true });
     $('.q-add')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
@@ -176,7 +179,7 @@
 
   const setMsg = (t, cls = '') => { msg.textContent = t; msg.className = 'q-msg ' + cls; };
 
-  const openSheet = async (group) => {
+  const openSheet = async (group, product) => {
     lastFocus = document.activeElement;
     sheet.hidden = false; backdrop.hidden = false;
     requestAnimationFrame(() => sheet.classList.add('is-open'));
@@ -185,7 +188,16 @@
     renderList();
     try {
       await loadTree(); fillGroups();
+      const f = product ? findProduct(product) : null;
+      if (f) group = f.g.s;
       if (group) { gSel.value = group; fillProducts(); }
+      if (f) {
+        pSel.value = f.p.s; fillVariants();
+        $('#q-qty').value = 1;
+        $('.q-add')?.classList.add('is-focus'); setTimeout(() => $('.q-add')?.classList.remove('is-focus'), 1400);
+        setTimeout(() => (f.p.v.length > 1 ? vSel : $('#q-qty')).focus(), 350);
+        return;
+      }
     } catch { setMsg('Ürün listesi yüklenemedi. Ürünleri not alanına yazabilirsiniz.', 'err'); }
     $('.sheet-close').focus();
   };
@@ -206,20 +218,32 @@
   $('.sheet-handle')?.addEventListener('touchstart', e => { y0 = e.touches[0].clientY; }, { passive: true });
   $('.sheet-handle')?.addEventListener('touchend', e => { if (y0 !== null && e.changedTouches[0].clientY - y0 > 60) closeSheet(); y0 = null; }, { passive: true });
 
-  /* Kartlardan / üründen listeye ekleme */
+  /* Kartlardan: formu o ürünle açar, ölçü ve miktar orada seçilir. Ürün sayfasından: ölçü seçimi zorunlu. */
   document.addEventListener('click', async (e) => {
     const b = e.target.closest('[data-add-quote],[data-pdp-add]');
     if (!b) return;
-    const slug = b.dataset.addQuote || b.dataset.pdpAdd;
+    e.preventDefault();
+    if (b.dataset.addQuote) { openSheet(null, b.dataset.addQuote); return; }
+    const slug = b.dataset.pdpAdd;
     try { await loadTree(); } catch {}
     const f = findProduct(slug);
-    const variantBtn = b.dataset.pdpAdd ? $('.variant.is-on') : null;
-    const name = f?.p.n || b.closest('.card')?.querySelector('h3')?.textContent || slug;
-    const variant = variantBtn?.dataset.label || (f && f.p.v.length === 1 ? f.p.v[0] : '');
-    const qty = b.dataset.pdpAdd ? Math.max(1, parseInt($('#pdp-qty').value, 10) || 1) : 1;
-    addItem({ product: slug, name, variant, qty, unit: 'adet' });
+    const vb = $$('.variant');
+    const on = $('.variant.is-on');
+    if (vb.length > 1 && !on) {
+      const box = $('#pdp-variant');
+      box.classList.add('need'); box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      toast('Lütfen önce ölçü / model seçin');
+      setTimeout(() => box.classList.remove('need'), 1800);
+      vb[0].focus({ preventScroll: true });
+      return;
+    }
+    const name = f?.p.n || document.querySelector('h1')?.textContent || slug;
+    const variant = on?.dataset.label || (f && f.p.v.length === 1 ? f.p.v[0] : '');
+    const qty = Math.max(1, parseInt($('#pdp-qty').value, 10) || 1);
+    const unit = f?.p.u || 'adet';
+    addItem({ product: slug, name, variant, qty, unit });
     b.classList.add('done');
-    toast(`Teklif listesine eklendi: ${name}${variant ? ' (' + variant + ')' : ''}`);
+    toast(`✓ ${qty} ${unit} listeye eklendi`);
   });
 
   /* Gönderim */

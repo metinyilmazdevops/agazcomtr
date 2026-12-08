@@ -15,5 +15,5 @@
             @if (count($p['variants']) > 1)<span class="card-meta">{{ count($p['variants']) }} ölçü seçeneği</span>@endif
         </div>
     </a>
-    <button class="card-add" type="button" data-add-quote="{{ $p['slug'] }}" aria-label="{{ $p['name'] }} teklif listesine ekle">+ Teklif</button>
+    <button class="card-add" type="button" data-add-quote="{{ $p['slug'] }}" aria-label="{{ $p['name'] }} için teklif iste">+ Teklif</button>
 </article>

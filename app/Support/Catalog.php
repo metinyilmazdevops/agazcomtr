@@ -185,6 +185,32 @@ class Catalog
     }
 
     /** Teklif formu için hafif JSON (grup > ürün > ölçü) */
+    /** Ürün grubuna ve ürüne göre teklif birimi (kullanıcı seçmez). */
+    public static function unit(array $p): string
+    {
+        $slug = $p['slug'];
+        $map = [
+            'pe80-sdr11-dogalgaz-borusu' => 'metre',
+            'pe100-hdpe-sdr11-16-su-borusu' => 'metre',
+            'pp-r-temiz-su-ekpas' => 'metre',
+            'sicak-sargi-bandi' => 'rulo',
+            'soguk-sargi-bandi' => 'rulo',
+            'dogalgaz-ikaz-banti' => 'rulo',
+            'primer-astar' => 'teneke',
+            'solvent-mendil' => 'paket',
+            'coklu-tuplu-sistemler' => 'takım',
+            'borulu-flans-grubu' => 'takım',
+        ];
+        if (isset($map[$slug])) {
+            return $map[$slug];
+        }
+        if (($p['top'] ?? '') === 'pe80-dogalgaz-borulari') {
+            return 'metre';
+        }
+
+        return 'adet';
+    }
+
     public static function quoteTree(): array
     {
         $tree = [];
@@ -195,6 +221,7 @@ class Catalog
                     's' => $p['slug'],
                     'n' => $p['name'],
                     'v' => array_values(array_map(fn ($v) => $v['label'], $p['variants'])),
+                    'u' => self::unit($p),
                 ];
             }
             $tree[] = ['s' => $top['slug'], 'n' => $top['name'], 'p' => $items];

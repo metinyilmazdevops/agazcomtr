@@ -39,19 +39,21 @@
 
             <div class="buybox">
                 @if (count($p['variants']) > 0)
-                    <label class="lbl" for="pdp-variant">Ölçü / model</label>
+                    <label class="lbl" for="pdp-variant">Ölçü / model @if (count($p['variants']) > 1)<span class="req">seçin</span>@endif</label>
                     <div class="variants" id="pdp-variant" role="radiogroup">
                         @foreach ($p['variants'] as $v)
-                            <button type="button" role="radio" class="variant @if ($loop->first) is-on @endif" aria-checked="{{ $loop->first ? 'true' : 'false' }}" data-label="{{ $v['label'] }}" data-buy="{{ $v['buy'] }}" data-img="{{ $v['image'] }}">{{ $v['label'] }}</button>
+                            @php $on = count($p['variants']) === 1; @endphp
+                            <button type="button" role="radio" class="variant @if ($on) is-on @endif" aria-checked="{{ $on ? 'true' : 'false' }}" data-label="{{ $v['label'] }}" data-buy="{{ $v['buy'] }}" data-img="{{ $v['image'] }}">{{ $v['label'] }}</button>
                         @endforeach
                     </div>
                 @endif
                 <div class="buy-row">
                     <span class="stepper">
                         <button type="button" data-pdp-step="-1" aria-label="Azalt">−</button>
-                        <input id="pdp-qty" type="number" inputmode="numeric" min="1" value="1" aria-label="Adet">
+                        <input id="pdp-qty" type="number" inputmode="numeric" min="1" value="1" aria-label="Miktar ({{ \App\Support\Catalog::unit($p) }})">
                         <button type="button" data-pdp-step="1" aria-label="Artır">+</button>
                     </span>
+                    <span class="unit-tag">{{ \App\Support\Catalog::unit($p) }}</span>
                     <button type="button" class="btn btn-accent grow" data-pdp-add="{{ $p['slug'] }}">Teklif listesine ekle</button>
                 </div>
                 <div class="buy-row">

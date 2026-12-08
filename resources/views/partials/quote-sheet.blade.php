@@ -21,6 +21,7 @@
                 </label>
                 <label>Ölçü / model
                     <select id="q-variant" disabled><option value="">—</option></select>
+                    <small class="q-hint" id="q-variant-hint" hidden>Lütfen ölçü / model seçin</small>
                 </label>
                 <div class="q-qty">
                     <label>Miktar
@@ -30,9 +31,9 @@
                             <button type="button" data-step="1" aria-label="Artır">+</button>
                         </span>
                     </label>
-                    <label>Birim
-                        <select id="q-unit"><option>adet</option><option>metre</option><option>takım</option><option>kg</option><option>paket</option></select>
-                    </label>
+                    <div class="q-unit-box"><span class="lbl-like">Birim</span>
+                        <output id="q-unit" aria-live="polite">adet</output>
+                    </div>
                 </div>
                 <button type="button" class="btn btn-dark" id="q-add">+ Listeye ekle / Yeni ürün seç</button>
             </div>
