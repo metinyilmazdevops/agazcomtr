@@ -48,7 +48,7 @@ class ImagesCommand extends Command
                 $this->warn('indirilemedi: '.$url);
                 continue;
             }
-            [$out, $parts] = $this->process($im, $size, substr($bin, 0, 2) !== "\xFF\xD8"); // JPEG dışı (webp, avif, png): saydamlık siyah okunabiliyor
+            [$out, $parts] = $this->process($im, $size, true); // saydam kaynak, sunucuda ya da CDN'de siyah zemine düşebiliyor
             $webp ? imagewebp($out, public_path(ltrim($rel, '/')), 82) : imagejpeg($out, public_path(ltrim($rel, '/')), 85);
             $map[$url] = ['src' => $rel, 'parts' => $parts, 'w' => imagesx($im), 'h' => imagesy($im)];
             imagedestroy($im);
@@ -88,7 +88,7 @@ class ImagesCommand extends Command
 
     private function download(string $url): ?string
     {
-        $ctx = stream_context_create(['http' => ['timeout' => 25, 'user_agent' => 'AgazImageBot/1.0'], 'ssl' => ['verify_peer' => true]]);
+        $ctx = stream_context_create(['http' => ['timeout' => 25, 'user_agent' => 'AgazImageBot/1.0', 'header' => "Accept: image/webp,image/png,image/*;q=0.8\r\n"], 'ssl' => ['verify_peer' => true]]);
         $bin = @file_get_contents($url, false, $ctx);
 
         return $bin === false ? null : $bin;
@@ -136,7 +136,8 @@ class ImagesCommand extends Command
         $w = imagesx($im);
         $h = imagesy($im);
         foreach ([[0, 0], [$w - 1, 0], [0, $h - 1], [$w - 1, $h - 1]] as [$x, $y]) {
-            if ((imagecolorat($im, $x, $y) & 0xFFFFFF) !== 0) {
+            $c = imagecolorat($im, $x, $y);
+            if ((($c >> 16) & 255) > 10 || (($c >> 8) & 255) > 10 || ($c & 255) > 10) {
                 return null;
             }
         }
