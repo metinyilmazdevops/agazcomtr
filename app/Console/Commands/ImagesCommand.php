@@ -228,12 +228,12 @@ class ImagesCommand extends Command
     }
 
     /**
-     * Profilde boşluklarla ayrılmış dolu aralıklar. Boşluk: uzunluğun %2'si (en az 6 px)
+     * Profilde boşluklarla ayrılmış dolu aralıklar. Boşluk: uzunluğun %1,1'i (en az 5 px)
      * kadar neredeyse boş sütun. Çok küçük parçalar (yazı kırıntısı vb.) komşusuna katılır.
      */
     private function spans(array $prof, int $len, int $cross): array
     {
-        $gapMin = max(6, (int) round($len * 0.02));
+        $gapMin = max(5, (int) round($len * 0.011));
         $thr = max(1, (int) round($cross * 0.004));
         $spans = [];
         $start = null;
@@ -301,7 +301,7 @@ class ImagesCommand extends Command
                 $H += $rh;
             }
             $H += $gap * (count($rows) - 1);
-            $score = abs(log($W / max(1, $H)));
+            $score = max($W, $H); // kareye sığınca en büyük görünen düzen
             if (! $best || $score < $best[0]) {
                 $best = [$score, $rows, $W, $H];
             }

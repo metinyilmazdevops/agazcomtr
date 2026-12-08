@@ -19,9 +19,24 @@
 
   /* Mobil menü */
   const nav = $('.nav');
+  const setMenuTop = () => { const h = $('.site-header'); if (h) document.documentElement.style.setProperty('--menu-top', Math.max(0, h.getBoundingClientRect().bottom) + 'px'); };
   $('.nav-toggle')?.addEventListener('click', (e) => {
+    setMenuTop();
     const open = nav.classList.toggle('open');
+    document.documentElement.classList.toggle('menu-open', open);
     e.currentTarget.setAttribute('aria-expanded', open);
+  });
+  addEventListener('resize', setMenuTop);
+  // Mobil menüde ürün grupları başlığa dokununca açılır/kapanır
+  const mobileNav = matchMedia('(max-width:1080px)');
+  const cols = $$('.mega-col');
+  const shutAll = () => cols.forEach(c => c.classList.toggle('is-shut', mobileNav.matches));
+  shutAll(); mobileNav.addEventListener('change', shutAll);
+  cols.forEach(c => {
+    const h = $('.mega-h', c);
+    const t = () => { if (mobileNav.matches) c.classList.toggle('is-shut'); };
+    h?.addEventListener('click', t);
+    h?.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t(); } });
   });
 
   /* Slider */
@@ -328,4 +343,14 @@
     const long = q.placeholder, mq = matchMedia('(max-width:820px)');
     const set = () => { q.placeholder = mq.matches ? q.dataset.phShort : long; };
     set(); mq.addEventListener('change', set);
+})();
+
+// Ürünler menüsü: fare çaprazına giderken hemen kapanmasın (kısa gecikme)
+(() => {
+    const li = document.querySelector('.has-mega');
+    if (!li || !matchMedia('(hover:hover)').matches) return;
+    let t;
+    li.addEventListener('mouseenter', () => { clearTimeout(t); li.classList.add('is-open'); });
+    li.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => li.classList.remove('is-open'), 450); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') li.classList.remove('is-open'); });
 })();
