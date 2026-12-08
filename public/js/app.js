@@ -329,3 +329,13 @@
     const set = () => { q.placeholder = mq.matches ? q.dataset.phShort : long; };
     set(); mq.addEventListener('change', set);
 })();
+
+// Ürünler menüsü: fare çaprazına giderken hemen kapanmasın (kısa gecikme)
+(() => {
+    const li = document.querySelector('.has-mega');
+    if (!li || !matchMedia('(hover:hover)').matches) return;
+    let t;
+    li.addEventListener('mouseenter', () => { clearTimeout(t); li.classList.add('is-open'); });
+    li.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => li.classList.remove('is-open'), 450); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') li.classList.remove('is-open'); });
+})();

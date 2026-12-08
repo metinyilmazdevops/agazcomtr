@@ -119,8 +119,22 @@
             <ul id="menu">
                 <li class="has-mega"><a href="{{ route('products') }}">Ürünler</a>
                     <div class="mega">
-                        @foreach (Catalog::topCategories() as $t)
-                            <a href="{{ url($t['slug']) }}">@include('partials.cat-icon', ['slug' => $t['slug']])<span>{{ $t['name'] }}</span></a>
+                        @php
+                            $tops = Catalog::topCategories();
+                            $groups = Catalog::content('menu_groups') ?? [];
+                            $used = array_merge(...array_values($groups ?: [[]]));
+                            $rest = array_diff(array_keys($tops), $used);
+                            if ($rest) { $groups['Diğer'] = array_values($rest); }
+                        @endphp
+                        @foreach ($groups as $gName => $slugs)
+                            <div class="mega-col">
+                                <p class="mega-h">{{ $gName }}</p>
+                                @foreach ($slugs as $s)
+                                    @if (isset($tops[$s]))
+                                        <a href="{{ url($s) }}">@include('partials.cat-icon', ['slug' => $s])<span>{{ $tops[$s]['name'] }}</span></a>
+                                    @endif
+                                @endforeach
+                            </div>
                         @endforeach
                     </div>
                 </li>
