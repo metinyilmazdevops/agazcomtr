@@ -160,8 +160,15 @@
     if (!f) { setMsg('Lütfen bir ürün seçin.', 'err'); pSel.focus(); return; }
     if (f.p.v.length && !vSel.value) { setMsg('Lütfen ölçü / model seçin.', 'err'); vSel.focus(); return; }
     addItem({ product: f.p.s, name: f.p.n, variant: vSel.value || '', qty: Math.max(1, parseInt($('#q-qty').value, 10) || 1), unit: $('#q-unit').value });
-    renderList(); setMsg('Listeye eklendi.', 'ok');
-    $('#q-qty').value = 1;
+    renderList(); setMsg('', '');
+    toast("✓ Listeye eklendi");
+    const last = list.lastElementChild;
+    if (last) { last.classList.add('is-new'); setTimeout(() => last.classList.remove('is-new'), 1600); }
+    /* Formun üst kısmını yeni ürün seçimi için boşalt */
+    gSel.value = ''; fillProducts();
+    $('#q-qty').value = 1; $('#q-unit').value = 'adet';
+    gSel.focus({ preventScroll: true });
+    $('.q-add')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
   $$('.q-qty [data-step]').forEach(b => b.addEventListener('click', () => {
     const q = $('#q-qty'); q.value = Math.max(1, (parseInt(q.value, 10) || 1) + parseInt(b.dataset.step, 10));

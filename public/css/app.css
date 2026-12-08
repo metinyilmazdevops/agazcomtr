@@ -325,3 +325,6 @@ body.sheet-open{overflow:hidden}
   .grid2,.q-send{grid-template-columns:1fr}
 }
 @media (max-width:380px){.dock-btn span{font-size:.72rem}}
+
+.q-list li{transition:background .6s ease,box-shadow .6s ease}
+.q-list li.is-new{background:#fff4ec;box-shadow:0 0 0 2px var(--accent) inset}

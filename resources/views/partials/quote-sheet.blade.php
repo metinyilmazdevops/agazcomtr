@@ -34,7 +34,7 @@
                         <select id="q-unit"><option>adet</option><option>metre</option><option>takım</option><option>kg</option><option>paket</option></select>
                     </label>
                 </div>
-                <button type="button" class="btn btn-dark" id="q-add">+ Listeye ekle</button>
+                <button type="button" class="btn btn-dark" id="q-add">+ Listeye ekle / Yeni ürün seç</button>
             </div>
             <ol class="q-list" id="q-list" aria-live="polite"></ol>
             <p class="q-empty" id="q-empty">Listeniz boş. Ürün sayfalarındaki “Teklif listesine ekle” düğmesiyle de ekleyebilirsiniz.</p>
