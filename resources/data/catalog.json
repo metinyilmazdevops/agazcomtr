@@ -1,0 +1,4731 @@
+{
+ "categories": {
+  "basinc-dusurme-istasyonlari": {
+   "slug": "basinc-dusurme-istasyonlari",
+   "name": "Basınç Düşürme İstasyonları (RMS)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/RMS-B.jpg",
+   "parent": null,
+   "order": 0
+  },
+  "gaz-regulatorleri": {
+   "slug": "gaz-regulatorleri",
+   "name": "Gaz Regülatörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/gastech-r-serisi-regülatör.png",
+   "parent": null,
+   "order": 4
+  },
+  "gastech-regulatorler": {
+   "slug": "gastech-regulatorler",
+   "name": "Gastech Regülatörler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/gastech-r-serisi-regülatör.png",
+   "parent": "gaz-regulatorleri",
+   "order": 5
+  },
+  "servis-regulatorleri": {
+   "slug": "servis-regulatorleri",
+   "name": "Servis ve Emniyet Kapatmalı Regülatörler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/fiorentini-regülatör.jpg",
+   "parent": "gaz-regulatorleri",
+   "order": 8
+  },
+  "lpg-ve-propan-tup-sistemleri": {
+   "slug": "lpg-ve-propan-tup-sistemleri",
+   "name": "LPG ve Propan Tüp Sistemleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/novacomet_regülatör.jpg",
+   "parent": null,
+   "order": 14
+  },
+  "lpg-ve-propan-regulatorleri": {
+   "slug": "lpg-ve-propan-regulatorleri",
+   "name": "LPG ve Propan Regülatörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/bp_serisi.jpg",
+   "parent": "lpg-ve-propan-tup-sistemleri",
+   "order": 15
+  },
+  "selenoid-vanalar": {
+   "slug": "selenoid-vanalar",
+   "name": "Selenoid Vanalar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/geca-selenoid-vana.jpg",
+   "parent": null,
+   "order": 21
+  },
+  "geca-selenoid-vanalar": {
+   "slug": "geca-selenoid-vanalar",
+   "name": "GECA Selenoid Vanalar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/geca-manuel-resetli-selenoid-vana.png",
+   "parent": "selenoid-vanalar",
+   "order": 22
+  },
+  "eska-selenoid-vanalar": {
+   "slug": "eska-selenoid-vanalar",
+   "name": "ESKA Selenoid Vanalar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/eska-selenoid-vana.jpg",
+   "parent": "selenoid-vanalar",
+   "order": 28
+  },
+  "dogalgaz-filtreleri": {
+   "slug": "dogalgaz-filtreleri",
+   "name": "Doğalgaz Filtreleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/4401madas-disli-filtre.jpg",
+   "parent": null,
+   "order": 31
+  },
+  "tahliye-vanalari": {
+   "slug": "tahliye-vanalari",
+   "name": "Tahliye Vanaları (Relief Valf)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2002.png",
+   "parent": null,
+   "order": 37
+  },
+  "dungs-urunleri": {
+   "slug": "dungs-urunleri",
+   "name": "Dungs Ürünleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-gaz-multiblok-MB-DLE-403053-B01.png",
+   "parent": null,
+   "order": 42
+  },
+  "dungs-multibloklar": {
+   "slug": "dungs-multibloklar",
+   "name": "Dungs Multibloklar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-gaz-multiblok-MB-DLE-403053-B01.png",
+   "parent": "dungs-urunleri",
+   "order": 43
+  },
+  "basinc-prosestatlari": {
+   "slug": "basinc-prosestatlari",
+   "name": "Dungs Basınç Prosestatları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-prosestat-GW-A5.png",
+   "parent": "dungs-urunleri",
+   "order": 46
+  },
+  "dogalgaz-sayaclari": {
+   "slug": "dogalgaz-sayaclari",
+   "name": "Doğalgaz Sayaçları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/rotarymetre.png",
+   "parent": null,
+   "order": 49
+  },
+  "korrektorler": {
+   "slug": "korrektorler",
+   "name": "Korrektörler (Hacim Düzelticiler)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/mini_elcor_korrektor_1.png",
+   "parent": null,
+   "order": 56
+  },
+  "servis-kutusu-ve-ekipmanlari": {
+   "slug": "servis-kutusu-ve-ekipmanlari",
+   "name": "Doğalgaz Servis Kutuları ve Ekipmanları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/s300_dogalgaz_servis_kutusu.png",
+   "parent": null,
+   "order": 60
+  },
+  "servis-kutulari": {
+   "slug": "servis-kutulari",
+   "name": "Servis Kutuları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/s300_dogalgaz_servis_kutusu.png",
+   "parent": "servis-kutusu-ve-ekipmanlari",
+   "order": 61
+  },
+  "dogalgaz-servis-kutusu-valfleri": {
+   "slug": "dogalgaz-servis-kutusu-valfleri",
+   "name": "Servis Kutusu Vanaları (CAL)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15-CAL25.jpg",
+   "parent": "servis-kutusu-ve-ekipmanlari",
+   "order": 66
+  },
+  "dogalgaz-servis-kutusu-baglanti-elemanlari": {
+   "slug": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "name": "Servis Kutusu Bağlantı Elemanları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/S300-tipi-doğalgaz-servis-kutusu-dirseği.jpg",
+   "parent": "servis-kutusu-ve-ekipmanlari",
+   "order": 73
+  },
+  "deprem-algilama-cihazlari": {
+   "slug": "deprem-algilama-cihazlari",
+   "name": "Deprem Algılama Cihazları ve Deprem Vanaları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/sismik-mekanik-deprem-vanası.jpg",
+   "parent": null,
+   "order": 82
+  },
+  "elektronik-deprem-algilama-cihazlari": {
+   "slug": "elektronik-deprem-algilama-cihazlari",
+   "name": "Elektronik Deprem Sensörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/xx.jpg",
+   "parent": "deprem-algilama-cihazlari",
+   "order": 83
+  },
+  "elektromekanik-deprem-algilama-cihazlari": {
+   "slug": "elektromekanik-deprem-algilama-cihazlari",
+   "name": "Elektromekanik Deprem Sensörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/1-NOFIRE.jpg",
+   "parent": "deprem-algilama-cihazlari",
+   "order": 87
+  },
+  "mekanik-deprem-vanalari": {
+   "slug": "mekanik-deprem-vanalari",
+   "name": "Mekanik Deprem Vanaları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/sismik-mekanik-deprem-vanası.jpg",
+   "parent": "deprem-algilama-cihazlari",
+   "order": 90
+  },
+  "gaz-alarm-cihazlari": {
+   "slug": "gaz-alarm-cihazlari",
+   "name": "Gaz Alarm Cihazları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-gaz-alarm-cihazı.jpg",
+   "parent": null,
+   "order": 95
+  },
+  "seitron-domestik-gaz-alarm-cihazlari": {
+   "slug": "seitron-domestik-gaz-alarm-cihazlari",
+   "name": "Seitron Ev Tipi Gaz Alarm Cihazları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-gaz-alarm-cihazı.jpg",
+   "parent": "gaz-alarm-cihazlari",
+   "order": 96
+  },
+  "seitron-endustriyel-gaz-alarm-cihazlari": {
+   "slug": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "name": "Seitron Endüstriyel Gaz Kaçak Sistemleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/seitron-endüstriyel-gaz-alarm-cihazı.png",
+   "parent": "gaz-alarm-cihazlari",
+   "order": 106
+  },
+  "sismik-gaz-alarm-cihazlari": {
+   "slug": "sismik-gaz-alarm-cihazlari",
+   "name": "Sismik Gaz Alarm Cihazları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/sismik-gaz-alarm-cihazı.jpg",
+   "parent": "gaz-alarm-cihazlari",
+   "order": 127
+  },
+  "itek-gaz-alarm-cihazlari": {
+   "slug": "itek-gaz-alarm-cihazlari",
+   "name": "İtek Gaz Alarm Cihazları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/itek-gaz-alarm-cihazi.jpg",
+   "parent": "gaz-alarm-cihazlari",
+   "order": 131
+  },
+  "pe-fittings-ve-ek-parcalari": {
+   "slug": "pe-fittings-ve-ek-parcalari",
+   "name": "PE Fittings ve Ek Parçaları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-manşon-sdr11-pn16-1.jpg",
+   "parent": null,
+   "order": 137
+  },
+  "elektrofuzyon-ek-parcalar": {
+   "slug": "elektrofuzyon-ek-parcalar",
+   "name": "Elektrofüzyon (EF) Ek Parçalar SDR11 PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-manşon-sdr11-pn16-1.jpg",
+   "parent": "pe-fittings-ve-ek-parcalari",
+   "order": 138
+  },
+  "spigot-ek-parcalar": {
+   "slug": "spigot-ek-parcalar",
+   "name": "Spigot Ek Parçalar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/7-1.jpg",
+   "parent": "pe-fittings-ve-ek-parcalari",
+   "order": 156
+  },
+  "pe80-dogalgaz-borulari": {
+   "slug": "pe80-dogalgaz-borulari",
+   "name": "PE Borular",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/nnnnn-1.jpg",
+   "parent": null,
+   "order": 164
+  },
+  "dogalgaz-altyapi-malzemeleri": {
+   "slug": "dogalgaz-altyapi-malzemeleri",
+   "name": "Doğalgaz Altyapı Malzemeleri ve Ekipmanları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/LinkSeal-modüler-sızdırmazlık-contası-2.jpg",
+   "parent": null,
+   "order": 168
+  },
+  "altyapi-sarf-malzemeleri": {
+   "slug": "altyapi-sarf-malzemeleri",
+   "name": "Altyapı Sarf ve Montaj Malzemeleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/07/keson-izolatör-1.jpg",
+   "parent": "dogalgaz-altyapi-malzemeleri",
+   "order": 169
+  },
+  "pe-boru-ekipmanlari": {
+   "slug": "pe-boru-ekipmanlari",
+   "name": "PE Boru Montaj Ekipmanları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-kesme-makası-2.jpg",
+   "parent": "dogalgaz-altyapi-malzemeleri",
+   "order": 182
+  },
+  "tesisat-malzemeleri": {
+   "slug": "tesisat-malzemeleri",
+   "name": "Tesisat Malzemeleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/üç-yol.jpg",
+   "parent": null,
+   "order": 198
+  },
+  "manometreler": {
+   "slug": "manometreler",
+   "name": "Manometre ve Termometreler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/manometre.jpg",
+   "parent": "tesisat-malzemeleri",
+   "order": 199
+  },
+  "test-nipelleri": {
+   "slug": "test-nipelleri",
+   "name": "Doğalgaz Test Nipelleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/testvalf.jpg",
+   "parent": "tesisat-malzemeleri",
+   "order": 207
+  },
+  "tesisat-diger": {
+   "slug": "tesisat-diger",
+   "name": "Vana, İzolasyon ve Aksesuarlar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/3-yollu-vana-manifolt-2.jpg",
+   "parent": "tesisat-malzemeleri",
+   "order": 212
+  },
+  "flans-ve-fittingsler": {
+   "slug": "flans-ve-fittingsler",
+   "name": "Flanş ve Fittingsler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/wn-flans.jpg",
+   "parent": null,
+   "order": 218
+  },
+  "fleks-ve-kompansatorler": {
+   "slug": "fleks-ve-kompansatorler",
+   "name": "Fleks ve Kompansatörler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN1.jpg",
+   "parent": null,
+   "order": 232
+  },
+  "dogalgaz-kuresel-vana": {
+   "slug": "dogalgaz-kuresel-vana",
+   "name": "Doğalgaz Küresel Vanalar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/L1.jpg",
+   "parent": null,
+   "order": 241
+  },
+  "yangin-grubu": {
+   "slug": "yangin-grubu",
+   "name": "Yangın Söndürme Ekipmanları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/yangın-pompaları.jpg",
+   "parent": null,
+   "order": 246
+  },
+  "yangin-pompalari": {
+   "slug": "yangin-pompalari",
+   "name": "Yangın Pompaları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/fnsp-tipi-uçtan-emişli-yangın-pompası.jpg",
+   "parent": "yangin-grubu",
+   "order": 247
+  },
+  "yangin-dolaplari": {
+   "slug": "yangin-dolaplari",
+   "name": "Yangın Dolapları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/1-1.jpg",
+   "parent": "yangin-grubu",
+   "order": 255
+  },
+  "yangin-tupleri": {
+   "slug": "yangin-tupleri",
+   "name": "Yangın Tüpleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/kuru-kimyevi-tozlu-yangın-tüpü-6kg.jpg",
+   "parent": "yangin-grubu",
+   "order": 272
+  },
+  "yangin-sprinkleri": {
+   "slug": "yangin-sprinkleri",
+   "name": "Yangın Sprinklerleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/micromatic-model-m.png",
+   "parent": "yangin-grubu",
+   "order": 276
+  },
+  "isitma-sistemleri": {
+   "slug": "isitma-sistemleri",
+   "name": "Kombi, Radyatör ve Isıtma",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/turbotec-pro-8.jpg",
+   "parent": null,
+   "order": 278
+  },
+  "vaillant-kombiler": {
+   "slug": "vaillant-kombiler",
+   "name": "Vaillant Kombiler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/turbotec-pro-8.jpg",
+   "parent": "isitma-sistemleri",
+   "order": 279
+  },
+  "demirdokum-kombiler": {
+   "slug": "demirdokum-kombiler",
+   "name": "DemirDöküm Kombiler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdokum-nitron-plus-hermetik-kombi-1.png",
+   "parent": "isitma-sistemleri",
+   "order": 286
+  },
+  "e-c-a-kombiler": {
+   "slug": "e-c-a-kombiler",
+   "name": "E.C.A Kombiler",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/proteus-plus-blue_600x600.jpg",
+   "parent": "isitma-sistemleri",
+   "order": 293
+  },
+  "radyator-ve-denge-kabi": {
+   "slug": "radyator-ve-denge-kabi",
+   "name": "Radyatör ve Denge Kabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/RADYATÖR.jpg",
+   "parent": "isitma-sistemleri",
+   "order": 299
+  },
+  "siyah-dokum-fittings": {
+   "slug": "siyah-dokum-fittings",
+   "name": "Siyah Döküm (Temper) Fittings",
+   "image": null,
+   "parent": "flans-ve-fittingsler",
+   "order": 1053
+  },
+  "safegas-gaz-alarm-cihazlari": {
+   "slug": "safegas-gaz-alarm-cihazlari",
+   "name": "Safegas Gaz Alarm Cihazları",
+   "image": null,
+   "parent": "gaz-alarm-cihazlari",
+   "order": 1054
+  }
+ },
+ "products": {
+  "a-tipi-rms-a-basinc-dusurme-istasyonlari": {
+   "slug": "a-tipi-rms-a-basinc-dusurme-istasyonlari",
+   "name": "A Tipi (RMS-A) Basınç Düşürme İstasyonu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/rms-aa-kopya.jpg",
+   "brand": "Agaz",
+   "category": "basinc-dusurme-istasyonlari",
+   "top": "basinc-dusurme-istasyonlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 1,
+   "buy": null
+  },
+  "b-tipi-rms-b-basinc-dusurme-istasyonlari": {
+   "slug": "b-tipi-rms-b-basinc-dusurme-istasyonlari",
+   "name": "B Tipi (RMS-B) Basınç Düşürme İstasyonu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/RMS-B.jpg",
+   "brand": "Agaz",
+   "category": "basinc-dusurme-istasyonlari",
+   "top": "basinc-dusurme-istasyonlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 2,
+   "buy": null
+  },
+  "c-tipi-rms-c-basinc-dusurme-istasyonlari": {
+   "slug": "c-tipi-rms-c-basinc-dusurme-istasyonlari",
+   "name": "C Tipi (RMS-C) Basınç Düşürme İstasyonu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/DDD.jpg",
+   "brand": "Agaz",
+   "category": "basinc-dusurme-istasyonlari",
+   "top": "basinc-dusurme-istasyonlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 3,
+   "buy": null
+  },
+  "gastech-r-serisi-yuksek-basinc-regulatoru": {
+   "slug": "gastech-r-serisi-yuksek-basinc-regulatoru",
+   "name": "Gastech R Serisi Yüksek Basınç Regülatörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/gastech-r-serisi-regülatör.png",
+   "brand": "Gastech",
+   "category": "gastech-regulatorler",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 6,
+   "buy": null
+  },
+  "gastech-f-serisi-yuksek-basinc-regulatoru": {
+   "slug": "gastech-f-serisi-yuksek-basinc-regulatoru",
+   "name": "Gastech F Serisi Yüksek Basınç Regülatörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/04/gastech-f-serisi-regülatör.png",
+   "brand": "Gastech",
+   "category": "gastech-regulatorler",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 7,
+   "buy": null
+  },
+  "pietro-fiorentini-emn-kapatmali-yuksek-basinc-regulatorleri": {
+   "slug": "pietro-fiorentini-emn-kapatmali-yuksek-basinc-regulatorleri",
+   "name": "Pietro Fiorentini Emniyet Kapatmalı Yüksek Basınç Regülatörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/fiorentini-regülatör.jpg",
+   "brand": "Pietro Fiorentini",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 9,
+   "buy": null
+  },
+  "emniyet-kapatmali-regulatorler": {
+   "slug": "emniyet-kapatmali-regulatorler",
+   "name": "Emniyet Kapatmalı (Shut-off) Regülatörler",
+   "image": null,
+   "brand": "Madas, ESKA, Fangaz, FRS",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 10,
+   "buy": null
+  },
+  "emniyet-kapatmasiz-regulatorler-madas-eskafangazfrs": {
+   "slug": "emniyet-kapatmasiz-regulatorler-madas-eskafangazfrs",
+   "name": "Emniyet Kapatmasız Regülatörler",
+   "image": null,
+   "brand": "Madas, ESKA, Fangaz, FRS",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 11,
+   "buy": null
+  },
+  "kutu-servis-reguletorleri": {
+   "slug": "kutu-servis-reguletorleri",
+   "name": "Servis Kutusu Regülatörleri",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 12,
+   "buy": null
+  },
+  "esit-basinc-regulatorleri": {
+   "slug": "esit-basinc-regulatorleri",
+   "name": "Eşit Basınç Regülatörleri",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 13,
+   "buy": null
+  },
+  "orta-basinc-bp-serisi-regulatorler": {
+   "slug": "orta-basinc-bp-serisi-regulatorler",
+   "name": "Orta Basınç BP Serisi LPG Regülatörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/BP-1803.png",
+   "brand": "Novacomet",
+   "category": "lpg-ve-propan-regulatorleri",
+   "top": "lpg-ve-propan-tup-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 16,
+   "buy": null,
+   "image_low": true
+  },
+  "yuksek-basinc-ap-serisi-regulatorler": {
+   "slug": "yuksek-basinc-ap-serisi-regulatorler",
+   "name": "Yüksek Basınç AP Serisi LPG Regülatörleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/APR-8510.png",
+   "brand": "Novacomet",
+   "category": "lpg-ve-propan-regulatorleri",
+   "top": "lpg-ve-propan-tup-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 17,
+   "buy": null,
+   "image_low": true
+  },
+  "coklu-tuplu-sistemler": {
+   "slug": "coklu-tuplu-sistemler",
+   "name": "Çoklu Tüplü LPG Sistemleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/MCTR6700.jpg",
+   "brand": "Novacomet",
+   "category": "lpg-ve-propan-regulatorleri",
+   "top": "lpg-ve-propan-tup-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 18,
+   "buy": null,
+   "image_low": true
+  },
+  "domuz-kuyrugu": {
+   "slug": "domuz-kuyrugu",
+   "name": "LPG Domuz Kuyruğu Bağlantı Hortumu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/domuz_kuyruğu_1.png",
+   "brand": "Novacomet",
+   "category": "lpg-ve-propan-regulatorleri",
+   "top": "lpg-ve-propan-tup-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 19,
+   "buy": null,
+   "image_low": true
+  },
+  "lpg-baglanti-parcalari": {
+   "slug": "lpg-baglanti-parcalari",
+   "name": "LPG Bağlantı Parçaları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2021/06/bağlantı_parçaları.jpg",
+   "brand": "Novacomet",
+   "category": "lpg-ve-propan-regulatorleri",
+   "top": "lpg-ve-propan-tup-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 20,
+   "buy": null
+  },
+  "geca-normalde-acik-selenoid-vana-550mbar": {
+   "slug": "geca-normalde-acik-selenoid-vana-550mbar",
+   "name": "GECA Normalde Açık Selenoid Vana 550 mbar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/geca-na-550mbar-selenoid-vana-dişli.jpg",
+   "brand": "GECA",
+   "category": "geca-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 23,
+   "buy": null,
+   "image_low": true
+  },
+  "geca-normalde-acik-selenoid-vana-6-bar": {
+   "slug": "geca-normalde-acik-selenoid-vana-6-bar",
+   "name": "GECA Normalde Açık Selenoid Vana 6 bar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/geca-na-6bar-selenoid-vana-dişli.jpg",
+   "brand": "GECA",
+   "category": "geca-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 24,
+   "buy": null,
+   "image_low": true
+  },
+  "geca-normalde-kapali-selenoid-vana-550-mbar": {
+   "slug": "geca-normalde-kapali-selenoid-vana-550-mbar",
+   "name": "GECA Normalde Kapalı Selenoid Vana 550 mbar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/geca-normalde-kapalı-550mbar-dişli.jpg",
+   "brand": "GECA",
+   "category": "geca-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 25,
+   "buy": null,
+   "image_low": true
+  },
+  "geca-normalde-kapali-selenoid-vana-6bar": {
+   "slug": "geca-normalde-kapali-selenoid-vana-6bar",
+   "name": "GECA Normalde Kapalı Selenoid Vana 6 bar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/geca-normalde-kapalı-6bar-dişli.jpg",
+   "brand": "GECA",
+   "category": "geca-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 26,
+   "buy": null,
+   "image_low": true
+  },
+  "brulor-icin-otomatik-selenoid-vanalar": {
+   "slug": "brulor-icin-otomatik-selenoid-vanalar",
+   "name": "GECA Brülör İçin Otomatik Selenoid Vana",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/geca-otomatik-selenoid-vana-hızlı-açılıp-kapanan.jpg",
+   "brand": "GECA",
+   "category": "geca-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 27,
+   "buy": null,
+   "image_low": true
+  },
+  "eska-selenoid-vana-aluminyum-govde": {
+   "slug": "eska-selenoid-vana-aluminyum-govde",
+   "name": "ESKA Alüminyum Gövde Selenoid Vana",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/eska-selenoid-vana.jpg",
+   "brand": "ESKA",
+   "category": "eska-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 29,
+   "buy": null
+  },
+  "eska-selenoid-vana-pirinc-govde": {
+   "slug": "eska-selenoid-vana-pirinc-govde",
+   "name": "ESKA Pirinç Gövde Selenoid Vana",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/eska-selenoid-vana-pirinç.jpg",
+   "brand": "ESKA",
+   "category": "eska-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 30,
+   "buy": null,
+   "image_low": true
+  },
+  "filtre-disli": {
+   "slug": "filtre-disli",
+   "name": "Dişli Doğalgaz Filtresi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/4401madas-disli-filtre.jpg",
+   "brand": "Madas",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 32,
+   "buy": null,
+   "image_low": true
+  },
+  "filtre-flansli": {
+   "slug": "filtre-flansli",
+   "name": "Flanşlı Doğalgaz Filtresi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/4449madas-flanslı-filtre.jpg",
+   "brand": "Madas",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 33,
+   "buy": null
+  },
+  "celik-kartuslu-filtre": {
+   "slug": "celik-kartuslu-filtre",
+   "name": "Çelik Kartuşlu Filtre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/4455celik-filtre-kopya.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 34,
+   "buy": null,
+   "image_low": true
+  },
+  "filtre-kartusu": {
+   "slug": "filtre-kartusu",
+   "name": "Filtre Kartuşu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/CelikFiltreKartusu-kopya.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 35,
+   "buy": null
+  },
+  "konik-filtre": {
+   "slug": "konik-filtre",
+   "name": "Konik Filtre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/konik-filtreler.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 36,
+   "buy": null,
+   "image_low": true
+  },
+  "emniyet-tahliye-vanalari-relief-valf": {
+   "slug": "emniyet-tahliye-vanalari-relief-valf",
+   "name": "Emniyet Tahliye Vanası (Relief Valf)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2002.png",
+   "brand": "Çeşitli",
+   "category": "tahliye-vanalari",
+   "top": "tahliye-vanalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 38,
+   "buy": null
+  },
+  "emniyet-tahliye-vanalari-relief-valf-leser": {
+   "slug": "emniyet-tahliye-vanalari-relief-valf-leser",
+   "name": "LESER Emniyet Tahliye Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2004.jpg",
+   "brand": "LESER",
+   "category": "tahliye-vanalari",
+   "top": "tahliye-vanalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 39,
+   "buy": null,
+   "image_low": true
+  },
+  "uc-yollu-vana-manifolt": {
+   "slug": "uc-yollu-vana-manifolt",
+   "name": "Tahliye Vanası İçin 3 Yollu Vana (Manifold)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2003.png",
+   "brand": "Çeşitli",
+   "category": "tahliye-vanalari",
+   "top": "tahliye-vanalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 40,
+   "buy": null
+  },
+  "filtre-frans": {
+   "slug": "filtre-frans",
+   "name": "Yaylı Tip Tahliye Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2001.png",
+   "brand": "Çeşitli",
+   "category": "tahliye-vanalari",
+   "top": "tahliye-vanalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 41,
+   "buy": null
+  },
+  "dungs-multiblok-mb-dle-403-053-b01": {
+   "slug": "dungs-multiblok-mb-dle-403-053-b01",
+   "name": "Dungs Multiblok MB-D(LE) 403/053 B01",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-gaz-multiblok-MB-DLE-403053-B01.png",
+   "brand": "Dungs",
+   "category": "dungs-multibloklar",
+   "top": "dungs-urunleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 44,
+   "buy": null
+  },
+  "dungs-multiblok-mb-dle-415-420-b01": {
+   "slug": "dungs-multiblok-mb-dle-415-420-b01",
+   "name": "Dungs Multiblok MB-D(LE) 415/420 B01",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/dungs-gaz-multiblok-MB-DLE-415-420-B01.png",
+   "brand": "Dungs",
+   "category": "dungs-multibloklar",
+   "top": "dungs-urunleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 45,
+   "buy": null
+  },
+  "dungs-prosestat-gw-a5": {
+   "slug": "dungs-prosestat-gw-a5",
+   "name": "Dungs Basınç Prosestatı GW...A5",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-prosestat-GW-A5.png",
+   "brand": "Dungs",
+   "category": "basinc-prosestatlari",
+   "top": "dungs-urunleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 47,
+   "buy": null
+  },
+  "dungs-prosestat-g-a4": {
+   "slug": "dungs-prosestat-g-a4",
+   "name": "Dungs Basınç Prosestatı G...A4",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dungs-prosestat-g-a4.png",
+   "brand": "Dungs",
+   "category": "basinc-prosestatlari",
+   "top": "dungs-urunleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 48,
+   "buy": null
+  },
+  "koruklu-sayaclar": {
+   "slug": "koruklu-sayaclar",
+   "name": "Körüklü Doğalgaz Sayaçları",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/eca-körüklü-doğalgaz-sayacı.jpg",
+   "brand": "E.C.A, Kalekalıp",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [
+    {
+     "label": "G4",
+     "title": "Kalekalıp G4 Körüklü Sayaç",
+     "buy": "https://www.agazmarket.com/eca-g4-koruklu-sayac",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/110000424218101-1000x1000.jpg"
+    },
+    {
+     "label": "G6",
+     "title": "ECA G6 Körüklü Sayaç",
+     "buy": "https://www.agazmarket.com/eca-g6-koruklu-sayac",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/g6-körüklü-sayaç-eca-1000x1000.jpg"
+    },
+    {
+     "label": "G10",
+     "title": "ECA G10 Körüklü Sayaç",
+     "buy": "https://www.agazmarket.com/eca-g10-koruklu-sayac",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/g16-körüklü-sayaç-eca-1000x1000.jpg"
+    },
+    {
+     "label": "G16",
+     "title": "ECA G16 Körüklü Sayaç",
+     "buy": "https://www.agazmarket.com/eca-g16-koruklu-sayac",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/g16-körüklü-sayaç-eca-1000x1000.jpg"
+    },
+    {
+     "label": "G25",
+     "title": "ECA G25 Körüklü Sayaç",
+     "buy": "https://www.agazmarket.com/eca-g25-koruklu-sayac",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/g25-körüklü-sayaç-eca-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 50,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/110000424218101-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/g6-körüklü-sayaç-eca-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/g16-körüklü-sayaç-eca-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/g16-körüklü-sayaç-eca-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/g25-körüklü-sayaç-eca-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/eca-g4-koruklu-sayac"
+  },
+  "rotarymetre": {
+   "slug": "rotarymetre",
+   "name": "Rotarymetre (Rotary Gaz Sayacı)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/rotarymetre.png",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 51,
+   "buy": null
+  },
+  "turbinmetre": {
+   "slug": "turbinmetre",
+   "name": "Türbinmetre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/türbinmetre.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 52,
+   "buy": null
+  },
+  "quantometre": {
+   "slug": "quantometre",
+   "name": "Quantometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/quantometre.png",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 53,
+   "buy": null
+  },
+  "akis-duzenleyici": {
+   "slug": "akis-duzenleyici",
+   "name": "Akış Düzenleyici (ANSI 150/300/600)",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 54,
+   "buy": null
+  },
+  "pulse-sayac-soketleri": {
+   "slug": "pulse-sayac-soketleri",
+   "name": "Pulse Sayaç Soketleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/Y43-kopya-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-sayaclari",
+   "top": "dogalgaz-sayaclari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 55,
+   "buy": null
+  },
+  "elster-korrektor-ek220": {
+   "slug": "elster-korrektor-ek220",
+   "name": "Elster EK220 Hacim Düzeltici (Korrektör)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/elster_korrektor.jpg",
+   "brand": "Elster (Honeywell)",
+   "category": "korrektorler",
+   "top": "korrektorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 57,
+   "buy": null
+  },
+  "itron-corus-korrektor": {
+   "slug": "itron-corus-korrektor",
+   "name": "Itron Corus Korrektör",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/itron_corus_korrektor.jpg",
+   "brand": "Itron",
+   "category": "korrektorler",
+   "top": "korrektorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 58,
+   "buy": null
+  },
+  "elcor-korrektor": {
+   "slug": "elcor-korrektor",
+   "name": "Elcor Korrektör",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/mini_elcor_korrektor_1.png",
+   "brand": "Elgas",
+   "category": "korrektorler",
+   "top": "korrektorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 59,
+   "buy": null
+  },
+  "s300-servis-kutusu": {
+   "slug": "s300-servis-kutusu",
+   "name": "S300 Doğalgaz Servis Kutusu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/s300-servis-kutu-set-1.jpeg",
+   "brand": "Çeşitli",
+   "category": "servis-kutulari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "S300 Doğalgaz Servis Kutusu",
+     "title": "S300 Doğalgaz Servis Kutusu",
+     "buy": "https://www.agazmarket.com/s300-dogalgaz-servis-kutusu",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/s300_dogalgaz_servis_kutusu-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 62,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/s300_dogalgaz_servis_kutusu-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/s300-dogalgaz-servis-kutusu"
+  },
+  "s700-servis-kutusu": {
+   "slug": "s700-servis-kutusu",
+   "name": "S700 Doğalgaz Servis Kutusu",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/s700-doğalgaz-servis-kutusu-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "servis-kutulari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "S700 Doğalgaz Servis Kutusu",
+     "title": "S700 Doğalgaz Servis Kutusu",
+     "buy": "https://www.agazmarket.com/s700-dogalgaz-servis-kutusu",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/s700-doğalgaz-servis-kutusu-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 63,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/s700-doğalgaz-servis-kutusu-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/s700-dogalgaz-servis-kutusu"
+  },
+  "s2300-servis-kutusu": {
+   "slug": "s2300-servis-kutusu",
+   "name": "S2300 Doğalgaz Servis Kutusu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/s2300_dogalgaz_servis_kutusu_teknik.png",
+   "brand": "Çeşitli",
+   "category": "servis-kutulari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 64,
+   "buy": null,
+   "image_low": true
+  },
+  "ces200-servis-kutusu": {
+   "slug": "ces200-servis-kutusu",
+   "name": "CES200 Doğalgaz Servis Kutusu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ces-200.jpg",
+   "brand": "Çeşitli",
+   "category": "servis-kutulari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 65,
+   "buy": null
+  },
+  "cal15-cal25": {
+   "slug": "cal15-cal25",
+   "name": "CAL15 - CAL25 Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15-CAL25.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "CAL15",
+     "title": "CAL15 Doğalgaz Servis Kutu Vanası",
+     "buy": "https://www.agazmarket.com/cal15-vana",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/cal15-vana-1000x1000.jpg"
+    },
+    {
+     "label": "CAL25",
+     "title": "CAL25 Doğalgaz Servis Kutu Vanası",
+     "buy": "https://www.agazmarket.com/cal25-vana",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/cal25-vana-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 67,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/cal15-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/cal25-vana-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/cal15-vana"
+  },
+  "cal15e-cal25e": {
+   "slug": "cal15e-cal25e",
+   "name": "CAL15E - CAL25E Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15E-CAL25E-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 68,
+   "buy": null
+  },
+  "cal15-32": {
+   "slug": "cal15-32",
+   "name": "CAL15/32 Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15-32-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "CAL15/32 Doğalgaz Servis Kutu Vanası",
+     "title": "CAL15/32 Doğalgaz Servis Kutu Vanası",
+     "buy": "https://www.agazmarket.com/cal15-32-vana",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/cal15x32-vana-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 69,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/cal15x32-vana-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/cal15-32-vana"
+  },
+  "cal15-32e": {
+   "slug": "cal15-32e",
+   "name": "CAL15/32E Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15-32E-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 70,
+   "buy": null
+  },
+  "cal15-sarjli": {
+   "slug": "cal15-sarjli",
+   "name": "CAL15 Şarjlı Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15-şarjlı-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 71,
+   "buy": null
+  },
+  "cal15e-sarjli": {
+   "slug": "cal15e-sarjli",
+   "name": "CAL15E Şarjlı Servis Kutusu Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CAL15E-şarjlı-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-valfleri",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 72,
+   "buy": null
+  },
+  "s300-servis-kutusu-dirsegi": {
+   "slug": "s300-servis-kutusu-dirsegi",
+   "name": "S300 Servis Kutusu Dirseği",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/S300-tipi-doğalgaz-servis-kutusu-dirseği.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 74,
+   "buy": null
+  },
+  "s700-servis-kutusu-dirsegi": {
+   "slug": "s700-servis-kutusu-dirsegi",
+   "name": "S700 Servis Kutusu Dirseği",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/S700-tipi-doğalgaz-servis-kutusu-dirseği-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 75,
+   "buy": null
+  },
+  "ces200-servis-kutusu-dirsegi": {
+   "slug": "ces200-servis-kutusu-dirsegi",
+   "name": "CES200 Servis Kutusu Dirseği",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/CES200-tipi-dogalgaz-servis-kutusu-dirseği.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 76,
+   "buy": null
+  },
+  "34-w1-1116x114-baglanti-rakoru": {
+   "slug": "34-w1-1116x114-baglanti-rakoru",
+   "name": "3/4\" W1 11/16\" x 1 1/4\" Bağlantı Rakoru",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/doğalgaz-bağlantı-rakoru-1.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 77,
+   "buy": null
+  },
+  "34-x-1-14-baglanti-rakoru": {
+   "slug": "34-x-1-14-baglanti-rakoru",
+   "name": "3/4\" x 1 1/4\" Bağlantı Rakoru",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/doğalgaz-bağlantı-rakoru-2.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 78,
+   "buy": null
+  },
+  "1-14-x-34-baglanti-rakoru": {
+   "slug": "1-14-x-34-baglanti-rakoru",
+   "name": "1 1/4\" x 3/4\" Bağlantı Rakoru",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/doğalgaz-bağlantı-rakoru-3.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 79,
+   "buy": null
+  },
+  "cal15-kor-tapa": {
+   "slug": "cal15-kor-tapa",
+   "name": "CAL15 Kör Tapa",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/CAL15-kör-tapa.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "CAL15 Kör Tapa",
+     "title": "CAL15 Kör Tapa",
+     "buy": "https://www.agazmarket.com/cal15_kor_tapa",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/8f12c31d57e0867629470d478cfba8ff-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 80,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/8f12c31d57e0867629470d478cfba8ff-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/cal15_kor_tapa"
+  },
+  "cal25-kor-tapa": {
+   "slug": "cal25-kor-tapa",
+   "name": "CAL25 Kör Tapa",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/CAL25-kör-tapa.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "CAL25 Kör Tapa",
+     "title": "CAL25 Kör Tapa",
+     "buy": "https://www.agazmarket.com/cal25_kor_tapa",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/cal25%20tapa-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 81,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/cal25%20tapa-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/cal25_kor_tapa"
+  },
+  "siscut-elektronik-deprem-sensoru": {
+   "slug": "siscut-elektronik-deprem-sensoru",
+   "name": "Sismik SisCuT Elektronik Deprem Sensörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/2-SISCUT.jpg",
+   "brand": "Sismik",
+   "category": "elektronik-deprem-algilama-cihazlari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "SİSMİK SisCuT Elektronik Deprem Sensörü 12V - Bina İçin",
+     "title": "SİSMİK SisCuT Elektronik Deprem Sensörü 12V - Bina İçin",
+     "buy": "https://www.agazmarket.com/sismik-siscut-deprem-sensoru",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-siscut-elektronik-deprem-cihazı-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 84,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-siscut-elektronik-deprem-cihazı-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-siscut-deprem-sensoru"
+  },
+  "sislift-2-cikisli-elektronik-deprem-sensoru": {
+   "slug": "sislift-2-cikisli-elektronik-deprem-sensoru",
+   "name": "Sismik SisLiFT 2 Çıkışlı Asansör Deprem Sensörü",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg",
+   "brand": "Sismik",
+   "category": "elektronik-deprem-algilama-cihazlari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "SİSMİK SisLift İki Çıkışlı Asansör İçin Deprem Sensörü",
+     "title": "SİSMİK SisLift İki Çıkışlı Asansör İçin Deprem Sensörü",
+     "buy": "https://www.agazmarket.com/sismik-sislift-deprem-sensoru-2-cikisli",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 85,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-sislift-deprem-sensoru-2-cikisli"
+  },
+  "sislift-4-cikisli-elektronik-deprem-sensoru": {
+   "slug": "sislift-4-cikisli-elektronik-deprem-sensoru",
+   "name": "Sismik SisLiFT 4 Çıkışlı Asansör Deprem Sensörü",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg",
+   "brand": "Sismik",
+   "category": "elektronik-deprem-algilama-cihazlari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "SİSMİK SisLift Dört Çıkışlı Asansör İçin Deprem Sensörü",
+     "title": "SİSMİK SisLift Dört Çıkışlı Asansör İçin Deprem Sensörü",
+     "buy": "https://www.agazmarket.com/sismik-sislift-deprem-sensoru-4-cikisli",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 86,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-sislift-elektromekanik-deprem-cihazı-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-sislift-deprem-sensoru-4-cikisli"
+  },
+  "nofire-elektromekanik-deprem-sensoru": {
+   "slug": "nofire-elektromekanik-deprem-sensoru",
+   "name": "Sismik NOFIRE Elektromekanik Deprem Sensörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/1-NOFIRE.jpg",
+   "brand": "Sismik",
+   "category": "elektromekanik-deprem-algilama-cihazlari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "SİSMİK NOFIRE-2 Elektromekanik Deprem Sensörü",
+     "title": "SİSMİK NOFIRE-2 Elektromekanik Deprem Sensörü",
+     "buy": "https://www.agazmarket.com/sismik-nofire2-deprem-sensoru",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/nofire-1000x1000.JPG"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 88,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/nofire-1000x1000.JPG"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-nofire2-deprem-sensoru"
+  },
+  "tammy-2-elektromekanik-deprem-sensoru": {
+   "slug": "tammy-2-elektromekanik-deprem-sensoru",
+   "name": "İtek TAMMY-2 Elektromekanik Deprem Sensörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/itek-tammy-2.png",
+   "brand": "İtek",
+   "category": "elektromekanik-deprem-algilama-cihazlari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "İtek Tammy-2 Elektromekanik Deprem Cihazı",
+     "title": "İtek Tammy-2 Elektromekanik Deprem Cihazı",
+     "buy": "https://www.agazmarket.com/tammy2-elektromekanik-deprem-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-tammy-2-elektromekanik-deprem-cihazı-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 89,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/itek-tammy-2-elektromekanik-deprem-cihazı-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/tammy2-elektromekanik-deprem-cihazi"
+  },
+  "sismik-sisvalf-mekanik-deprem-vanasi": {
+   "slug": "sismik-sisvalf-mekanik-deprem-vanasi",
+   "name": "Sismik SisValf Mekanik Deprem Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/sismik-mekanik-deprem-vanası.jpg",
+   "brand": "Sismik",
+   "category": "mekanik-deprem-vanalari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 91,
+   "buy": null,
+   "image_low": true
+  },
+  "sismik-california-valf-mekanik-deprem-vanasi": {
+   "slug": "sismik-california-valf-mekanik-deprem-vanasi",
+   "name": "Sismik California Valf Mekanik Deprem Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/sismik-california-mekanik-deprem-vanası.jpg",
+   "brand": "Sismik",
+   "category": "mekanik-deprem-vanalari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 92,
+   "buy": null,
+   "image_low": true
+  },
+  "eska-emv-serisi-mekanik-deprem-vanasi": {
+   "slug": "eska-emv-serisi-mekanik-deprem-vanasi",
+   "name": "ESKA EMV Serisi Mekanik Deprem Vanası",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg",
+   "brand": "ESKA",
+   "category": "mekanik-deprem-vanalari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "ESKA Mekanik Deprem Vanası 1\"",
+     "buy": "https://www.agazmarket.com/eska-mekanik-deprem-vanasi-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "ESKA Mekanik Deprem Vanası 1 1/4\"",
+     "buy": "https://www.agazmarket.com/eska-mekanik-deprem-vanasi-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/2\"",
+     "title": "ESKA Mekanik Deprem Vanası 1 1/2\"",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=75",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg"
+    },
+    {
+     "label": "2\"",
+     "title": "ESKA Mekanik Deprem Vanası 2\"",
+     "buy": "https://www.agazmarket.com/eska-mekanik-deprem-vanasi-dn50",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 93,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-mekanik-deprem-vanası-4-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/eska-mekanik-deprem-vanasi-dn25"
+  },
+  "frs-mekanik-deprem-vanasi": {
+   "slug": "frs-mekanik-deprem-vanasi",
+   "name": "FRS Mekanik Deprem Vanası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/06/frs-mekanik-deprem-vanası.jpg",
+   "brand": "FRS",
+   "category": "mekanik-deprem-vanalari",
+   "top": "deprem-algilama-cihazlari",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "FRS Mekanik Deprem Vanası 1\"",
+     "buy": "https://www.agazmarket.com/frs-mekanik-deprem-vanasi-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "FRS Mekanik Deprem Vanası 1 1/4\"",
+     "buy": "https://www.agazmarket.com/frs-mekanik-deprem-vanasi-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png"
+    },
+    {
+     "label": "1 1/2\"",
+     "title": "FRS Mekanik Deprem Vanası 1 1/2\"",
+     "buy": "https://www.agazmarket.com/frs-mekanik-deprem-vanasi-dn40",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png"
+    },
+    {
+     "label": "2\"",
+     "title": "FRS Mekanik Deprem Vanası 2\"",
+     "buy": "https://www.agazmarket.com/frs-mekanik-deprem-vanasi-dn50",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 94,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/tdv-1000x1000.png"
+   ],
+   "buy": "https://www.agazmarket.com/frs-mekanik-deprem-vanasi-dn25"
+  },
+  "seitron-beagle-met-gaz-alarm-cihazi": {
+   "slug": "seitron-beagle-met-gaz-alarm-cihazi",
+   "name": "Seitron Beagle Metan (Doğalgaz) Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-met-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 97,
+   "buy": null
+  },
+  "seitron-beagle-lpg-gaz-alarm-cihazi": {
+   "slug": "seitron-beagle-lpg-gaz-alarm-cihazi",
+   "name": "Seitron Beagle LPG Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-lpg-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 98,
+   "buy": null
+  },
+  "seitron-beagle-karbonmonoksit-alarm-cihazi": {
+   "slug": "seitron-beagle-karbonmonoksit-alarm-cihazi",
+   "name": "Seitron Beagle Karbonmonoksit (CO) Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-co-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 99,
+   "buy": null
+  },
+  "seitron-beagle-double-gaz-alarm-cihazi": {
+   "slug": "seitron-beagle-double-gaz-alarm-cihazi",
+   "name": "Seitron Beagle Double Gaz + CO Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/beagle-double-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 100,
+   "buy": null
+  },
+  "seitron-segugio-met-gaz-alarm-cihazi": {
+   "slug": "seitron-segugio-met-gaz-alarm-cihazi",
+   "name": "Seitron Segugio Metan (Doğalgaz) Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/segugio-met-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 101,
+   "buy": null
+  },
+  "seitron-segugio-lpg-gaz-alarm-cihazi": {
+   "slug": "seitron-segugio-lpg-gaz-alarm-cihazi",
+   "name": "Seitron Segugio LPG Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/segugio-lpg-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 102,
+   "buy": null
+  },
+  "seitron-segugio-karbonmonoksit-alarm-cihazi": {
+   "slug": "seitron-segugio-karbonmonoksit-alarm-cihazi",
+   "name": "Seitron Segugio Karbonmonoksit (CO) Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/segugio-karbonmonoksit-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 103,
+   "buy": null
+  },
+  "seitron-segugio-double-alarm-cihazi": {
+   "slug": "seitron-segugio-double-alarm-cihazi",
+   "name": "Seitron Segugio Double Gaz + CO Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/segugio-double-gaz-alarm-cihazı.jpg",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 104,
+   "buy": null
+  },
+  "seitron-portatif-gaz-alarm-cihazi": {
+   "slug": "seitron-portatif-gaz-alarm-cihazi",
+   "name": "Seitron Portatif Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/seitron-portatif-alarm-cihazı.png",
+   "brand": "Seitron",
+   "category": "seitron-domestik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 105,
+   "buy": null
+  },
+  "seitron-4-zonlu-gaz-kacak-sistemi": {
+   "slug": "seitron-4-zonlu-gaz-kacak-sistemi",
+   "name": "Seitron 4 Zonlu Gaz Kaçak Algılama Sistemi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/seitron-4-zonlu-gaz-kaçak-sistemi.png",
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 107,
+   "buy": null
+  },
+  "seitron-8-zonlu-gaz-kacak-sistemi": {
+   "slug": "seitron-8-zonlu-gaz-kacak-sistemi",
+   "name": "Seitron 8 Zonlu Gaz Kaçak Algılama Sistemi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/seitron-8-zonlu-gaz-kaçak-sistemi.png",
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 108,
+   "buy": null
+  },
+  "seitron-32-zonlu-gaz-kacak-sistemi": {
+   "slug": "seitron-32-zonlu-gaz-kacak-sistemi",
+   "name": "Seitron 32 Zonlu Gaz Kaçak Algılama Sistemi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2019/03/seitron-32-zonlu-gaz-kaçak-sistemi.png",
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 109,
+   "buy": null
+  },
+  "seitron-rgi-001-msx2-kontrol-paneli": {
+   "slug": "seitron-rgi-001-msx2-kontrol-paneli",
+   "name": "Seitron RGI 001 MSX2 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 110,
+   "buy": null
+  },
+  "seitron-rgi-me1-msx2-kontrol-paneli": {
+   "slug": "seitron-rgi-me1-msx2-kontrol-paneli",
+   "name": "Seitron RGI ME1 MSX2 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 111,
+   "buy": null
+  },
+  "seitron-rgi-gp1-msx2-kontrol-paneli": {
+   "slug": "seitron-rgi-gp1-msx2-kontrol-paneli",
+   "name": "Seitron RGI GP1 MSX2 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 112,
+   "buy": null
+  },
+  "seitron-rgi-000-msx4-kontrol-paneli": {
+   "slug": "seitron-rgi-000-msx4-kontrol-paneli",
+   "name": "Seitron RGI 000 MSX4 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 113,
+   "buy": null
+  },
+  "seitron-rgy-000-mbp4-kontrol-paneli": {
+   "slug": "seitron-rgy-000-mbp4-kontrol-paneli",
+   "name": "Seitron RGY 000 MBP4 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 114,
+   "buy": null
+  },
+  "seitron-rgy-s00-mbp4-kontrol-paneli": {
+   "slug": "seitron-rgy-s00-mbp4-kontrol-paneli",
+   "name": "Seitron RGY S00 MBP4 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 115,
+   "buy": null
+  },
+  "seitron-rxa-01m-kontrol-paneli": {
+   "slug": "seitron-rxa-01m-kontrol-paneli",
+   "name": "Seitron RXA 01M Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 116,
+   "buy": null
+  },
+  "seitron-rs-00-21-kontrol-paneli": {
+   "slug": "seitron-rs-00-21-kontrol-paneli",
+   "name": "Seitron RS 00 21 Kontrol Paneli",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 117,
+   "buy": null
+  },
+  "seitron-plastik-mahfazali-transmiterler": {
+   "slug": "seitron-plastik-mahfazali-transmiterler",
+   "name": "Seitron Plastik Mahfazalı Transmitter",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 118,
+   "buy": null
+  },
+  "seitron-metal-mahfazali-transmiterler": {
+   "slug": "seitron-metal-mahfazali-transmiterler",
+   "name": "Seitron Metal Mahfazalı Transmitter",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 119,
+   "buy": null
+  },
+  "seitron-sgy-me0-v4xd-atex-zone-1": {
+   "slug": "seitron-sgy-me0-v4xd-atex-zone-1",
+   "name": "Seitron SGY ME0 V4XD ATEX Zone 1 Transmitter",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 120,
+   "buy": null
+  },
+  "seitron-plastik-mahfazali-s-bus-transmiterler": {
+   "slug": "seitron-plastik-mahfazali-s-bus-transmiterler",
+   "name": "Seitron Plastik Mahfazalı S-BUS Transmitter",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 121,
+   "buy": null
+  },
+  "seitron-metal-mahfazali-s-bus-transmitterler": {
+   "slug": "seitron-metal-mahfazali-s-bus-transmitterler",
+   "name": "Seitron Metal Mahfazalı S-BUS Transmitter",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 122,
+   "buy": null
+  },
+  "seitron-sgi-me1-dogalgaz-sensoru": {
+   "slug": "seitron-sgi-me1-dogalgaz-sensoru",
+   "name": "Seitron SGI ME1 Doğalgaz Sensörü",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 123,
+   "buy": null
+  },
+  "seitron-sgi-gp1-lpg-sensoru": {
+   "slug": "seitron-sgi-gp1-lpg-sensoru",
+   "name": "Seitron SGI GP1 LPG Sensörü",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 124,
+   "buy": null
+  },
+  "seitron-domestik-yedek-parca-ve-aksesuarlar": {
+   "slug": "seitron-domestik-yedek-parca-ve-aksesuarlar",
+   "name": "Seitron Ev Tipi Yedek Parça ve Aksesuarlar",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 125,
+   "buy": null
+  },
+  "seitron-endustriyel-yedek-parca-ve-aksesuarlar": {
+   "slug": "seitron-endustriyel-yedek-parca-ve-aksesuarlar",
+   "name": "Seitron Endüstriyel Yedek Parça ve Aksesuarlar",
+   "image": null,
+   "brand": "Seitron",
+   "category": "seitron-endustriyel-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 126,
+   "buy": null
+  },
+  "sismik-gasis-gaz-alarm-cihazi": {
+   "slug": "sismik-gasis-gaz-alarm-cihazi",
+   "name": "Sismik GaSis Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/sismik-gaz-alarm-cihazı.jpg",
+   "brand": "Sismik",
+   "category": "sismik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "Sismik GaSis-M Gaz Alarm Cihazı",
+     "title": "Sismik GaSis-M Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/sismik-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-gaz-alarm-cihazı-gasis-m-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 128,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-gaz-alarm-cihazı-gasis-m-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-gaz-alarm-cihazi"
+  },
+  "sismik-exproof-gaz-alarm-cihazi": {
+   "slug": "sismik-exproof-gaz-alarm-cihazi",
+   "name": "Sismik GaSis-Ex Exproof Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/sismik-exproof-gaz-alarm-cihazı.jpg",
+   "brand": "Sismik",
+   "category": "sismik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "Sismik GaSis-Ex Exproof Gaz Alarm Cihazı",
+     "title": "Sismik GaSis-Ex Exproof Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/sismik-exproof-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-exproof-gaz-alarm-cihazı-gasis-ex-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 129,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sismik-exproof-gaz-alarm-cihazı-gasis-ex-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/sismik-exproof-gaz-alarm-cihazi"
+  },
+  "sismik-endustriyel-tip-exproof-gaz-alarm-cihazi": {
+   "slug": "sismik-endustriyel-tip-exproof-gaz-alarm-cihazi",
+   "name": "Sismik Endüstriyel Tip Exproof Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sismik-endüstriyel-exproof-gaz-alarm-cihazı.jpg",
+   "brand": "Sismik",
+   "category": "sismik-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 130,
+   "buy": null
+  },
+  "itek-nys-gaz-alarm-cihazi": {
+   "slug": "itek-nys-gaz-alarm-cihazi",
+   "name": "İtek NYS Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/itek-gaz-alarm-cihazi.jpg",
+   "brand": "İtek",
+   "category": "itek-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "İtek NYS-3 Gaz Alarm Cihazı",
+     "title": "İtek NYS-3 Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/itek-nys2-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-gaz-alarm-cihazı-nys-2-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 132,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/itek-gaz-alarm-cihazı-nys-2-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/itek-nys2-gaz-alarm-cihazi"
+  },
+  "itek-exproof-gaz-alarm-cihazi": {
+   "slug": "itek-exproof-gaz-alarm-cihazi",
+   "name": "İtek Exproof Gaz Alarm Cihazı",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-exproof-gaz-alarm-cihazı-hss2000-ex1-1000x1000.jpg",
+   "brand": "İtek",
+   "category": "itek-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "İtek HSS2000 EX-1 Gaz Alarm Cihazı",
+     "title": "İtek HSS2000 EX-1 Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/itek-exproof-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-exproof-gaz-alarm-cihazı-hss2000-ex1-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 133,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/itek-exproof-gaz-alarm-cihazı-hss2000-ex1-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/itek-exproof-gaz-alarm-cihazi"
+  },
+  "itek-endustriyel-tip-exproof-gaz-alarm-cihazi": {
+   "slug": "itek-endustriyel-tip-exproof-gaz-alarm-cihazi",
+   "name": "İtek Endüstriyel Tip Exproof Gaz Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/itek-exproof-gaz-alarm-cihazı-döküm-gövde.jpg",
+   "brand": "İtek",
+   "category": "itek-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 134,
+   "buy": null
+  },
+  "itek-fxd-co-karbonmonoksit-alarm-cihazi": {
+   "slug": "itek-fxd-co-karbonmonoksit-alarm-cihazi",
+   "name": "İtek FXD-CO Karbonmonoksit Alarm Cihazı",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-fxd-co1-karbonmonoksit-gaz-alarm-dedektoru-cihazi-1000x1000.jpg",
+   "brand": "İtek",
+   "category": "itek-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "İTEK FXD-CO1 Karbonmonoksit Alarm Cihazı Pil+Elektrik",
+     "title": "İTEK FXD-CO1 Karbonmonoksit Alarm Cihazı Pil+Elektrik",
+     "buy": "https://www.agazmarket.com/itek-fxd-co1-karbonmonoksit-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/itek-fxd-co1-karbonmonoksit-gaz-alarm-dedektoru-cihazi-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 135,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/itek-fxd-co1-karbonmonoksit-gaz-alarm-dedektoru-cihazi-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/itek-fxd-co1-karbonmonoksit-alarm-cihazi"
+  },
+  "honeywell-karbonmonoksit-gaz-alarm-cihazi": {
+   "slug": "honeywell-karbonmonoksit-gaz-alarm-cihazi",
+   "name": "Honeywell Karbonmonoksit Alarm Cihazı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/honeywell-karbonmonoksit-alarm-cihazı.jpg",
+   "brand": "Honeywell",
+   "category": "itek-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 136,
+   "buy": null
+  },
+  "ef-manson": {
+   "slug": "ef-manson",
+   "name": "EF Manşon SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-manşon-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF MANŞON SDR11 PN16",
+     "title": "PE EF MANŞON SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-manson-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-manson-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 139,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-manson-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-manson-sdr11-pn16"
+  },
+  "ef-uzun-manson-sdr11-pn16": {
+   "slug": "ef-uzun-manson-sdr11-pn16",
+   "name": "EF Uzun Manşon SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/ef-uzun-manşon-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 140,
+   "buy": null
+  },
+  "ef-dirsek-90": {
+   "slug": "ef-dirsek-90",
+   "name": "EF Dirsek 90° SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-dirsek-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF DİRSEK 90⁰ SDR11 PN16",
+     "title": "PE EF DİRSEK 90⁰ SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-dirsek-90-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-dirsek90-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 141,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-dirsek90-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-dirsek-90-sdr11-pn16"
+  },
+  "ef-dirsek-45": {
+   "slug": "ef-dirsek-45",
+   "name": "EF Dirsek 45° SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-dirsek-45-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 142,
+   "buy": null
+  },
+  "ef-esit-te": {
+   "slug": "ef-esit-te",
+   "name": "EF Eşit TE SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-eşit-te-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF EŞİT TE SDR11 PN16",
+     "title": "PE EF EŞİT TE SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-esit-te-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-eşit-te-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 143,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-eşit-te-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-esit-te-sdr11-pn16"
+  },
+  "ef-inegal-te": {
+   "slug": "ef-inegal-te",
+   "name": "EF İnegal TE SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-inegal-te-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF İNEGAL TE SDR11 PN16",
+     "title": "PE EF İNEGAL TE SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-inegal-te-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-inegal-te-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 144,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-inegal-te-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-inegal-te-sdr11-pn16"
+  },
+  "ef-2-cikisli-inegal-te-sdr11-pn16": {
+   "slug": "ef-2-cikisli-inegal-te-sdr11-pn16",
+   "name": "EF 2 Çıkışlı İnegal TE SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/ef-iki-çıkışlı-inegal-te-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 145,
+   "buy": null
+  },
+  "ef-kor-tapa": {
+   "slug": "ef-kor-tapa",
+   "name": "EF Kör Tapa SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-kör-tapa-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF KÖR TAPA SDR11 PN16",
+     "title": "PE EF KÖR TAPA SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-kor-tapa-45-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-kor-tapa-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 146,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-kor-tapa-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-kor-tapa-45-sdr11-pn16"
+  },
+  "ef-reduksiyon": {
+   "slug": "ef-reduksiyon",
+   "name": "EF Redüksiyon SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-redüksiyon-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE EF REDÜKSİYON SDR11 PN16",
+     "title": "PE EF REDÜKSİYON SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-ef-reduksiyon-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-redüksiyon-sdr11-pn16-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 147,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-ef-redüksiyon-sdr11-pn16-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-ef-reduksiyon-sdr11-pn16"
+  },
+  "ef-y-reduksiyon-sdr11-pn16": {
+   "slug": "ef-y-reduksiyon-sdr11-pn16",
+   "name": "EF Y Redüksiyon SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/ef-y-reduksiyon-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 148,
+   "buy": null
+  },
+  "ef-tamir-mansonu": {
+   "slug": "ef-tamir-mansonu",
+   "name": "EF Tamir Manşonu SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-tamir-manşonu-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 149,
+   "buy": null
+  },
+  "ef-servis-te": {
+   "slug": "ef-servis-te",
+   "name": "EF Servis TE SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-servis-te-sdr11-pn16-1.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 150,
+   "buy": null
+  },
+  "ef-semer-sdr11-pn16": {
+   "slug": "ef-semer-sdr11-pn16",
+   "name": "EF Semer SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/ef-semer-sdr11-pn16-1.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 151,
+   "buy": null
+  },
+  "ef-vanali-servis-te-sdr11-pn16": {
+   "slug": "ef-vanali-servis-te-sdr11-pn16",
+   "name": "EF Vanalı Servis TE SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/08/ef-vanalı-servis-te-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 152,
+   "buy": null
+  },
+  "pe-kuresel-vana": {
+   "slug": "pe-kuresel-vana",
+   "name": "PE Küresel Vana SDR11/PN16",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/pe-küresel-vana-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [
+    {
+     "label": "PE KÜRESEL VANA SDR11 PN16",
+     "title": "PE KÜRESEL VANA SDR11 PN16",
+     "buy": "https://www.agazmarket.com/pe-kuresel-vana-sdr11-pn16",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-vana-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 153,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-vana-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-kuresel-vana-sdr11-pn16"
+  },
+  "ef-pirinc-gecis-adaptoru-ic-disli-dzr": {
+   "slug": "ef-pirinc-gecis-adaptoru-ic-disli-dzr",
+   "name": "EF Pirinç Geçiş Adaptörü İç Dişli DZR",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ef-pirinç-geçiş-adaptörü-iç-dişli-dzr-sdr11-pn16.jpg",
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 154,
+   "buy": null
+  },
+  "ef-pirinc-gecis-adaptoru-dis-disli-dzr": {
+   "slug": "ef-pirinc-gecis-adaptoru-dis-disli-dzr",
+   "name": "EF Pirinç Geçiş Adaptörü Dış Dişli DZR",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "elektrofuzyon-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 155,
+   "buy": null
+  },
+  "spigot-dirsek-90": {
+   "slug": "spigot-dirsek-90",
+   "name": "Spigot Dirsek 90°",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 157,
+   "buy": null
+  },
+  "spigot-esit-te": {
+   "slug": "spigot-esit-te",
+   "name": "Spigot Eşit TE",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 158,
+   "buy": null
+  },
+  "spigot-kor-tapa": {
+   "slug": "spigot-kor-tapa",
+   "name": "Spigot Kör Tapa",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 159,
+   "buy": null
+  },
+  "spigot-reduksiyon": {
+   "slug": "spigot-reduksiyon",
+   "name": "Spigot Redüksiyon",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 160,
+   "buy": null
+  },
+  "spigot-flans-adaptoru": {
+   "slug": "spigot-flans-adaptoru",
+   "name": "Spigot Flanş Adaptörü",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 161,
+   "buy": null
+  },
+  "pp-kapli-celik-flans": {
+   "slug": "pp-kapli-celik-flans",
+   "name": "PP Kaplı Çelik Flanş",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 162,
+   "buy": null
+  },
+  "pe-celik-gecis-adaptoru": {
+   "slug": "pe-celik-gecis-adaptoru",
+   "name": "PE-Çelik Geçiş Adaptörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/13.jpg",
+   "brand": "Çeşitli",
+   "category": "spigot-ek-parcalar",
+   "top": "pe-fittings-ve-ek-parcalari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 163,
+   "buy": null
+  },
+  "pe80-sdr11-dogalgaz-borusu": {
+   "slug": "pe80-sdr11-dogalgaz-borusu",
+   "name": "PE80 SDR11 Doğalgaz Borusu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/MMMMM.jpg",
+   "brand": "Çeşitli",
+   "category": "pe80-dogalgaz-borulari",
+   "top": "pe80-dogalgaz-borulari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 165,
+   "buy": null
+  },
+  "pe100-hdpe-sdr11-16-su-borusu": {
+   "slug": "pe100-hdpe-sdr11-16-su-borusu",
+   "name": "PE100 HDPE SDR11-17 Su Borusu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ENES.jpg",
+   "brand": "Çeşitli",
+   "category": "pe80-dogalgaz-borulari",
+   "top": "pe80-dogalgaz-borulari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 166,
+   "buy": null
+  },
+  "pp-r-temiz-su-ekpas": {
+   "slug": "pp-r-temiz-su-ekpas",
+   "name": "PP-R Temiz Su Boruları (Ekpaş)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ppre.jpg",
+   "brand": "Ekpaş",
+   "category": "pe80-dogalgaz-borulari",
+   "top": "pe80-dogalgaz-borulari",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 167,
+   "buy": null
+  },
+  "link-seal-moduler-sizdirmazlik-contasi-2": {
+   "slug": "link-seal-moduler-sizdirmazlik-contasi-2",
+   "name": "Link-Seal Modüler Sızdırmazlık Contası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/10/LinkSeal-modüler-sızdırmazlık-contası.jpg",
+   "brand": "Link-Seal",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 170,
+   "buy": null
+  },
+  "keson-izolator": {
+   "slug": "keson-izolator",
+   "name": "Keson İzolatör",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/07/keson-izolatör-1.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 171,
+   "buy": null
+  },
+  "sicak-sargi-bandi": {
+   "slug": "sicak-sargi-bandi",
+   "name": "Sıcak Sargı Bandı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/07/sıcak-sargı-bandı.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 172,
+   "buy": null,
+   "image_low": true
+  },
+  "soguk-sargi-bandi": {
+   "slug": "soguk-sargi-bandi",
+   "name": "Soğuk Sargı Bandı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/07/soğuk-sargı-bandı.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 173,
+   "buy": null
+  },
+  "primer-astar": {
+   "slug": "primer-astar",
+   "name": "Primer Astar",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/10/primer-astar.png",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 174,
+   "buy": null,
+   "image_low": true
+  },
+  "dogalgaz-ikaz-banti": {
+   "slug": "dogalgaz-ikaz-banti",
+   "name": "Doğalgaz İkaz Bandı (20-40 cm)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/508-2.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 175,
+   "buy": null
+  },
+  "solvent-mendil": {
+   "slug": "solvent-mendil",
+   "name": "Solvent Mendil",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/solvent-mendil.png",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 176,
+   "buy": null
+  },
+  "vana-menhol-sight-hole-cover-c250": {
+   "slug": "vana-menhol-sight-hole-cover-c250",
+   "name": "Vana Menhol (Sight Hole Cover) C250",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/vana-menhol-c250.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 177,
+   "buy": null
+  },
+  "vana-busakle": {
+   "slug": "vana-busakle",
+   "name": "Vana Buşakle",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/17.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 178,
+   "buy": null
+  },
+  "vana-busakle-yukseltme-adaptoru": {
+   "slug": "vana-busakle-yukseltme-adaptoru",
+   "name": "Vana Buşakle Yükseltme Adaptörü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/vana-buşakle-yükseltme-adaptörü.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 179,
+   "buy": null
+  },
+  "pe-vana-anahtari-ve-muhafazasi": {
+   "slug": "pe-vana-anahtari-ve-muhafazasi",
+   "name": "PE Vana Anahtarı ve Muhafazası",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-vana-anahtari-muhafazasi-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [
+    {
+     "label": "PE VANA ANAHTARI VE MUHAFAZASI",
+     "title": "PE VANA ANAHTARI VE MUHAFAZASI",
+     "buy": "https://www.agazmarket.com/pe-vana-anahtari",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pe-vana-anahtari-muhafazasi-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 180,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pe-vana-anahtari-muhafazasi-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pe-vana-anahtari"
+  },
+  "boru-hatti-temizlik-dolum-ve-kurutma-pigleri": {
+   "slug": "boru-hatti-temizlik-dolum-ve-kurutma-pigleri",
+   "name": "Boru Hattı Temizlik, Dolum ve Kurutma Pigleri",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/dolum-pigleri-4.jpg",
+   "brand": "Çeşitli",
+   "category": "altyapi-sarf-malzemeleri",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 181,
+   "buy": null
+  },
+  "pe-boru-bogma-mengenesi-20-40-63": {
+   "slug": "pe-boru-bogma-mengenesi-20-40-63",
+   "name": "PE Boru Boğma Mengenesi (20-63 mm)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/manuel-boru-boğma.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 183,
+   "buy": null
+  },
+  "hidrolik-pe-boru-bogma-mengenesi": {
+   "slug": "hidrolik-pe-boru-bogma-mengenesi",
+   "name": "Hidrolik PE Boru Boğma Mengenesi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/hidrolik-boru-boğma.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 184,
+   "buy": null
+  },
+  "pe-boru-serme-makarasi": {
+   "slug": "pe-boru-serme-makarasi",
+   "name": "PE Boru Serme Makarası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-serme-makarası.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 185,
+   "buy": null,
+   "image_low": true
+  },
+  "pe-boru-serme-kose-makarasi": {
+   "slug": "pe-boru-serme-kose-makarasi",
+   "name": "PE Boru Serme Köşe Makarası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-serme-köşe-makarası.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 186,
+   "buy": null,
+   "image_low": true
+  },
+  "pe-boru-giyotini-90-110-125": {
+   "slug": "pe-boru-giyotini-90-110-125",
+   "name": "PE Boru Giyotini (90-110-125)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/pe-boru-giyotini.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 187,
+   "buy": null,
+   "image_low": true
+  },
+  "pe-boru-el-pozisyoneri-20-32-40-63": {
+   "slug": "pe-boru-el-pozisyoneri-20-32-40-63",
+   "name": "PE Boru El Pozisyoneri (20-32-40-63)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-el-pozisyoneri.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 188,
+   "buy": null
+  },
+  "pe-boru-pozisyoneri-90-110-125": {
+   "slug": "pe-boru-pozisyoneri-90-110-125",
+   "name": "PE Boru Pozisyoneri (90-110-125)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-pozisyoneri-1.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 189,
+   "buy": null,
+   "image_low": true
+  },
+  "pe-boru-pozisyoneri-90-110-125-180": {
+   "slug": "pe-boru-pozisyoneri-90-110-125-180",
+   "name": "PE Boru Pozisyoneri (90-110-125-180)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/pe-boru-pozisyoneri-2.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 190,
+   "buy": null
+  },
+  "pe-elektrofuzyon-kaynak-makinasi": {
+   "slug": "pe-elektrofuzyon-kaynak-makinasi",
+   "name": "PE Elektrofüzyon Kaynak Makinası (Çanta Tipi)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/pe-elektrofüzyon-kaynak-makinası-çanta-tipi.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 191,
+   "buy": null
+  },
+  "pe-elektrofuzyon-kaynak-makinasi-2": {
+   "slug": "pe-elektrofuzyon-kaynak-makinasi-2",
+   "name": "PE Elektrofüzyon Kaynak Makinası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-elektrofüzyon-kaynak-makinası-2.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 192,
+   "buy": null,
+   "image_low": true
+  },
+  "ahsap-pe-boru-kaziyici-raspa": {
+   "slug": "ahsap-pe-boru-kaziyici-raspa",
+   "name": "Ahşap Saplı PE Boru Kazıyıcı (Raspa)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/ahşap-boru-kazıyıcı-raspa.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 193,
+   "buy": null,
+   "image_low": true
+  },
+  "pe-boru-kaziyici-raspa": {
+   "slug": "pe-boru-kaziyici-raspa",
+   "name": "PE Boru Kazıyıcı (Raspa)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-kazıyıcı-raspa.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 194,
+   "buy": null
+  },
+  "pe-boru-kesme-makaslari": {
+   "slug": "pe-boru-kesme-makaslari",
+   "name": "PE Boru Kesme Makası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/pe-boru-kesme-makası-2.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 195,
+   "buy": null
+  },
+  "boru-tasima-romorku-drum": {
+   "slug": "boru-tasima-romorku-drum",
+   "name": "Boru Taşıma Römorku (Drum)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/boru-taşıma-römorku-drum.png",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 196,
+   "buy": null
+  },
+  "holiday-dedektor": {
+   "slug": "holiday-dedektor",
+   "name": "Holiday Dedektör",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/holiday-dedektör.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 197,
+   "buy": null,
+   "image_low": true
+  },
+  "manometre": {
+   "slug": "manometre",
+   "name": "Manometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/pakkens-manometreler.jpg",
+   "brand": "Pakkens",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 200,
+   "buy": null
+  },
+  "gliserinli-manometre": {
+   "slug": "gliserinli-manometre",
+   "name": "Gliserinli Manometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/gliserinli-manometre.jpg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 201,
+   "buy": null,
+   "image_low": true
+  },
+  "dijital-manometre": {
+   "slug": "dijital-manometre",
+   "name": "Dijital Manometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/dijital-manometre.jpg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 202,
+   "buy": null,
+   "image_low": true
+  },
+  "civali-u-manometre": {
+   "slug": "civali-u-manometre",
+   "name": "Cıvalı U Manometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/civalı-u-manometre.jpeg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 203,
+   "buy": null
+  },
+  "fark-basinc-manometresi-dpi": {
+   "slug": "fark-basinc-manometresi-dpi",
+   "name": "Fark Basınç Manometresi (DPI)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/fark-basınç-manometresi-dpi.jpg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 204,
+   "buy": null,
+   "image_low": true
+  },
+  "termometre": {
+   "slug": "termometre",
+   "name": "Termometre",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/20120709_104745-kopya.jpg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 205,
+   "buy": null
+  },
+  "termowell-cls3000": {
+   "slug": "termowell-cls3000",
+   "name": "Termowell (Class 3000)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/thermowell-kopya.jpg",
+   "brand": "Çeşitli",
+   "category": "manometreler",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 206,
+   "buy": null
+  },
+  "dogalgaz-test-nipeli-yeni-model": {
+   "slug": "dogalgaz-test-nipeli-yeni-model",
+   "name": "Doğalgaz Test Nipeli (Yeni Model)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/testvalf.jpg",
+   "brand": "Çeşitli",
+   "category": "test-nipelleri",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 208,
+   "buy": null
+  },
+  "dogalgaz-test-nipeli": {
+   "slug": "dogalgaz-test-nipeli",
+   "name": "Doğalgaz Test Nipeli",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/doğalgaz-test-nipeli.jpg",
+   "brand": "Çeşitli",
+   "category": "test-nipelleri",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 209,
+   "buy": null,
+   "image_low": true
+  },
+  "test-nipeli-anahtari": {
+   "slug": "test-nipeli-anahtari",
+   "name": "Test Nipeli Anahtarı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/09/testvalf_anahtar1.jpg",
+   "brand": "Çeşitli",
+   "category": "test-nipelleri",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 210,
+   "buy": null,
+   "image_low": true
+  },
+  "test-nipeli-tapasi": {
+   "slug": "test-nipeli-tapasi",
+   "name": "Test Nipeli Tapası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/09/testvalf_tapa.jpg",
+   "brand": "Çeşitli",
+   "category": "test-nipelleri",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 211,
+   "buy": null
+  },
+  "3-yollu-vana-manifold": {
+   "slug": "3-yollu-vana-manifold",
+   "name": "3 Yollu Vana (Manifold)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/3-yollu-vana-manifolt-2.jpg",
+   "brand": "Çeşitli",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 213,
+   "buy": null,
+   "image_low": true
+  },
+  "izole-flans-kiti": {
+   "slug": "izole-flans-kiti",
+   "name": "İzole Flanş Kiti (PN16/ANSI150)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/IMG_0413-kopya.jpg",
+   "brand": "Çeşitli",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 214,
+   "buy": null
+  },
+  "izolasyon-mafsali-pn16-avrupa": {
+   "slug": "izolasyon-mafsali-pn16-avrupa",
+   "name": "İzolasyon Mafsalı PN16 (Avrupa)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/izolasyon-mafsalı-pn16-avrupa.jpg",
+   "brand": "Çeşitli",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 215,
+   "buy": null,
+   "image_low": true
+  },
+  "izolasyon-mafsali-pn10-yerli": {
+   "slug": "izolasyon-mafsali-pn10-yerli",
+   "name": "İzolasyon Mafsalı PN10 (Yerli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [
+    {
+     "label": "DN25",
+     "title": "İzolasyon Mafsalı DN25 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn25-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN32",
+     "title": "İzolasyon Mafsalı DN32 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn32-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN40",
+     "title": "İzolasyon Mafsalı DN40 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn40-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN50",
+     "title": "İzolasyon Mafsalı DN50 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn50-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN65",
+     "title": "İzolasyon Mafsalı DN65 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn65-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN80",
+     "title": "İzolasyon Mafsalı DN80 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn80-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    },
+    {
+     "label": "DN100",
+     "title": "İzolasyon Mafsalı DN100 PN10",
+     "buy": "https://www.agazmarket.com/izole-mafsal-dn100-pn10",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 216,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1-rekorlu-izolasyon-mafsali-dn25--011c7-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/izole-mafsal-dn25-pn10"
+  },
+  "kapi-switch": {
+   "slug": "kapi-switch",
+   "name": "Kapı Switch (Technor)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/Y43-kopya-1.jpg",
+   "brand": "Technor",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 217,
+   "buy": null
+  },
+  "wn-ky-by-flans-ansi150-normu-avrupa": {
+   "slug": "wn-ky-by-flans-ansi150-normu-avrupa",
+   "name": "WN-KY-BY Flanş ANSI150 (Avrupa)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/wn-flans.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 219,
+   "buy": null
+  },
+  "wn-ky-by-flans-yerli-pn16-normu-yerli": {
+   "slug": "wn-ky-by-flans-yerli-pn16-normu-yerli",
+   "name": "WN-KY-BY Flanş PN16 (Yerli)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-5.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 220,
+   "buy": null
+  },
+  "borulu-flans-grubu": {
+   "slug": "borulu-flans-grubu",
+   "name": "Borulu Flanş Grubu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-7.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 221,
+   "buy": null,
+   "image_low": true
+  },
+  "sch40-esit-te": {
+   "slug": "sch40-esit-te",
+   "name": "SCH40 Eşit TE",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-2.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 222,
+   "buy": null
+  },
+  "sch40-dirsek-grubu": {
+   "slug": "sch40-dirsek-grubu",
+   "name": "SCH40 Dirsek Grubu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-100.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 223,
+   "buy": null
+  },
+  "disli-esit-te-grubu": {
+   "slug": "disli-esit-te-grubu",
+   "name": "Dişli Eşit TE Grubu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-3.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 224,
+   "buy": null
+  },
+  "disli-dirsek-grubu": {
+   "slug": "disli-dirsek-grubu",
+   "name": "Dişli Dirsek Grubu",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-4.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 225,
+   "buy": null
+  },
+  "nipel-grubu-dokumcls3000": {
+   "slug": "nipel-grubu-dokumcls3000",
+   "name": "Nipel Grubu (Döküm + Class 3000)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/WN-FLANS-8.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 226,
+   "buy": null
+  },
+  "weldolet-cls3000": {
+   "slug": "weldolet-cls3000",
+   "name": "Weldolet (Class 3000)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/F1.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 227,
+   "buy": null
+  },
+  "nipolet-cls3000": {
+   "slug": "nipolet-cls3000",
+   "name": "Nipolet (Class 3000)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/F2A.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 228,
+   "buy": null
+  },
+  "thredolet-cls3000": {
+   "slug": "thredolet-cls3000",
+   "name": "Thredolet (Class 3000)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/F3.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 229,
+   "buy": null,
+   "image_low": true
+  },
+  "tor-fitings": {
+   "slug": "tor-fitings",
+   "name": "Tor Fittings",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/F5A.jpg",
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 230,
+   "buy": null
+  },
+  "reduksiyon": {
+   "slug": "reduksiyon",
+   "name": "Redüksiyon",
+   "image": null,
+   "brand": "Çeşitli",
+   "category": "flans-ve-fittingsler",
+   "top": "flans-ve-fittingsler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 231,
+   "buy": null
+  },
+  "kombi-flex": {
+   "slug": "kombi-flex",
+   "name": "Kombi Fleksi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN1.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "50 CM",
+     "title": "Kombi Fleksi 50 CM (Yeni Tip - Paslanmaz)",
+     "buy": "https://www.agazmarket.com/kombi-fleksi-50cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-kombi-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "60 CM",
+     "title": "Kombi Fleksi 60 CM (Yeni Tip - Paslanmaz)",
+     "buy": "https://www.agazmarket.com/kombi-fleksi-60cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-kombi-fleksi-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 233,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-kombi-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-kombi-fleksi-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/kombi-fleksi-50cm"
+  },
+  "ocak-flex-yeni-tip": {
+   "slug": "ocak-flex-yeni-tip",
+   "name": "Ocak Fleksi (Yeni Tip)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN7.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "50 CM",
+     "title": "Ocak Fleksi 50 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-50cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "75 CM",
+     "title": "Ocak Fleksi 75 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-75cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "100 CM",
+     "title": "Ocak Fleksi 100 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-100cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "125 CM",
+     "title": "Ocak Fleksi 125 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-125cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "150 CM",
+     "title": "Ocak Fleksi 150 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-150cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    },
+    {
+     "label": "200 CM",
+     "title": "Ocak Fleksi 200 CM",
+     "buy": "https://www.agazmarket.com/ocak-fleksi-200cm",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 234,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-ocak-fleksi-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/ocak-fleksi-50cm"
+  },
+  "kutu-flex-grubu": {
+   "slug": "kutu-flex-grubu",
+   "name": "Kutu Bağlantı Fleksi",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-nipel-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "1 1/4\"",
+     "title": "Kutu Bağlantı Fleksi Makaronlu 1 1/4\" (N+N) TS13890",
+     "buy": "https://www.agazmarket.com/kutu-fleksi-fre021",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-nipel-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\" 20 CM",
+     "title": "Kutu Bağlantı Fleksi Makaronlu 1 1/4\" 20 CM (N+M) TS13890",
+     "buy": "https://www.agazmarket.com/kutu-fleksi-fre527",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/KUTU%20FLEXİ%20N-M%20LOGO-1000x1000-1000x1000.jpg"
+    },
+    {
+     "label": "2\"",
+     "title": "Kutu Bağlantı Fleksi Makaronlu 2\" (N+N) TS13890",
+     "buy": "https://www.agazmarket.com/kutu-fleksi-fre134",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-nipel-1000x1000.jpg"
+    },
+    {
+     "label": "20CM",
+     "title": "Kutu Bağlantı Fleksi Makaronlu 20CM (N+KB) TS13890",
+     "buy": "https://www.agazmarket.com/kutu-fleksi-fre621",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-kaynak-1000x1000.jpg"
+    }
+   ],
+   "source": "agaz.com.tr",
+   "order": 235,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-nipel-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/KUTU%20FLEXİ%20N-M%20LOGO-1000x1000-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-nipel-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kutu-fleksi-nipel-kaynak-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/kutu-fleksi-fre021"
+  },
+  "rekorlu-flex-tk": {
+   "slug": "rekorlu-flex-tk",
+   "name": "Rekorlu Fleks",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN2.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 236,
+   "buy": null
+  },
+  "kompansator-kaynak-tip": {
+   "slug": "kompansator-kaynak-tip",
+   "name": "Kompansatör (Kaynak Tip)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN3.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 237,
+   "buy": null,
+   "image_low": true
+  },
+  "kompansator-kaynak-tip-2": {
+   "slug": "kompansator-kaynak-tip-2",
+   "name": "Kompansatör (Kaynak Tip, Körüklü)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN4.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 238,
+   "buy": null
+  },
+  "kompansator-flansli-tip": {
+   "slug": "kompansator-flansli-tip",
+   "name": "Kompansatör (Flanşlı Tip)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN5.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 239,
+   "buy": null,
+   "image_low": true
+  },
+  "kompansator-mak-kk": {
+   "slug": "kompansator-mak-kk",
+   "name": "Kompansatör Makaron (K+K)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/VAN6.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 240,
+   "buy": null
+  },
+  "kuresel-vana-t-g-pn16-25": {
+   "slug": "kuresel-vana-t-g-pn16-25",
+   "name": "Küresel Vana Tam Geçişli PN16-25",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/B01.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-kuresel-vana",
+   "top": "dogalgaz-kuresel-vana",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 242,
+   "buy": null
+  },
+  "kuresel-vana-t-g-pn40": {
+   "slug": "kuresel-vana-t-g-pn40",
+   "name": "Küresel Vana Tam Geçişli PN40 Dişli",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/B02A.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-kuresel-vana",
+   "top": "dogalgaz-kuresel-vana",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 243,
+   "buy": null
+  },
+  "kuresel-vana-t-g-pn40-flansli": {
+   "slug": "kuresel-vana-t-g-pn40-flansli",
+   "name": "Küresel Vana Tam Geçişli PN40 Flanşlı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/B01.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-kuresel-vana",
+   "top": "dogalgaz-kuresel-vana",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 244,
+   "buy": null
+  },
+  "kuresel-vana-pn16-25-disli": {
+   "slug": "kuresel-vana-pn16-25-disli",
+   "name": "Küresel Vana PN16-25 Dişli",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/B06.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-kuresel-vana",
+   "top": "dogalgaz-kuresel-vana",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 245,
+   "buy": null
+  },
+  "uctan-emisli-yangin-pompasi": {
+   "slug": "uctan-emisli-yangin-pompasi",
+   "name": "Uçtan Emişli Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/fnsp-tipi-uçtan-emişli-yangın-pompası.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 248,
+   "buy": null
+  },
+  "dusey-milli-yangin-pompasi": {
+   "slug": "dusey-milli-yangin-pompasi",
+   "name": "Düşey Milli Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/fnll-tipi-düşey-milli-yangın-pompası_2.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 249,
+   "buy": null,
+   "image_low": true
+  },
+  "yatay-milli-cift-emisli-yangin-pompasi": {
+   "slug": "yatay-milli-cift-emisli-yangin-pompasi",
+   "name": "Yatay Milli Çift Emişli Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/yatay-milli-çift-emişli-yangın-pompaları.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 250,
+   "buy": null,
+   "image_low": true
+  },
+  "yatay-milli-kademeli-yangin-pompasi": {
+   "slug": "yatay-milli-kademeli-yangin-pompasi",
+   "name": "Yatay Milli Kademeli Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/yatay-milli-kademeli-yangın-pompası.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 251,
+   "buy": null,
+   "image_low": true
+  },
+  "dikey-turbin-yangin-pompasi": {
+   "slug": "dikey-turbin-yangin-pompasi",
+   "name": "Dikey Türbin Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/dikey-türbin-yangın-pompası.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 252,
+   "buy": null,
+   "image_low": true
+  },
+  "diesel-motorlu-yangin-pompasi": {
+   "slug": "diesel-motorlu-yangin-pompasi",
+   "name": "Dizel Motorlu Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/diesel-motorlu-yangın-pompaları-1.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 253,
+   "buy": null
+  },
+  "elektrik-motorlu-yangin-pompasi": {
+   "slug": "elektrik-motorlu-yangin-pompasi",
+   "name": "Elektrik Motorlu Yangın Pompası",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/elektrik-motorlu-yangın-pompaları.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-pompalari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 254,
+   "buy": null
+  },
+  "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari": {
+   "slug": "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari",
+   "name": "Sıva Üstü Cam Kapaklı Yangın Dolabı (Tek Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/01/1-1.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 256,
+   "buy": null
+  },
+  "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari": {
+   "slug": "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari",
+   "name": "Sıva Üstü Sac Kapaklı Yangın Dolabı (Tek Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-üstü-sac-kapaklı-sulu-sistem-yangın-dolabı-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 257,
+   "buy": null
+  },
+  "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari": {
+   "slug": "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari",
+   "name": "Sıva Altı Cam Kapaklı Yangın Dolabı (Tek Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-altı-cam-kapaklı-sulu-sistem-yangın-dolabı-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 258,
+   "buy": null
+  },
+  "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari": {
+   "slug": "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari",
+   "name": "Sıva Altı Sac Kapaklı Yangın Dolabı (Tek Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-altı-sac-kapaklı-sulu-sistem-yangın-dolabı-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 259,
+   "buy": null
+  },
+  "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin": {
+   "slug": "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin",
+   "name": "Sıva Üstü Cam Kapaklı Yangın Dolabı (Çift Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-üstü-cam-kapaklı-sulu-sistem-yangın-dolabı-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 260,
+   "buy": null
+  },
+  "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin": {
+   "slug": "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin",
+   "name": "Sıva Üstü Sac Kapaklı Yangın Dolabı (Çift Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-üstü-sac-kapaklı-sulu-sistem-yangın-dolabı-dış-1.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 261,
+   "buy": null
+  },
+  "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin": {
+   "slug": "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin",
+   "name": "Sıva Altı Cam Kapaklı Yangın Dolabı (Çift Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/sıva-altı-cam-kapaklı-sulu-sistem-yangın-dolabı-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 262,
+   "buy": null
+  },
+  "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin": {
+   "slug": "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari-cift-kabin",
+   "name": "Sıva Altı Sac Kapaklı Yangın Dolabı (Çift Kabin)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-altı-sac-kapaklı-sulu-sistem-yangın-dolabı-dış-1.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 263,
+   "buy": null
+  },
+  "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak": {
+   "slug": "siva-ustu-cam-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak",
+   "name": "Sıva Üstü Cam Kapaklı Yangın Dolabı (Çift Kabin Tek Kapak)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-üstü-cam-kapaklı-sulu-sistem-yangın-dolapları-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 264,
+   "buy": null
+  },
+  "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak": {
+   "slug": "siva-ustu-sac-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak",
+   "name": "Sıva Üstü Sac Kapaklı Yangın Dolabı (Çift Kabin Tek Kapak)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-üstü-sac-kapaklı-sulu-sistem-yangın-dolapları-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 265,
+   "buy": null
+  },
+  "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak": {
+   "slug": "siva-alti-cam-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak",
+   "name": "Sıva Altı Cam Kapaklı Yangın Dolabı (Çift Kabin Tek Kapak)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-altı-cam-kapaklı-sulu-sistem-yangın-dolapları-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 266,
+   "buy": null
+  },
+  "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak": {
+   "slug": "siva-alti-sac-kapakli-sulu-sistem-yangin-dolaplari-tek-kapak",
+   "name": "Sıva Altı Sac Kapaklı Yangın Dolabı (Çift Kabin Tek Kapak)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sıva-altı-sac-kapaklı-sulu-sistem-yangın-dolapları-dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 267,
+   "buy": null
+  },
+  "sahra-tipi-tek-makarali-sulu-sistem-yangin-dolaplari": {
+   "slug": "sahra-tipi-tek-makarali-sulu-sistem-yangin-dolaplari",
+   "name": "Sahra Tipi Tek Makaralı Sulu Sistem Yangın Dolabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sahra-tipi-tek-makaralı-sulu-sistem-yangın-dolapları_dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 268,
+   "buy": null
+  },
+  "sahra-tipi-cift-makarali-sulu-sistem-yangin-dolaplari": {
+   "slug": "sahra-tipi-cift-makarali-sulu-sistem-yangin-dolaplari",
+   "name": "Sahra Tipi Çift Makaralı Sulu Sistem Yangın Dolabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sahra-tipi-çift-makaralı-sulu-sistem-yangın-dolapları_iç-1.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 269,
+   "buy": null
+  },
+  "sahra-tipi-tek-makarali-kuru-sistem-yangin-dolaplari": {
+   "slug": "sahra-tipi-tek-makarali-kuru-sistem-yangin-dolaplari",
+   "name": "Sahra Tipi Tek Makaralı Kuru Sistem Yangın Dolabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sahra-tipi-tek-makaralı-kuru-sistem-yangın-dolapları_dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 270,
+   "buy": null
+  },
+  "sahra-tipi-cift-makarali-kuru-sistem-yangin-dolaplari": {
+   "slug": "sahra-tipi-cift-makarali-kuru-sistem-yangin-dolaplari",
+   "name": "Sahra Tipi Çift Makaralı Kuru Sistem Yangın Dolabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/sahra-tipi-çift-makaralı-kuru-sistem-yangın-dolapları_dış.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-dolaplari",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 271,
+   "buy": null
+  },
+  "kuru-kimyevi-tozlu-yangin-tupleri": {
+   "slug": "kuru-kimyevi-tozlu-yangin-tupleri",
+   "name": "Kuru Kimyevi Tozlu (KKT) Yangın Tüpü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/kuru-kimyevi-tozlu-yangın-tüpü-6kg.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-tupleri",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 273,
+   "buy": null
+  },
+  "kopuklu-yangin-tupleri": {
+   "slug": "kopuklu-yangin-tupleri",
+   "name": "Köpüklü Yangın Tüpü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/köpüklü-yangın-tüpü-6kg.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-tupleri",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 274,
+   "buy": null
+  },
+  "karbondioksitli-yangin-tupleri": {
+   "slug": "karbondioksitli-yangin-tupleri",
+   "name": "Karbondioksitli (CO2) Yangın Tüpü",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/05/karbondioksitli-yangın-tüpü-5kg.jpg",
+   "brand": "Çeşitli",
+   "category": "yangin-tupleri",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 275,
+   "buy": null,
+   "image_low": true
+  },
+  "yangin-sprinkleri-urun": {
+   "slug": "yangin-sprinkleri-urun",
+   "name": "Sprinkler Başlıkları (Standart, ESFR)",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/micromatic-model-m.png",
+   "brand": "Viking, Çeşitli",
+   "category": "yangin-sprinkleri",
+   "top": "yangin-grubu",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 277,
+   "buy": null,
+   "image_low": true
+  },
+  "vaillant-ecotec-pure-yogusmali-kombi": {
+   "slug": "vaillant-ecotec-pure-yogusmali-kombi",
+   "name": "Vaillant ecoTEC pure Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/ecotec_pure-1.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 280,
+   "buy": null
+  },
+  "vaillant-ecotec-pro-yogusmali-kombi": {
+   "slug": "vaillant-ecotec-pro-yogusmali-kombi",
+   "name": "Vaillant ecoTEC pro Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/vaillant_ecotec_pro_tam_yogusmali_kombi_8.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 281,
+   "buy": null
+  },
+  "vaillant-ecotec-plus-yogusmali-kombi": {
+   "slug": "vaillant-ecotec-plus-yogusmali-kombi",
+   "name": "Vaillant ecoTEC plus Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/vaillant_ecotec_plus_tam_yogusmali_kombi_1.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 282,
+   "buy": null
+  },
+  "vaillant-ecofit-start-yogusmali-kombi": {
+   "slug": "vaillant-ecofit-start-yogusmali-kombi",
+   "name": "Vaillant ecoFIT start Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/vaillant3190-848370-format-flex-height_1.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 283,
+   "buy": null
+  },
+  "vaillant-turbotec-pro-hermetik-kombi": {
+   "slug": "vaillant-turbotec-pro-hermetik-kombi",
+   "name": "Vaillant turboTEC pro Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/turbotec-pro-8.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 284,
+   "buy": null
+  },
+  "vaillant-turbotec-plus-hermetik-kombi": {
+   "slug": "vaillant-turbotec-plus-hermetik-kombi",
+   "name": "Vaillant turboTEC plus Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/turbotec_plus-1.jpg",
+   "brand": "Vaillant",
+   "category": "vaillant-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 285,
+   "buy": null
+  },
+  "demirdokum-nitromix-yogusmali-kombi": {
+   "slug": "demirdokum-nitromix-yogusmali-kombi",
+   "name": "DemirDöküm Nitromix Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdoküm-nitromix-yogusmali-kombi-1.png",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 287,
+   "buy": null
+  },
+  "demirdokum-nitron-condense-yogusmali-kombi": {
+   "slug": "demirdokum-nitron-condense-yogusmali-kombi",
+   "name": "DemirDöküm Nitron Condense Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdokum-nitron-condense-yogusmali-kombi-1.png",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 288,
+   "buy": null
+  },
+  "demirdokum-nitron-plus-hermetik-kombi": {
+   "slug": "demirdokum-nitron-plus-hermetik-kombi",
+   "name": "DemirDöküm Nitron Plus Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdokum-nitron-plus-hermetik-kombi-1.png",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 289,
+   "buy": null
+  },
+  "demirdokum-atron-hermetik-kombi": {
+   "slug": "demirdokum-atron-hermetik-kombi",
+   "name": "DemirDöküm Atron Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdokum-atron-hermetik-kombi-1.png",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 290,
+   "buy": null
+  },
+  "demirdokum-nepto-hermetik-kombi": {
+   "slug": "demirdokum-nepto-hermetik-kombi",
+   "name": "DemirDöküm Nepto Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/demirdokum-nepto-hermetik-kombi-1.png",
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 291,
+   "buy": null
+  },
+  "demirdokum-dt4-titanium": {
+   "slug": "demirdokum-dt4-titanium",
+   "name": "DemirDöküm DT4 Titanium Termosifon",
+   "image": null,
+   "brand": "DemirDöküm",
+   "category": "demirdokum-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 292,
+   "buy": null
+  },
+  "e-c-a-proteus-premix-yogusmali-kombi": {
+   "slug": "e-c-a-proteus-premix-yogusmali-kombi",
+   "name": "E.C.A Proteus Premix Yoğuşmalı Kombi",
+   "image": null,
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 294,
+   "buy": null
+  },
+  "e-c-a-confeo-premix-yogusmali-kombi": {
+   "slug": "e-c-a-confeo-premix-yogusmali-kombi",
+   "name": "E.C.A Confeo Premix Yoğuşmalı Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/8905032728626.jpg",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 295,
+   "buy": null
+  },
+  "e-c-a-proteus-plus-blue-hermetik-kombi": {
+   "slug": "e-c-a-proteus-plus-blue-hermetik-kombi",
+   "name": "E.C.A Proteus Plus Blue Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/proteus-plus-blue_600x600.jpg",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 296,
+   "buy": null
+  },
+  "e-c-a-confeo-plus-hermetik-kombi": {
+   "slug": "e-c-a-confeo-plus-hermetik-kombi",
+   "name": "E.C.A Confeo Plus Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/confeo-plus__600x600.jpg",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 297,
+   "buy": null
+  },
+  "e-c-a-scot-hermetik-kombi": {
+   "slug": "e-c-a-scot-hermetik-kombi",
+   "name": "E.C.A Scot Hermetik Kombi",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2018/04/eca_scot_1.jpg",
+   "brand": "E.C.A",
+   "category": "e-c-a-kombiler",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 298,
+   "buy": null
+  },
+  "radyator-grubu": {
+   "slug": "radyator-grubu",
+   "name": "Panel Radyatör",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/RADYATÖR.jpg",
+   "brand": "Çeşitli",
+   "category": "radyator-ve-denge-kabi",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 300,
+   "buy": null
+  },
+  "tortu-pislik-hava-ayiricili-denge-kabi": {
+   "slug": "tortu-pislik-hava-ayiricili-denge-kabi",
+   "name": "Tortu, Pislik ve Hava Ayırıcılı Denge Kabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/tortu_pislik_hava_ayiricili_denge_kabi.jpg",
+   "brand": "Çeşitli",
+   "category": "radyator-ve-denge-kabi",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 301,
+   "buy": null
+  },
+  "denge-kabi-3": {
+   "slug": "denge-kabi-3",
+   "name": "Denge Kabı",
+   "image": "https://www.agaz.com.tr/wp-content/uploads/2017/05/denge-kabi-ısıl-dengeyi-sağlamak-için.jpg",
+   "brand": "Çeşitli",
+   "category": "radyator-ve-denge-kabi",
+   "top": "isitma-sistemleri",
+   "variants": [],
+   "source": "agaz.com.tr",
+   "order": 302,
+   "buy": null
+  },
+  "siyah-dokum-dirsek": {
+   "slug": "siyah-dokum-dirsek",
+   "name": "Siyah Döküm Dirsek",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Dirsek (Siyah)",
+     "title": "Dirsek (Siyah)",
+     "buy": "https://www.agazmarket.com/dirsek-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5250,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/dirsek-siyah-td"
+  },
+  "eska-gaz-filtresi": {
+   "slug": "eska-gaz-filtresi",
+   "name": "ESKA Doğalgaz Filtresi (Dişli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg",
+   "brand": "ESKA",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [
+    {
+     "label": "1/2\"",
+     "title": "ESKA Gaz Filtresi 1/2\"",
+     "buy": "https://www.agazmarket.com/eska-filtre-dn15",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg"
+    },
+    {
+     "label": "3/4\"",
+     "title": "ESKA Gaz Filtresi 3/4\"",
+     "buy": "https://www.agazmarket.com/eska-filtre-dn20",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg"
+    },
+    {
+     "label": "1\"",
+     "title": "ESKA Gaz Filtresi 1\"",
+     "buy": "https://www.agazmarket.com/eska-filtre-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "ESKA Gaz Filtresi 1 1/4\"",
+     "buy": "https://www.agazmarket.com/eska-filtre-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5251,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-doğalgaz-filtresi-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/eska-filtre-dn15"
+  },
+  "eska-selenoid-vana": {
+   "slug": "eska-selenoid-vana",
+   "name": "ESKA Doğalgaz Selenoid Vana (Dişli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg",
+   "brand": "ESKA",
+   "category": "eska-selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [
+    {
+     "label": "1/2\"",
+     "title": "ESKA Selenoid Vana 1/2\"",
+     "buy": "https://www.agazmarket.com/eska-selenoid-vana-dn15",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg"
+    },
+    {
+     "label": "3/4\"",
+     "title": "ESKA Selenoid Vana 3/4\"",
+     "buy": "https://www.agazmarket.com/eska-selenoid-vana-dn20",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg"
+    },
+    {
+     "label": "1\"",
+     "title": "ESKA Selenoid Vana 1\"",
+     "buy": "https://www.agazmarket.com/eska-selenoid-vana-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "ESKA Selenoid Vana 1 1/4\"",
+     "buy": "https://www.agazmarket.com/eska-selenoid-vana-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5252,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-selenoid-vana-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/eska-selenoid-vana-dn15"
+  },
+  "fangaz-tahliye-vanasi": {
+   "slug": "fangaz-tahliye-vanasi",
+   "name": "Fangaz Tahliye Vanası (Relief Valf)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/fangaz-tahliye-vanası-1000x1000.png",
+   "brand": "Fangaz",
+   "category": "tahliye-vanalari",
+   "top": "tahliye-vanalari",
+   "variants": [
+    {
+     "label": "30Mbar",
+     "title": "FANGAZ Tahliye Vanası 30Mbar",
+     "buy": "https://www.agazmarket.com/fangaz-tahliye-vanasi-30mbar",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/fangaz-tahliye-vanası-1000x1000.png"
+    },
+    {
+     "label": "300Mbar",
+     "title": "FANGAZ Tahliye Vanası 300Mbar",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=290",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/fangaz-tahliye-vanası-1000x1000.png"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5253,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/fangaz-tahliye-vanası-1000x1000.png",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/fangaz-tahliye-vanası-1000x1000.png"
+   ],
+   "buy": "https://www.agazmarket.com/fangaz-tahliye-vanasi-30mbar"
+  },
+  "gazkon-shut-off-regulator": {
+   "slug": "gazkon-shut-off-regulator",
+   "name": "Gazkon GTR-MX Emniyet Kapatmalı Regülatör",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/gkr-m--2--1000x1000.png",
+   "brand": "Gazkon",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "GAZKON Shut-Off'lu Regülatör 1\" (GTR-MX)",
+     "buy": "https://www.agazmarket.com/gazkon-emniyet-kapatmali-regulator-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/gkr-m--2--1000x1000.png"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5254,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/gkr-m--2--1000x1000.png"
+   ],
+   "buy": "https://www.agazmarket.com/gazkon-emniyet-kapatmali-regulator-dn25"
+  },
+  "kalde-kose-radyator-vanasi": {
+   "slug": "kalde-kose-radyator-vanasi",
+   "name": "Kalde Köşe Radyatör Vanası 1/2\"",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kalde-kose-radyator-vanasi-pex-1000x1000.jpg",
+   "brand": "Kalde",
+   "category": "radyator-ve-denge-kabi",
+   "top": "isitma-sistemleri",
+   "variants": [
+    {
+     "label": "Hafif Tip",
+     "title": "KALDE Köşe Radyatör Vanası 1/2\" (HAFİF TİP)",
+     "buy": "https://www.agazmarket.com/kalde-radyator-vanasi-hafif",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kalde-kose-radyator-vanasi-hafif-1000x1000.jpg"
+    },
+    {
+     "label": "PE-X Hafif",
+     "title": "KALDE Köşe Radyatör Vanası 1/2\" (PE-X Hafif)",
+     "buy": "https://www.agazmarket.com/kalde-radyator-vanasi-pex",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kalde-kose-radyator-vanasi-pex-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5255,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kalde-kose-radyator-vanasi-hafif-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kalde-kose-radyator-vanasi-pex-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/kalde-radyator-vanasi-hafif"
+  },
+  "pprc-boru-makasi": {
+   "slug": "pprc-boru-makasi",
+   "name": "PPRC Boru Makası 42 mm",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1_org_zoom-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "pe-boru-ekipmanlari",
+   "top": "dogalgaz-altyapi-malzemeleri",
+   "variants": [
+    {
+     "label": "PPRC Boru Makası 42MM",
+     "title": "PPRC Boru Makası 42MM",
+     "buy": "https://www.agazmarket.com/pprc-boru-makasi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/1_org_zoom-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5256,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/1_org_zoom-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/pprc-boru-makasi"
+  },
+  "siyah-dokum-esit-te": {
+   "slug": "siyah-dokum-esit-te",
+   "name": "Siyah Döküm Eşit TE",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/te-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Eşit TE (Siyah)",
+     "title": "Eşit TE (Siyah)",
+     "buy": "https://www.agazmarket.com/esit-te-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/te-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5257,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/te-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/esit-te-siyah-td"
+  },
+  "eska-shut-off-regulator": {
+   "slug": "eska-shut-off-regulator",
+   "name": "ESKA Emniyet Kapatmalı (Shut-off) Regülatör",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg",
+   "brand": "ESKA",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [
+    {
+     "label": "3/4\"",
+     "title": "ESKA Shut-off'lu Regülatör 3/4\"",
+     "buy": "https://www.agazmarket.com/eska-shutoff-regulator-dn20",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg"
+    },
+    {
+     "label": "1\"",
+     "title": "ESKA Shut-off'lu Regülatör 1\"",
+     "buy": "https://www.agazmarket.com/eska-shutoff-regulator-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "ESKA Shut-off'lu Regülatör 1 1/4\"",
+     "buy": "https://www.agazmarket.com/eska-shutoff-regulator-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5258,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/eska-shutoff-regülatör-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/eska-shutoff-regulator-dn20"
+  },
+  "safegas-gaz-alarm-cihazi": {
+   "slug": "safegas-gaz-alarm-cihazi",
+   "name": "Safegas Gaz Alarm Cihazı",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sg03-2-1000x1000.jpg",
+   "brand": "Safegas",
+   "category": "safegas-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "Safegas Gaz Alarm Cihazı",
+     "title": "Safegas Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/safegas-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sg03-2-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5259,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sg03-2-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/safegas-gaz-alarm-cihazi"
+  },
+  "siyah-dokum-nipel": {
+   "slug": "siyah-dokum-nipel",
+   "name": "Siyah Döküm Nipel",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/nipel-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Nipel (Siyah)",
+     "title": "Nipel (Siyah)",
+     "buy": "https://www.agazmarket.com/nipel-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/nipel-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5260,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/nipel-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/nipel-siyah-td"
+  },
+  "dogalgaz-kuresel-vana-disli": {
+   "slug": "dogalgaz-kuresel-vana-disli",
+   "name": "Doğalgaz Küresel Vana (Dişli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-kuresel-vana",
+   "top": "dogalgaz-kuresel-vana",
+   "variants": [
+    {
+     "label": "1/2\"",
+     "title": "Doğalgaz Küresel Vana 1/2\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn15",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    },
+    {
+     "label": "3/4\"",
+     "title": "Doğalgaz Küresel Vana 3/4\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn20",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    },
+    {
+     "label": "1\"",
+     "title": "Doğalgaz Küresel Vana 1\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "Doğalgaz Küresel Vana 1 1/4\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/2\"",
+     "title": "Doğalgaz Küresel Vana 1 1/2\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn40",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    },
+    {
+     "label": "2\"",
+     "title": "Doğalgaz Küresel Vana 2\"",
+     "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn50",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5261,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konsan-dogalgaz-kuresel-vana-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/dogalgaz-kuresel-vana-dn15"
+  },
+  "siyah-dokum-manson": {
+   "slug": "siyah-dokum-manson",
+   "name": "Siyah Döküm Manşon",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/manşon-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Manşon (Normal-Siyah)",
+     "title": "Manşon (Normal-Siyah)",
+     "buy": "https://www.agazmarket.com/manson-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/manşon-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5262,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/manşon-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/manson-siyah-td"
+  },
+  "safegas-exproof-gaz-alarm-cihazi": {
+   "slug": "safegas-exproof-gaz-alarm-cihazi",
+   "name": "Safegas Exproof Gaz Alarm Cihazı",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sgex10-1-1000x1000.jpg",
+   "brand": "Safegas",
+   "category": "safegas-gaz-alarm-cihazlari",
+   "top": "gaz-alarm-cihazlari",
+   "variants": [
+    {
+     "label": "Safegas Exproof Gaz Alarm Cihazı",
+     "title": "Safegas Exproof Gaz Alarm Cihazı",
+     "buy": "https://www.agazmarket.com/safegas-exproof-gaz-alarm-cihazi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/sgex10-1-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5263,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/sgex10-1-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/safegas-exproof-gaz-alarm-cihazi"
+  },
+  "siyah-dokum-kuyruklu-dirsek": {
+   "slug": "siyah-dokum-kuyruklu-dirsek",
+   "name": "Siyah Döküm Kuyruklu Dirsek",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kuyruklu-dirsek-trakya-döküm-1-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Kuyruklu Dirsek (Siyah)",
+     "title": "Kuyruklu Dirsek (Siyah)",
+     "buy": "https://www.agazmarket.com/kuyruklu-dirsek-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kuyruklu-dirsek-trakya-döküm-1-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5264,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kuyruklu-dirsek-trakya-döküm-1-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/kuyruklu-dirsek-siyah-td"
+  },
+  "cal-reduksiyon": {
+   "slug": "cal-reduksiyon",
+   "name": "CAL15x32 / CAL25x32 Redüksiyon",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/thumbnail-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "dogalgaz-servis-kutusu-baglanti-elemanlari",
+   "top": "servis-kutusu-ve-ekipmanlari",
+   "variants": [
+    {
+     "label": "CAL15x32 Redüksiyon",
+     "title": "CAL15x32 Redüksiyon",
+     "buy": "https://www.agazmarket.com/cal15x32_reduksiyon",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/thumbnail-1000x1000.jpg"
+    },
+    {
+     "label": "CAL25x32 Redüksiyon",
+     "title": "CAL25x32 Redüksiyon",
+     "buy": "https://www.agazmarket.com/cal25x32_reduksiyon",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/thumbnail-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5265,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/thumbnail-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/thumbnail-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/cal15x32_reduksiyon"
+  },
+  "frs-shut-off-regulator": {
+   "slug": "frs-shut-off-regulator",
+   "name": "FRS Emniyet Kapatmalı (Shut-off) Regülatör",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-shutofflu-regülatör-1000x1000.jpg",
+   "brand": "FRS",
+   "category": "servis-regulatorleri",
+   "top": "gaz-regulatorleri",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "FRS Shut-off'lu Regülatör 1\"",
+     "buy": "https://www.agazmarket.com/frs-shutoff-regulator-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-shutofflu-regülatör-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "FRS Shut-off'lu Regülatör 1 1/4\"",
+     "buy": "https://www.agazmarket.com/frs-shutoff-regulator-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-shutofflu-regülatör-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5266,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-shutofflu-regülatör-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-shutofflu-regülatör-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/frs-shutoff-regulator-dn25"
+  },
+  "brulor-baglanti-fleksi": {
+   "slug": "brulor-baglanti-fleksi",
+   "name": "Brülör Bağlantı Fleksi N+N TS 13890",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "1\" 17 CM",
+     "title": "Brülör Bağlantı Fleksi 1\" 17 CM N+N (13890)",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=335",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\" 19 CM",
+     "title": "Brülör Bağlantı Fleksi 1 1/4\" 19 CM N+N (13890)",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=336",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/2\" 21CM",
+     "title": "Brülör Bağlantı Fleksi 1 1/2\" 21CM N+N (13890)",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=337",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg"
+    },
+    {
+     "label": "2\" 23 CM",
+     "title": "Brülör Bağlantı Fleksi 2\" 23 CM N+N (13890)",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=338",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5267,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/brülör-fleksi-nipel-nipel-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=335"
+  },
+  "frs-gaz-filtresi": {
+   "slug": "frs-gaz-filtresi",
+   "name": "FRS Doğalgaz Filtresi PN6 (Dişli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-gaz-filtresi-dişli-1000x1000.jpg",
+   "brand": "FRS",
+   "category": "dogalgaz-filtreleri",
+   "top": "dogalgaz-filtreleri",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "FRS Gaz Filtresi 1\" PN6",
+     "buy": "https://www.agazmarket.com/frs-filtre-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-gaz-filtresi-dişli-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "FRS Gaz Filtresi 1 1/4\" PN6",
+     "buy": "https://www.agazmarket.com/frs-filtre-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-gaz-filtresi-dişli-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5268,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-gaz-filtresi-dişli-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-gaz-filtresi-dişli-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/frs-filtre-dn25"
+  },
+  "frs-selenoid-vana": {
+   "slug": "frs-selenoid-vana",
+   "name": "FRS Doğalgaz Selenoid Vana (Dişli)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-selenoid-vana-dişli-1-1000x1000.jpg",
+   "brand": "FRS",
+   "category": "selenoid-vanalar",
+   "top": "selenoid-vanalar",
+   "variants": [
+    {
+     "label": "1\"",
+     "title": "FRS Selenoid Vana 1\"",
+     "buy": "https://www.agazmarket.com/frs-selenoid-vana-dn25",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-selenoid-vana-dişli-1000x1000.jpg"
+    },
+    {
+     "label": "1 1/4\"",
+     "title": "FRS Selenoid Vana 1 1/4\"",
+     "buy": "https://www.agazmarket.com/frs-selenoid-vana-dn32",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/frs-selenoid-vana-dişli-1-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5269,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-selenoid-vana-dişli-1000x1000.jpg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/frs-selenoid-vana-dişli-1-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/frs-selenoid-vana-dn25"
+  },
+  "dilatasyon-kompansator-fleksi": {
+   "slug": "dilatasyon-kompansator-fleksi",
+   "name": "Kompansatör (Dilatasyon) Fleksi K+K TS 13890",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "1\" 60 CM",
+     "title": "Kompansatör (Dilatasyon) Fleksi 1\" 60 CM K+K (13890)",
+     "buy": "https://www.agazmarket.com/kompansator-dn25-13890",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG"
+    },
+    {
+     "label": "1 1/4\" 65 CM",
+     "title": "Kompansatör (Dilatasyon) Fleksi 1 1/4\" 65 CM K+K (13890)",
+     "buy": "https://www.agazmarket.com/kompansator-dn32-13890",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG"
+    },
+    {
+     "label": "1 1/2\" 75 CM",
+     "title": "Kompansatör (Dilatasyon) Fleksi 1 1/2\" 75 CM K+K (13890)",
+     "buy": "https://www.agazmarket.com/kompansatör-dn40-13890",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG"
+    },
+    {
+     "label": "2\" 85 CM",
+     "title": "Kompansatör (Dilatasyon) Fleksi 2\" 85 CM K+K (13890)",
+     "buy": "https://www.agazmarket.com/kompansator-dn50-13890",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5270,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/kompansatör-kaynak-kaynak-1000x1000.PNG"
+   ],
+   "buy": "https://www.agazmarket.com/kompansator-dn25-13890"
+  },
+  "siyah-dokum-konik-rakor": {
+   "slug": "siyah-dokum-konik-rakor",
+   "name": "Siyah Döküm Konik Rakor",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konik-rakor-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Konik Rakor (Siyah)",
+     "title": "Konik Rakor (Siyah)",
+     "buy": "https://www.agazmarket.com/konik-rakor-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/konik-rakor-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5271,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/konik-rakor-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/konik-rakor-siyah-td"
+  },
+  "dogalgaz-test-dirsegi": {
+   "slug": "dogalgaz-test-dirsegi",
+   "name": "Doğalgaz Test Dirseği (Siyah)",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/doğalgaz-test-dirseği-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Doğalgaz Test Dirseği (Siyah)",
+     "title": "Doğalgaz Test Dirseği (Siyah)",
+     "buy": "https://www.agazmarket.com/dogalgaz-test-dirsegi-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/doğalgaz-test-dirseği-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5272,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/doğalgaz-test-dirseği-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/dogalgaz-test-dirsegi-siyah-td"
+  },
+  "siyah-dokum-dis-vidali-tapa": {
+   "slug": "siyah-dokum-dis-vidali-tapa",
+   "name": "Siyah Döküm Dış Vidalı Tapa",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/trakya-dokum-dis-vidali-tapa-siyah-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Dış Vidalı Tapa (Siyah)",
+     "title": "Dış Vidalı Tapa (Siyah)",
+     "buy": "https://www.agazmarket.com/dis-vidali-tapa-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/trakya-dokum-dis-vidali-tapa-siyah-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5273,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/trakya-dokum-dis-vidali-tapa-siyah-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/dis-vidali-tapa-siyah-td"
+  },
+  "ems-force-5543-sizdirmazlik": {
+   "slug": "ems-force-5543-sizdirmazlik",
+   "name": "EMS Force 5543 Boru Sızdırmazlık Elemanı 250 ml",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/ems-force-5543-boru-sizdirmazlik-elemani-1000x1000.jpg",
+   "brand": "EMS",
+   "category": "tesisat-diger",
+   "top": "tesisat-malzemeleri",
+   "variants": [
+    {
+     "label": "EMS FORCE 5543 Boru Sızdırmazlık Elemanı 250 ml",
+     "title": "EMS FORCE 5543 Boru Sızdırmazlık Elemanı 250 ml",
+     "buy": "https://www.agazmarket.com/ems-force-sizdirmazlik-elemani-250ml",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/ems-force-5543-boru-sizdirmazlik-elemani-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5274,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/ems-force-5543-boru-sizdirmazlik-elemani-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/ems-force-sizdirmazlik-elemani-250ml"
+  },
+  "sayac-fleksi": {
+   "slug": "sayac-fleksi",
+   "name": "Sayaç Fleksi TS 13890",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg",
+   "brand": "Çeşitli",
+   "category": "fleks-ve-kompansatorler",
+   "top": "fleks-ve-kompansatorler",
+   "variants": [
+    {
+     "label": "G4",
+     "title": "G4 Sayaç Fleksi (Paslanmaz)",
+     "buy": "https://www.agazmarket.com/g4-sayac-fleksi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg"
+    },
+    {
+     "label": "G10/16",
+     "title": "G10/16 Sayaç Fleksi TS 13890",
+     "buy": "https://www.agazmarket.com/index.php?route=product/product&product_id=340",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg"
+    },
+    {
+     "label": "G25",
+     "title": "G25 Sayaç Fleksi TS 13890",
+     "buy": "https://www.agazmarket.com/g25-sayac-fleksi",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5275,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg",
+    "https://www.agazmarket.com/image/cache/catalog/urunler/pepe-g4-sayac-fleksi-1000x1000.jpeg"
+   ],
+   "buy": "https://www.agazmarket.com/g4-sayac-fleksi"
+  },
+  "siyah-dokum-reduksiyon": {
+   "slug": "siyah-dokum-reduksiyon",
+   "name": "Siyah Döküm Redüksiyon",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/siyah-redüksiyon-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Redüksiyon (Siyah)",
+     "title": "Redüksiyon (Siyah)",
+     "buy": "https://www.agazmarket.com/reduksiyon-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/siyah-redüksiyon-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5276,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/siyah-redüksiyon-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/reduksiyon-siyah-td"
+  },
+  "siyah-dokum-dirsek-reduksiyon": {
+   "slug": "siyah-dokum-dirsek-reduksiyon",
+   "name": "Siyah Döküm Dirsek Redüksiyon",
+   "image": "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-redüksiyon-trakya-döküm-1000x1000.jpg",
+   "brand": "Trakya Döküm",
+   "category": "siyah-dokum-fittings",
+   "top": "flans-ve-fittingsler",
+   "variants": [
+    {
+     "label": "Dirsek Redüksiyon (Siyah)",
+     "title": "Dirsek Redüksiyon (Siyah)",
+     "buy": "https://www.agazmarket.com/reduksiyon-dirsek-siyah-td",
+     "image": "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-redüksiyon-trakya-döküm-1000x1000.jpg"
+    }
+   ],
+   "source": "agazmarket",
+   "order": 5277,
+   "market_images": [
+    "https://www.agazmarket.com/image/cache/catalog/urunler/dirsek-redüksiyon-trakya-döküm-1000x1000.jpg"
+   ],
+   "buy": "https://www.agazmarket.com/reduksiyon-dirsek-siyah-td"
+  }
+ }
+}

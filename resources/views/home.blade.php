@@ -1,0 +1,92 @@
+@extends('layouts.app')
+@section('body_class', 'home')
+@push('head')
+@if (! empty($slides[0]['p']['image']))<link rel="preload" as="image" href="{{ $slides[0]['p']['image'] }}" fetchpriority="high">@endif
+@endpush
+@section('content')
+<section class="hero" aria-roledescription="carousel" aria-label="Öne çıkan ürünler">
+    <div class="slides" id="slides">
+        @foreach ($slides as $i => $s)
+        <article class="slide tone-{{ $s['tone'] }} @if ($i === 0) is-active @endif" aria-roledescription="slide" aria-label="{{ $i + 1 }} / {{ count($slides) }}" @if ($i !== 0) aria-hidden="true" @endif>
+            <div class="wrap slide-grid">
+                <div class="slide-copy">
+                    <p class="eyebrow">{{ $s['kicker'] }}</p>
+                    @if ($i === 0)<h1>{{ $s['title'] }}</h1>@else<h2>{{ $s['title'] }}</h2>@endif
+                    <p class="lead">{{ $s['text'] }}</p>
+                    <div class="slide-cta">
+                        <a class="btn btn-accent" href="{{ url($s['p']['slug']) }}">Ürünü incele</a>
+                        <button class="btn btn-ghost-light" type="button" data-add-quote="{{ $s['p']['slug'] }}">Teklif listesine ekle</button>
+                    </div>
+                </div>
+                <div class="slide-visual">
+                    <div class="slide-plate">
+                        <img src="{{ $s['p']['image'] }}" alt="{{ $s['p']['name'] }}" width="520" height="520" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async">
+                    </div>
+                    <span class="slide-tag">{{ $s['p']['brand'] }}</span>
+                </div>
+            </div>
+        </article>
+        @endforeach
+    </div>
+    <div class="wrap slider-ui">
+        <button class="sl-prev" type="button" aria-label="Önceki">‹</button>
+        <div class="sl-dots" role="tablist">
+            @foreach ($slides as $i => $s)
+                <button type="button" role="tab" aria-label="{{ $s['title'] }}" @if ($i === 0) aria-selected="true" @endif data-go="{{ $i }}"></button>
+            @endforeach
+        </div>
+        <button class="sl-next" type="button" aria-label="Sonraki">›</button>
+    </div>
+</section>
+
+<section class="trust">
+    <div class="wrap trust-grid">
+        <div><b>{{ count(\App\Support\Catalog::products()) }}+</b><span>ürün ve model</span></div>
+        <div><b>{{ count(\App\Support\Catalog::brands()) }}</b><span>marka</span></div>
+        <div><b>Aynı gün</b><span>teklif dönüşü</span></div>
+        <div><b>Türkiye</b><span>geneline gönderim</span></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="wrap">
+        <header class="section-head">
+            <h2>Ürün grupları</h2>
+            <p>Doğalgaz altyapısından bina içi tesisata, gaz güvenliğinden yangın ekipmanlarına kadar tek noktadan tedarik.</p>
+        </header>
+        <div class="cat-grid">
+            @foreach ($tops as $t)
+                @php $img = \App\Support\Catalog::categoryImage($t['slug']); @endphp
+                <a class="cat" href="{{ url($t['slug']) }}">
+                    <span class="cat-img">@if ($img)<img src="{{ $img }}" alt="{{ $t['name'] }}" loading="lazy" decoding="async" width="160" height="160">@endif</span>
+                    <span class="cat-name">{{ $t['name'] }}</span>
+                    <span class="cat-count">{{ \App\Support\Catalog::countUnder($t['slug']) }} ürün</span>
+                </a>
+            @endforeach
+        </div>
+    </div>
+</section>
+
+<section class="section alt">
+    <div class="wrap split">
+        <div>
+            <h2>Neden Agaz Mühendislik?</h2>
+            <ul class="ticks">
+                <li><b>Mühendislik desteği:</b> Regülatör, vana ve istasyon seçiminde projenize uygun ürünü birlikte belirleriz.</li>
+                <li><b>Resmî kaynaklı bilgi:</b> Teknik bilgileri üreticilerin resmî dokümanlarından derleriz.</li>
+                <li><b>Hızlı teklif:</b> Ürün, ölçü ve adedi seçin; WhatsApp ya da e-postayla tek tıkla gönderin.</li>
+                <li><b>Online mağaza:</b> Stoktaki ürünleri <a href="https://www.agazmarket.com/" target="_blank" rel="noopener">agazmarket.com</a> üzerinden hemen satın alın.</li>
+            </ul>
+        </div>
+        <div class="visit">
+            <h2>Bizi ziyaret edin</h2>
+            @php $co = \App\Support\Catalog::content('company'); @endphp
+            <p>{{ $co['street'] }}, {{ $co['district'] }} / {{ $co['city'] }}</p>
+            <div class="visit-actions">
+                <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query={{ rawurlencode($co['maps_query']) }}" target="_blank" rel="noopener">Yol tarifi al</a>
+                <a class="btn btn-ghost" href="tel:+902122223810">0212 222 38 10</a>
+            </div>
+        </div>
+    </div>
+</section>
+@endsection
