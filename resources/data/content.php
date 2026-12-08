@@ -248,6 +248,11 @@ return [
         'Novacomet' => ['https://www.novacomet.com/', 'https://www.novacomet.it/'],
     ],
 
+    // Logo düzeltmeleri: 'wordmark' = yazı logosu, 'light' = koyu zemin, ya da resmî sitedeki logo dosyasının tam adresi
+    'brand_logo_fix' => [
+        'Link-Seal' => 'wordmark',
+    ],
+
     'slides' => [
         ['cat' => 'dogalgaz-altyapi-malzemeleri', 'kicker' => 'Altyapı Ekipmanları', 'title' => 'Doğalgaz altyapısında sahaya hazır ekipman', 'text' => 'Boru boğma, pozisyoner, sızdırmazlık ve izolasyon tek tedarikçiden.', 'products' => ['hidrolik-pe-boru-bogma-mengenesi', 'pe-boru-pozisyoneri-90-110-125-180', 'link-seal-moduler-sizdirmazlik-contasi-2', 'keson-izolator', 'pe-boru-bogma-mengenesi-20-40-63', 'boru-hatti-temizlik-dolum-ve-kurutma-pigleri', 'pe-elektrofuzyon-kaynak-makinasi', 'pe-boru-kesme-makaslari'], 'tone' => 'navy'],
         ['cat' => 'dungs-urunleri', 'kicker' => 'DUNGS', 'title' => 'DUNGS ve gaz kontrol ürünleri Agaz’da', 'text' => 'Prosestat, MultiBloc, selenoid vana ve regülatörler.', 'products' => ['dungs-multiblok-mb-dle-403-053-b01', 'dungs-prosestat-gw-a5', 'dungs-multiblok-mb-dle-415-420-b01', 'dungs-prosestat-g-a4', 'eska-selenoid-vana', 'frs-selenoid-vana', 'eska-selenoid-vana-aluminyum-govde', 'gazkon-shut-off-regulator'], 'tone' => 'teal'],

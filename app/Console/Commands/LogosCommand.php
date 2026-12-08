@@ -46,10 +46,17 @@ class LogosCommand extends Command
                     continue;
                 }
                 $map[$brand] = ['src' => null, 'site' => $final, 'title' => $title, 'note' => 'logo bulunamadı'];
-                foreach ($this->logoCandidates($html, $final) as [$kind, $val]) {
+                $fix = (Catalog::content('brand_logo_fix') ?? [])[$brand] ?? null;
+                if ($fix === 'wordmark') {
+                    $map[$brand]['note'] = 'yazı logosu (elle seçildi)';
+                    break;
+                }
+                $cands = is_string($fix) && str_starts_with($fix, 'http') ? [['url', $fix]] : $this->rank($this->logoCandidates($html, $final), $brand);
+                foreach ($cands as [$kind, $val]) {
                     $saved = $kind === 'svg' ? $this->saveSvg($val, $dir, $brand) : $this->saveUrl($val, $dir, $brand);
                     if ($saved) {
-                        $map[$brand] = ['src' => '/img/brands/'.$saved['file'], 'site' => $final, 'title' => $title, 'from' => $kind === 'svg' ? 'inline-svg' : $val, 'light' => $saved['light'] ?? false];
+                        $light = ($saved['light'] ?? false) || ($kind === 'url' && preg_match('~(white|beyaz|negative|neg[-_]|inverse|light)~i', $val)) || $fix === 'light';
+                        $map[$brand] = ['src' => '/img/brands/'.$saved['file'], 'site' => $final, 'title' => $title, 'from' => $kind === 'svg' ? 'inline-svg' : $val, 'light' => $light];
                         break;
                     }
                 }
@@ -142,6 +149,43 @@ class LogosCommand extends Command
         }));
     }
 
+
+    /** Rozet, sertifika ve ödeme logolarını eler; adında marka geçen ve başlıktaki logoyu öne alır */
+    public function rank(array $c, string $brand): array
+    {
+        $b = $this->norm(preg_replace('/\s*\(.*\)/', '', $brand));
+        $bad = '~(ecovadis|iso[-_ ]?\d|tse|cert|sertifika|award|odul|ödül|mastercard|visa|troy|iyzico|paypal|payment|odeme|banka|bank|google|apple|facebook|instagram|linkedin|youtube|twitter|whatsapp|flag|bayrak|kvkk|etbis|partner|member|uye|sponsor|30[-_]?let|years|yil|anniversary)~i';
+        $out = [];
+        foreach ($c as $i => $cand) {
+            [$kind, $val] = $cand;
+            $score = 100 - $i;
+            if ($kind === 'url') {
+                $file = strtolower(basename(parse_url($val, PHP_URL_PATH) ?? '').' '.urldecode(parse_url($val, PHP_URL_QUERY) ?? ''));
+                if (preg_match($bad, $file)) {
+                    continue;
+                }
+                if ($b && str_contains($this->norm($file), $b)) {
+                    $score += 60;
+                }
+                if (str_contains($file, 'logo')) {
+                    $score += 30;
+                }
+                if (preg_match('~(white|beyaz|negative|inverse|footer)~i', $file)) {
+                    $score -= 40;
+                }
+                if (preg_match('~(favicon|apple-touch|icon)~i', $file)) {
+                    $score -= 80;
+                }
+            } else {
+                $score -= 20;
+            }
+            $out[] = [$score, $cand];
+        }
+        usort($out, fn ($x, $y) => $y[0] <=> $x[0]);
+
+        return array_map(fn ($x) => $x[1], $out);
+    }
+
     private function abs(string $u, string $base): string
     {
         $u = html_entity_decode(trim($u));
@@ -177,8 +221,11 @@ class LogosCommand extends Command
         $svg = preg_replace('/\son[a-z]+="[^"]*"/i', '', $svg);
         $f = $this->slug($brand).'.svg';
         file_put_contents($dir.'/'.$f, $svg);
+        preg_match_all('~(?:fill|stop-color|color)\s*[:=]\s*["\']?\s*(#[0-9a-f]{3,8}|white|black|rgb\([^)]*\))~i', $svg, $m);
+        $cols = array_unique(array_map('strtolower', $m[1]));
+        $light = $cols && ! array_filter($cols, fn ($c) => ! in_array($c, ['#fff', '#ffffff', 'white', '#ffffffff', 'rgb(255,255,255)', 'rgb(255, 255, 255)'], true));
 
-        return ['file' => $f];
+        return ['file' => $f, 'light' => $light];
     }
 
     private function saveUrl(string $url, string $dir, string $brand): ?array
