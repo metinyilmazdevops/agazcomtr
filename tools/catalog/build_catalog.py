@@ -142,6 +142,8 @@ for p in products.values():
 resmi = json.load(open(os.path.join(HERE, 'resmi_urunler.json'), encoding='utf-8'))
 for c in resmi.get('categories', []):
     add_cat(c['slug'], c['name'], c['parent'], c.get('image'))
+for slug, url in resmi.get('category_images', {}).items():
+    cats[slug]['image'] = url
 redirects = {}
 for slug, target in resmi.get('remove', {}).items():
     if products.pop(slug, None) is not None:
@@ -153,6 +155,9 @@ for r in resmi['products']:
     if r['variants'] and not p['variants']:
         p['variants'] = [dict(label=v, title=r['name']+' '+v, buy=None, image=None) for v in r['variants']]
     p['buy'] = p['variants'][0]['buy'] if p['variants'] else None
+    if r.get('image'):
+        p['image'] = r['image']
+        p.pop('image_low', None)
 
 import unicodedata as _u
 sys.path.insert(0, HERE)
