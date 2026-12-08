@@ -48,7 +48,7 @@ class ImagesCommand extends Command
                 $this->warn('indirilemedi: '.$url);
                 continue;
             }
-            [$out, $parts] = $this->process($im, $size, substr($bin, 8, 4) === 'WEBP');
+            [$out, $parts] = $this->process($im, $size, substr($bin, 0, 2) !== "\xFF\xD8"); // JPEG dışı (webp, avif, png): saydamlık siyah okunabiliyor
             $webp ? imagewebp($out, public_path(ltrim($rel, '/')), 82) : imagejpeg($out, public_path(ltrim($rel, '/')), 85);
             $map[$url] = ['src' => $rel, 'parts' => $parts, 'w' => imagesx($im), 'h' => imagesy($im)];
             imagedestroy($im);
